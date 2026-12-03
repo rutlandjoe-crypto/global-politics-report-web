@@ -1,32 +1,164 @@
 {
   "site": "Global Politics Report",
   "vertical": "Politics",
-  "headline": "Live updates: Tim Scott says ‘national security was jeopardized’ as Jensen Huang faces tough questions",
-  "snapshot": "Nvidia CEO Jensen Huang is facing scrutiny from senators Thursday morning in a hearing before the Senate Banking Committee. Sens. Tim Scott (R-S.C.) and Elizabeth Warren (D-Mass.), the top Republican and Democrat on the panel, each delivered tough opening statements at the start of the hearing. In his own opening remarks, Huang acknowledged that he…",
-  "updated_at": "2026-12-03 10:23:01 AM ET",
-  "generated_at": "2026-12-03 10:23:01 AM ET",
+  "headline": "Oregon Supreme Court Upholds Limits on Gun Magazine Capacity",
+  "snapshot": "The ruling from the state’s high court came four years after Oregon voters narrowly approved a suite of gun control measures, including the magazine limits.",
+  "updated_at": "2026-12-03 03:05:12 PM ET",
+  "generated_at": "2026-12-03 03:05:12 PM ET",
   "video_url": "https://www.youtube.com/embed/21X5lGlDOfg?rel=0&autoplay=1&mute=1",
   "freshness": {
     "max_live_story_age_hours": 12,
     "max_editor_story_age_hours": 36,
     "max_public_fallback_age_hours": 72,
-    "total_items_checked": 168,
-    "live_fresh_items": 63,
-    "editor_fresh_items": 166,
-    "public_fallback_items": 168,
-    "stale_or_blocked_items": 105,
+    "total_items_checked": 170,
+    "live_fresh_items": 112,
+    "editor_fresh_items": 168,
+    "public_fallback_items": 170,
+    "stale_or_blocked_items": 58,
     "unknown_date_items": 0,
-    "last_checked": "2026-12-03 10:23:01 AM ET"
+    "last_checked": "2026-12-03 03:05:12 PM ET"
   },
   "live_newsroom": [
     {
-      "headline": "Live updates: Tim Scott says ‘national security was jeopardized’ as Jensen Huang faces tough questions",
+      "headline": "Oregon Supreme Court Upholds Limits on Gun Magazine Capacity",
+      "url": "https://www.nytimes.com/2026/12/03/us/politics/oregon-supreme-court-gun-control.html",
+      "snapshot": "The ruling from the state’s high court came four years after Oregon voters narrowly approved a suite of gun control measures, including the magazine limits.",
+      "key_data": [
+        "Source: The New York Times",
+        "Politics desk: Election",
+        "Published: Dec. 03, 2026 at 03:02 PM ET"
+      ],
+      "why_it_matters": [
+        "This development may affect voter attention, campaign strategy or party positioning.",
+        "The practical test is whether official decisions follow the public statements and political reaction."
+      ],
+      "what_to_watch": [
+        "Watch for official documents, votes, rulings or agency actions.",
+        "Track responses from elected officials, courts, campaigns and affected institutions."
+      ],
+      "editor_note": "Developing elections story; prioritize verified official action and source reporting.",
+      "source_feed": "https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml",
+      "source_name": "The New York Times",
+      "published": "Thu, 03 Dec 2026 20:02:20 +0000",
+      "age_hours": "0.05",
+      "freshness_status": "fresh",
+      "editorial_score": "100",
+      "urgency": "DEVELOPING"
+    },
+    {
+      "headline": "Fort Worth mayor, a rare Republican leading a big city, won’t seek reelection",
+      "url": "https://thehill.com/homenews/state-watch/6257684-fort-worth-mayor-parker-reelection-announcement/",
+      "snapshot": "The mayor of Fort Worth, Texas, announced Thursday she would not be seeking reelection next year, marking the departure of one of few the Republicans leading major U.S. cities. “It has been a great honor to serve as your Mayor, and David and I remain grateful for the endless love and support you have shown…",
+      "key_data": [
+        "Source: The Hill",
+        "Politics desk: Government",
+        "Published: Dec. 03, 2026 at 02:59 PM ET"
+      ],
+      "why_it_matters": [
+        "This development may affect executive authority, public policy or government accountability.",
+        "The practical test is whether official decisions follow the public statements and political reaction."
+      ],
+      "what_to_watch": [
+        "Watch for official documents, votes, rulings or agency actions.",
+        "Track responses from elected officials, courts, campaigns and affected institutions."
+      ],
+      "editor_note": "Developing government story; prioritize verified official action and source reporting.",
+      "source_feed": "https://thehill.com/feed/",
+      "source_name": "The Hill",
+      "published": "Thu, 03 Dec 2026 19:59:12 +0000",
+      "age_hours": "0.10",
+      "freshness_status": "fresh",
+      "editorial_score": "100",
+      "urgency": "DEVELOPING"
+    },
+    {
+      "headline": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
+      "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
+      "snapshot": "Huang acknowledged for the first time that Nvidia's advanced AI chips were smuggled to China. His testimony shed new light on his affair with a woman who is allegedly tied to Chinese intelligence.",
+      "key_data": [
+        "Source: NPR Politics",
+        "Politics desk: Congress",
+        "Published: Dec. 03, 2026 at 02:17 PM ET"
+      ],
+      "why_it_matters": [
+        "This development may affect legislative leverage, negotiations or the timing of government action.",
+        "The practical test is whether official decisions follow the public statements and political reaction."
+      ],
+      "what_to_watch": [
+        "Watch for official documents, votes, rulings or agency actions.",
+        "Track responses from elected officials, courts, campaigns and affected institutions."
+      ],
+      "editor_note": "Developing congress story; prioritize verified official action and source reporting.",
+      "source_feed": "https://feeds.npr.org/1014/rss.xml",
+      "source_name": "NPR Politics",
+      "published": "Thu, 03 Dec 2026 14:17:02 -0500",
+      "age_hours": "0.80",
+      "freshness_status": "fresh",
+      "editorial_score": "99",
+      "urgency": "DEVELOPING"
+    },
+    {
+      "headline": "Ethiopia’s PM Abiy Ahmed to become president amid constitutional overhaul",
+      "url": "https://www.aljazeera.com/news/2026/12/3/ethiopias-pm-abiy-ahmed-to-become-president-amid-constitutional-overhaul?traffic_source=rss",
+      "snapshot": "Ethiopia will adopt a presidential system in 2027, to replace the current parliamentary republic.",
+      "key_data": [
+        "Source: Al Jazeera",
+        "Politics desk: Government",
+        "Published: Dec. 03, 2026 at 02:04 PM ET"
+      ],
+      "why_it_matters": [
+        "This development may affect executive authority, public policy or government accountability.",
+        "The practical test is whether official decisions follow the public statements and political reaction."
+      ],
+      "what_to_watch": [
+        "Watch for official documents, votes, rulings or agency actions.",
+        "Track responses from elected officials, courts, campaigns and affected institutions."
+      ],
+      "editor_note": "Developing government story; prioritize verified official action and source reporting.",
+      "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
+      "source_name": "Al Jazeera",
+      "published": "Thu, 03 Dec 2026 19:04:01 +0000",
+      "age_hours": "1.02",
+      "freshness_status": "fresh",
+      "editorial_score": "99",
+      "urgency": "DEVELOPING"
+    },
+    {
+      "headline": "Why hundreds are waiting to watch Nvidia boss Jensen Huang's Senate hearing",
+      "url": "https://www.bbc.co.uk/news/videos/cm4gn3ejj8xyo?at_medium=RSS&at_campaign=rss",
+      "snapshot": "The BBC's Tom Bateman spoke to some of the people waiting to get in about why they were there.",
+      "key_data": [
+        "Source: BBC News",
+        "Politics desk: Congress",
+        "Published: Dec. 03, 2026 at 12:36 PM ET"
+      ],
+      "why_it_matters": [
+        "This development may affect legislative leverage, negotiations or the timing of government action.",
+        "The practical test is whether official decisions follow the public statements and political reaction."
+      ],
+      "what_to_watch": [
+        "Watch for official documents, votes, rulings or agency actions.",
+        "Track responses from elected officials, courts, campaigns and affected institutions."
+      ],
+      "editor_note": "Developing congress story; prioritize verified official action and source reporting.",
+      "source_feed": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
+      "source_name": "BBC News",
+      "published": "Thu, 03 Dec 2026 17:36:02 GMT",
+      "age_hours": "2.49",
+      "freshness_status": "fresh",
+      "editorial_score": "98",
+      "urgency": "DEVELOPING"
+    }
+  ],
+  "editor_signals": [
+    {
+      "headline": "Live updates: Jensen Huang takes fire at tense Senate Banking hearing; Trump set to sign permitting reform bill",
       "url": "https://thehill.com/homenews/administration/6255842-live-updates-trump-jensen-huang-senate/",
-      "snapshot": "Nvidia CEO Jensen Huang is facing scrutiny from senators Thursday morning in a hearing before the Senate Banking Committee. Sens. Tim Scott (R-S.C.) and Elizabeth Warren (D-Mass.), the top Republican and Democrat on the panel, each delivered tough opening statements at the start of the hearing. In his own opening remarks, Huang acknowledged that he…",
+      "snapshot": "Nvidia CEO Jensen Huang faced tough questions from senators on both sides of the aisle Thursday in a hearing before the Senate Banking Committee. Sens. Tim Scott (R-S.C.) and Elizabeth Warren (D-Mass.), the top Republican and Democrat on the panel, each delivered stern opening statements. In his own opening remarks, Jensen Huang acknowledged that he…",
       "key_data": [
         "Source: The Hill",
         "Politics desk: Congress",
-        "Published: Dec. 03, 2026 at 10:21 AM ET"
+        "Published: Dec. 03, 2026 at 02:41 PM ET"
       ],
       "why_it_matters": [
         "This development may affect legislative leverage, negotiations or the timing of government action.",
@@ -39,140 +171,8 @@
       "editor_note": "Developing congress story; prioritize verified official action and source reporting.",
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
-      "published": "Thu, 03 Dec 2026 15:21:00 +0000",
-      "age_hours": "0.03",
-      "freshness_status": "fresh",
-      "editorial_score": "100",
-      "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "Trump Administration Urges California Not to Ban Quartz Countertops",
-      "url": "https://www.nytimes.com/2026/12/03/business/economy/quartz-countertop-ban-california-osha.html",
-      "snapshot": "OSHA wrote to suggest that the state improve education and inspections instead of outlawing a product linked to a deadly lung disease.",
-      "key_data": [
-        "Source: The New York Times",
-        "Politics desk: Government",
-        "Published: Dec. 03, 2026 at 10:03 AM ET"
-      ],
-      "why_it_matters": [
-        "This development may affect executive authority, public policy or government accountability.",
-        "The practical test is whether official decisions follow the public statements and political reaction."
-      ],
-      "what_to_watch": [
-        "Watch for official documents, votes, rulings or agency actions.",
-        "Track responses from elected officials, courts, campaigns and affected institutions."
-      ],
-      "editor_note": "Developing government story; prioritize verified official action and source reporting.",
-      "source_feed": "https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml",
-      "source_name": "The New York Times",
-      "published": "Thu, 03 Dec 2026 15:03:18 +0000",
-      "age_hours": "0.33",
-      "freshness_status": "fresh",
-      "editorial_score": "100",
-      "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "Eighty UK MPs sign motion demanding gov’t urgently act to get aid into Gaza",
-      "url": "https://www.aljazeera.com/news/2026/12/3/eighty-uk-mps-sign-motion-demanding-govt-urgently-act-to-get-aid-into-gaza?traffic_source=rss",
-      "snapshot": "Motion also calls for sanctions on every Israeli official responsible for blocking humanitarian deliveries.",
-      "key_data": [
-        "Source: Al Jazeera",
-        "Politics desk: Foreign Policy",
-        "Published: Dec. 03, 2026 at 09:56 AM ET"
-      ],
-      "why_it_matters": [
-        "This development may affect alliances, security commitments or diplomatic leverage.",
-        "The practical test is whether official decisions follow the public statements and political reaction."
-      ],
-      "what_to_watch": [
-        "Watch for official documents, votes, rulings or agency actions.",
-        "Track responses from elected officials, courts, campaigns and affected institutions."
-      ],
-      "editor_note": "Developing foreign policy story; prioritize verified official action and source reporting.",
-      "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
-      "source_name": "Al Jazeera",
-      "published": "Thu, 03 Dec 2026 14:56:18 +0000",
-      "age_hours": "0.45",
-      "freshness_status": "fresh",
-      "editorial_score": "100",
-      "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "SCOTUS skeptical in gun case. And, Nolan Wells' parents discuss fight for answers",
-      "url": "https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells",
-      "snapshot": "The conservative Supreme Court majority appears inclined to bar state and local governments from adopting bans on semi-automatic weapons. And, Nolan Wells' parents sit down for an interview with NPR.",
-      "key_data": [
-        "Source: NPR Politics",
-        "Politics desk: Court",
-        "Published: Dec. 03, 2026 at 07:24 AM ET"
-      ],
-      "why_it_matters": [
-        "This development may affect legal authority, enforcement or the balance of institutional power.",
-        "The practical test is whether official decisions follow the public statements and political reaction."
-      ],
-      "what_to_watch": [
-        "Watch for official documents, votes, rulings or agency actions.",
-        "Track responses from elected officials, courts, campaigns and affected institutions."
-      ],
-      "editor_note": "Developing courts story; prioritize verified official action and source reporting.",
-      "source_feed": "https://feeds.npr.org/1014/rss.xml",
-      "source_name": "NPR Politics",
-      "published": "Thu, 03 Dec 2026 07:24:02 -0500",
-      "age_hours": "2.98",
-      "freshness_status": "fresh",
-      "editorial_score": "97",
-      "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
-      "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
-      "snapshot": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional.",
-      "key_data": [
-        "Source: BBC News",
-        "Politics desk: Court",
-        "Published: Dec. 03, 2026 at 06:04 AM ET"
-      ],
-      "why_it_matters": [
-        "This development may affect legal authority, enforcement or the balance of institutional power.",
-        "The practical test is whether official decisions follow the public statements and political reaction."
-      ],
-      "what_to_watch": [
-        "Watch for official documents, votes, rulings or agency actions.",
-        "Track responses from elected officials, courts, campaigns and affected institutions."
-      ],
-      "editor_note": "Developing courts story; prioritize verified official action and source reporting.",
-      "source_feed": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
-      "source_name": "BBC News",
-      "published": "Thu, 03 Dec 2026 11:04:20 GMT",
-      "age_hours": "4.31",
-      "freshness_status": "fresh",
-      "editorial_score": "96",
-      "urgency": ""
-    }
-  ],
-  "editor_signals": [
-    {
-      "headline": "Why the DNC’s new super PAC rule for debates may not work",
-      "url": "https://thehill.com/homenews/campaign/data-nerds/6256417-democratic-national-committee-super-pac-rule-hiccups-live-discussion/",
-      "snapshot": "On this week’s Data Nerds, the hosts unpack the Democratic National Committee’s (DNC) drastic — and probably unworkable — new rule that party candidates must swear off super PAC money in order to participate in presidential debates. Plus, they take a deep dive into the polling errors of the midterm election cycle. Join The Hill’s…",
-      "key_data": [
-        "Source: The Hill",
-        "Politics desk: Election",
-        "Published: Dec. 03, 2026 at 10:19 AM ET"
-      ],
-      "why_it_matters": [
-        "This development may affect voter attention, campaign strategy or party positioning.",
-        "The practical test is whether official decisions follow the public statements and political reaction."
-      ],
-      "what_to_watch": [
-        "Watch for official documents, votes, rulings or agency actions.",
-        "Track responses from elected officials, courts, campaigns and affected institutions."
-      ],
-      "editor_note": "Developing elections story; prioritize verified official action and source reporting.",
-      "source_feed": "https://thehill.com/feed/",
-      "source_name": "The Hill",
-      "published": "Thu, 03 Dec 2026 15:19:40 +0000",
-      "age_hours": "0.06",
+      "published": "Thu, 03 Dec 2026 19:41:53 +0000",
+      "age_hours": "0.39",
       "freshness_status": "fresh",
       "editorial_score": "100",
       "urgency": "DEVELOPING"
@@ -184,7 +184,7 @@
       "key_data": [
         "Source: The New York Times",
         "Politics desk: Policy",
-        "Published: Dec. 03, 2026 at 09:57 AM ET"
+        "Published: Dec. 03, 2026 at 02:08 PM ET"
       ],
       "why_it_matters": [
         "This development may affect public policy, political strategy or institutional decision-making.",
@@ -197,173 +197,62 @@
       "editor_note": "Developing policy story; prioritize verified official action and source reporting.",
       "source_feed": "https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml",
       "source_name": "The New York Times",
-      "published": "Thu, 03 Dec 2026 14:57:44 +0000",
-      "age_hours": "0.42",
-      "freshness_status": "fresh",
-      "editorial_score": "100",
-      "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "Several Syrian soldiers killed in ‘military exercise’ in Saudi Arabia",
-      "url": "https://www.aljazeera.com/news/2026/12/3/several-syrian-soldiers-killed-in-military-exercise-in-saudi-arabia?traffic_source=rss",
-      "snapshot": "Saudi Defence Ministry spokesperson says the officers were killed during a 'joint naval exercise'.",
-      "key_data": [
-        "Source: Al Jazeera",
-        "Politics desk: Foreign Policy",
-        "Published: Dec. 03, 2026 at 08:53 AM ET"
-      ],
-      "why_it_matters": [
-        "This development may affect alliances, security commitments or diplomatic leverage.",
-        "The practical test is whether official decisions follow the public statements and political reaction."
-      ],
-      "what_to_watch": [
-        "Watch for official documents, votes, rulings or agency actions.",
-        "Track responses from elected officials, courts, campaigns and affected institutions."
-      ],
-      "editor_note": "Developing foreign policy story; prioritize verified official action and source reporting.",
-      "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
-      "source_name": "Al Jazeera",
-      "published": "Thu, 03 Dec 2026 13:53:02 +0000",
-      "age_hours": "1.50",
+      "published": "Thu, 03 Dec 2026 19:08:53 +0000",
+      "age_hours": "0.94",
       "freshness_status": "fresh",
       "editorial_score": "99",
       "urgency": "DEVELOPING"
     },
     {
-      "headline": "WATCH LIVE: Nvidia CEO Jensen Huang testifies to Senate committee",
-      "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
-      "snapshot": "The CEO is facing questions over how his company's advanced AI chips are reaching China, as well as his relationship with Alice Huang, whom U.S. officials say had contact with Chinese intelligence.",
-      "key_data": [
-        "Source: NPR Politics",
-        "Politics desk: Congress",
-        "Published: Dec. 03, 2026 at 05:00 AM ET"
-      ],
-      "why_it_matters": [
-        "This development may affect legislative leverage, negotiations or the timing of government action.",
-        "The practical test is whether official decisions follow the public statements and political reaction."
-      ],
-      "what_to_watch": [
-        "Watch for official documents, votes, rulings or agency actions.",
-        "Track responses from elected officials, courts, campaigns and affected institutions."
-      ],
-      "editor_note": "Developing congress story; prioritize verified official action and source reporting.",
-      "source_feed": "https://feeds.npr.org/1014/rss.xml",
-      "source_name": "NPR Politics",
-      "published": "Thu, 03 Dec 2026 05:00:00 -0500",
-      "age_hours": "5.38",
-      "freshness_status": "fresh",
-      "editorial_score": "95",
-      "urgency": ""
-    },
-    {
-      "headline": "Heavyweight great Louis given posthumous pardon by Trump",
-      "url": "https://www.bbc.co.uk/sport/boxing/articles/c90k6ejllyeko?at_medium=RSS&at_campaign=rss",
-      "snapshot": "President Donald Trump issues a \"full and complete\" posthumous pardon to American heavyweight legend Joe Louis for tax issues.",
-      "key_data": [
-        "Source: BBC News",
-        "Politics desk: Government",
-        "Published: Dec. 03, 2026 at 02:57 AM ET"
-      ],
-      "why_it_matters": [
-        "This development may affect executive authority, public policy or government accountability.",
-        "The practical test is whether official decisions follow the public statements and political reaction."
-      ],
-      "what_to_watch": [
-        "Watch for official documents, votes, rulings or agency actions.",
-        "Track responses from elected officials, courts, campaigns and affected institutions."
-      ],
-      "editor_note": "Developing government story; prioritize verified official action and source reporting.",
-      "source_feed": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
-      "source_name": "BBC News",
-      "published": "Thu, 03 Dec 2026 07:57:17 GMT",
-      "age_hours": "7.43",
-      "freshness_status": "fresh",
-      "editorial_score": "93",
-      "urgency": ""
-    }
-  ],
-  "key_storylines": [
-    "Live updates: Tim Scott says ‘national security was jeopardized’ as Jensen Huang faces tough questions",
-    "Trump Administration Urges California Not to Ban Quartz Countertops",
-    "Eighty UK MPs sign motion demanding gov’t urgently act to get aid into Gaza"
-  ],
-  "sections": [
-    {
-      "headline": "Live updates: Tim Scott says ‘national security was jeopardized’ as Jensen Huang faces tough questions",
-      "url": "https://thehill.com/homenews/administration/6255842-live-updates-trump-jensen-huang-senate/",
-      "snapshot": "Nvidia CEO Jensen Huang is facing scrutiny from senators Thursday morning in a hearing before the Senate Banking Committee. Sens. Tim Scott (R-S.C.) and Elizabeth Warren (D-Mass.), the top Republican and Democrat on the panel, each delivered tough opening statements at the start of the hearing. In his own opening remarks, Huang acknowledged that he…",
-      "key_data": [
-        "Source: The Hill",
-        "Politics desk: Congress",
-        "Published: Dec. 03, 2026 at 10:21 AM ET"
-      ],
-      "why_it_matters": [
-        "This development may affect legislative leverage, negotiations or the timing of government action.",
-        "The practical test is whether official decisions follow the public statements and political reaction."
-      ],
-      "what_to_watch": [
-        "Watch for official documents, votes, rulings or agency actions.",
-        "Track responses from elected officials, courts, campaigns and affected institutions."
-      ],
-      "editor_note": "Developing congress story; prioritize verified official action and source reporting.",
-      "source_feed": "https://thehill.com/feed/",
-      "source_name": "The Hill",
-      "published": "Thu, 03 Dec 2026 15:21:00 +0000",
-      "age_hours": "0.03",
-      "freshness_status": "fresh",
-      "editorial_score": "100",
-      "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "Trump Administration Urges California Not to Ban Quartz Countertops",
-      "url": "https://www.nytimes.com/2026/12/03/business/economy/quartz-countertop-ban-california-osha.html",
-      "snapshot": "OSHA wrote to suggest that the state improve education and inspections instead of outlawing a product linked to a deadly lung disease.",
-      "key_data": [
-        "Source: The New York Times",
-        "Politics desk: Government",
-        "Published: Dec. 03, 2026 at 10:03 AM ET"
-      ],
-      "why_it_matters": [
-        "This development may affect executive authority, public policy or government accountability.",
-        "The practical test is whether official decisions follow the public statements and political reaction."
-      ],
-      "what_to_watch": [
-        "Watch for official documents, votes, rulings or agency actions.",
-        "Track responses from elected officials, courts, campaigns and affected institutions."
-      ],
-      "editor_note": "Developing government story; prioritize verified official action and source reporting.",
-      "source_feed": "https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml",
-      "source_name": "The New York Times",
-      "published": "Thu, 03 Dec 2026 15:03:18 +0000",
-      "age_hours": "0.33",
-      "freshness_status": "fresh",
-      "editorial_score": "100",
-      "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "Eighty UK MPs sign motion demanding gov’t urgently act to get aid into Gaza",
-      "url": "https://www.aljazeera.com/news/2026/12/3/eighty-uk-mps-sign-motion-demanding-govt-urgently-act-to-get-aid-into-gaza?traffic_source=rss",
-      "snapshot": "Motion also calls for sanctions on every Israeli official responsible for blocking humanitarian deliveries.",
+      "headline": "‘Shchedryk’ echoes through Kyiv opera house after Russian attack",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/aje-onl-nf_ukrainian-pianist-plays-shchedryk-in-kyiv-opera-031226?traffic_source=rss",
+      "snapshot": "Russian attacks killed at least 10 in Kyiv, damaging the capital's National Opera House and German Embassy.",
       "key_data": [
         "Source: Al Jazeera",
-        "Politics desk: Foreign Policy",
-        "Published: Dec. 03, 2026 at 09:56 AM ET"
+        "Politics desk: Congress",
+        "Published: Dec. 03, 2026 at 01:33 PM ET"
       ],
       "why_it_matters": [
-        "This development may affect alliances, security commitments or diplomatic leverage.",
+        "This development may affect legislative leverage, negotiations or the timing of government action.",
         "The practical test is whether official decisions follow the public statements and political reaction."
       ],
       "what_to_watch": [
         "Watch for official documents, votes, rulings or agency actions.",
         "Track responses from elected officials, courts, campaigns and affected institutions."
       ],
-      "editor_note": "Developing foreign policy story; prioritize verified official action and source reporting.",
+      "editor_note": "Developing congress story; prioritize verified official action and source reporting.",
       "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_name": "Al Jazeera",
-      "published": "Thu, 03 Dec 2026 14:56:18 +0000",
-      "age_hours": "0.45",
+      "published": "Thu, 03 Dec 2026 18:33:18 +0000",
+      "age_hours": "1.53",
       "freshness_status": "fresh",
-      "editorial_score": "100",
+      "editorial_score": "98",
+      "urgency": "DEVELOPING"
+    },
+    {
+      "headline": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
+      "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
+      "snapshot": "The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chinese spy.",
+      "key_data": [
+        "Source: BBC News",
+        "Politics desk: Congress",
+        "Published: Dec. 03, 2026 at 12:17 PM ET"
+      ],
+      "why_it_matters": [
+        "This development may affect legislative leverage, negotiations or the timing of government action.",
+        "The practical test is whether official decisions follow the public statements and political reaction."
+      ],
+      "what_to_watch": [
+        "Watch for official documents, votes, rulings or agency actions.",
+        "Track responses from elected officials, courts, campaigns and affected institutions."
+      ],
+      "editor_note": "Developing congress story; prioritize verified official action and source reporting.",
+      "source_feed": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
+      "source_name": "BBC News",
+      "published": "Thu, 03 Dec 2026 17:17:29 GMT",
+      "age_hours": "2.80",
+      "freshness_status": "fresh",
+      "editorial_score": "97",
       "urgency": "DEVELOPING"
     },
     {
@@ -387,45 +276,26 @@
       "source_feed": "https://feeds.npr.org/1014/rss.xml",
       "source_name": "NPR Politics",
       "published": "Thu, 03 Dec 2026 07:24:02 -0500",
-      "age_hours": "2.98",
+      "age_hours": "7.69",
       "freshness_status": "fresh",
-      "editorial_score": "97",
-      "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
-      "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
-      "snapshot": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional.",
-      "key_data": [
-        "Source: BBC News",
-        "Politics desk: Court",
-        "Published: Dec. 03, 2026 at 06:04 AM ET"
-      ],
-      "why_it_matters": [
-        "This development may affect legal authority, enforcement or the balance of institutional power.",
-        "The practical test is whether official decisions follow the public statements and political reaction."
-      ],
-      "what_to_watch": [
-        "Watch for official documents, votes, rulings or agency actions.",
-        "Track responses from elected officials, courts, campaigns and affected institutions."
-      ],
-      "editor_note": "Developing courts story; prioritize verified official action and source reporting.",
-      "source_feed": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
-      "source_name": "BBC News",
-      "published": "Thu, 03 Dec 2026 11:04:20 GMT",
-      "age_hours": "4.31",
-      "freshness_status": "fresh",
-      "editorial_score": "96",
+      "editorial_score": "92",
       "urgency": ""
-    },
+    }
+  ],
+  "key_storylines": [
+    "Oregon Supreme Court Upholds Limits on Gun Magazine Capacity",
+    "Fort Worth mayor, a rare Republican leading a big city, won’t seek reelection",
+    "What we learned from Nvidia CEO Jensen Huang's Senate testimony"
+  ],
+  "sections": [
     {
-      "headline": "Why the DNC’s new super PAC rule for debates may not work",
-      "url": "https://thehill.com/homenews/campaign/data-nerds/6256417-democratic-national-committee-super-pac-rule-hiccups-live-discussion/",
-      "snapshot": "On this week’s Data Nerds, the hosts unpack the Democratic National Committee’s (DNC) drastic — and probably unworkable — new rule that party candidates must swear off super PAC money in order to participate in presidential debates. Plus, they take a deep dive into the polling errors of the midterm election cycle. Join The Hill’s…",
+      "headline": "Oregon Supreme Court Upholds Limits on Gun Magazine Capacity",
+      "url": "https://www.nytimes.com/2026/12/03/us/politics/oregon-supreme-court-gun-control.html",
+      "snapshot": "The ruling from the state’s high court came four years after Oregon voters narrowly approved a suite of gun control measures, including the magazine limits.",
       "key_data": [
-        "Source: The Hill",
+        "Source: The New York Times",
         "Politics desk: Election",
-        "Published: Dec. 03, 2026 at 10:19 AM ET"
+        "Published: Dec. 03, 2026 at 03:02 PM ET"
       ],
       "why_it_matters": [
         "This development may affect voter attention, campaign strategy or party positioning.",
@@ -436,10 +306,140 @@
         "Track responses from elected officials, courts, campaigns and affected institutions."
       ],
       "editor_note": "Developing elections story; prioritize verified official action and source reporting.",
+      "source_feed": "https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml",
+      "source_name": "The New York Times",
+      "published": "Thu, 03 Dec 2026 20:02:20 +0000",
+      "age_hours": "0.05",
+      "freshness_status": "fresh",
+      "editorial_score": "100",
+      "urgency": "DEVELOPING"
+    },
+    {
+      "headline": "Fort Worth mayor, a rare Republican leading a big city, won’t seek reelection",
+      "url": "https://thehill.com/homenews/state-watch/6257684-fort-worth-mayor-parker-reelection-announcement/",
+      "snapshot": "The mayor of Fort Worth, Texas, announced Thursday she would not be seeking reelection next year, marking the departure of one of few the Republicans leading major U.S. cities. “It has been a great honor to serve as your Mayor, and David and I remain grateful for the endless love and support you have shown…",
+      "key_data": [
+        "Source: The Hill",
+        "Politics desk: Government",
+        "Published: Dec. 03, 2026 at 02:59 PM ET"
+      ],
+      "why_it_matters": [
+        "This development may affect executive authority, public policy or government accountability.",
+        "The practical test is whether official decisions follow the public statements and political reaction."
+      ],
+      "what_to_watch": [
+        "Watch for official documents, votes, rulings or agency actions.",
+        "Track responses from elected officials, courts, campaigns and affected institutions."
+      ],
+      "editor_note": "Developing government story; prioritize verified official action and source reporting.",
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
-      "published": "Thu, 03 Dec 2026 15:19:40 +0000",
-      "age_hours": "0.06",
+      "published": "Thu, 03 Dec 2026 19:59:12 +0000",
+      "age_hours": "0.10",
+      "freshness_status": "fresh",
+      "editorial_score": "100",
+      "urgency": "DEVELOPING"
+    },
+    {
+      "headline": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
+      "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
+      "snapshot": "Huang acknowledged for the first time that Nvidia's advanced AI chips were smuggled to China. His testimony shed new light on his affair with a woman who is allegedly tied to Chinese intelligence.",
+      "key_data": [
+        "Source: NPR Politics",
+        "Politics desk: Congress",
+        "Published: Dec. 03, 2026 at 02:17 PM ET"
+      ],
+      "why_it_matters": [
+        "This development may affect legislative leverage, negotiations or the timing of government action.",
+        "The practical test is whether official decisions follow the public statements and political reaction."
+      ],
+      "what_to_watch": [
+        "Watch for official documents, votes, rulings or agency actions.",
+        "Track responses from elected officials, courts, campaigns and affected institutions."
+      ],
+      "editor_note": "Developing congress story; prioritize verified official action and source reporting.",
+      "source_feed": "https://feeds.npr.org/1014/rss.xml",
+      "source_name": "NPR Politics",
+      "published": "Thu, 03 Dec 2026 14:17:02 -0500",
+      "age_hours": "0.80",
+      "freshness_status": "fresh",
+      "editorial_score": "99",
+      "urgency": "DEVELOPING"
+    },
+    {
+      "headline": "Ethiopia’s PM Abiy Ahmed to become president amid constitutional overhaul",
+      "url": "https://www.aljazeera.com/news/2026/12/3/ethiopias-pm-abiy-ahmed-to-become-president-amid-constitutional-overhaul?traffic_source=rss",
+      "snapshot": "Ethiopia will adopt a presidential system in 2027, to replace the current parliamentary republic.",
+      "key_data": [
+        "Source: Al Jazeera",
+        "Politics desk: Government",
+        "Published: Dec. 03, 2026 at 02:04 PM ET"
+      ],
+      "why_it_matters": [
+        "This development may affect executive authority, public policy or government accountability.",
+        "The practical test is whether official decisions follow the public statements and political reaction."
+      ],
+      "what_to_watch": [
+        "Watch for official documents, votes, rulings or agency actions.",
+        "Track responses from elected officials, courts, campaigns and affected institutions."
+      ],
+      "editor_note": "Developing government story; prioritize verified official action and source reporting.",
+      "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
+      "source_name": "Al Jazeera",
+      "published": "Thu, 03 Dec 2026 19:04:01 +0000",
+      "age_hours": "1.02",
+      "freshness_status": "fresh",
+      "editorial_score": "99",
+      "urgency": "DEVELOPING"
+    },
+    {
+      "headline": "Why hundreds are waiting to watch Nvidia boss Jensen Huang's Senate hearing",
+      "url": "https://www.bbc.co.uk/news/videos/cm4gn3ejj8xyo?at_medium=RSS&at_campaign=rss",
+      "snapshot": "The BBC's Tom Bateman spoke to some of the people waiting to get in about why they were there.",
+      "key_data": [
+        "Source: BBC News",
+        "Politics desk: Congress",
+        "Published: Dec. 03, 2026 at 12:36 PM ET"
+      ],
+      "why_it_matters": [
+        "This development may affect legislative leverage, negotiations or the timing of government action.",
+        "The practical test is whether official decisions follow the public statements and political reaction."
+      ],
+      "what_to_watch": [
+        "Watch for official documents, votes, rulings or agency actions.",
+        "Track responses from elected officials, courts, campaigns and affected institutions."
+      ],
+      "editor_note": "Developing congress story; prioritize verified official action and source reporting.",
+      "source_feed": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
+      "source_name": "BBC News",
+      "published": "Thu, 03 Dec 2026 17:36:02 GMT",
+      "age_hours": "2.49",
+      "freshness_status": "fresh",
+      "editorial_score": "98",
+      "urgency": "DEVELOPING"
+    },
+    {
+      "headline": "Live updates: Jensen Huang takes fire at tense Senate Banking hearing; Trump set to sign permitting reform bill",
+      "url": "https://thehill.com/homenews/administration/6255842-live-updates-trump-jensen-huang-senate/",
+      "snapshot": "Nvidia CEO Jensen Huang faced tough questions from senators on both sides of the aisle Thursday in a hearing before the Senate Banking Committee. Sens. Tim Scott (R-S.C.) and Elizabeth Warren (D-Mass.), the top Republican and Democrat on the panel, each delivered stern opening statements. In his own opening remarks, Jensen Huang acknowledged that he…",
+      "key_data": [
+        "Source: The Hill",
+        "Politics desk: Congress",
+        "Published: Dec. 03, 2026 at 02:41 PM ET"
+      ],
+      "why_it_matters": [
+        "This development may affect legislative leverage, negotiations or the timing of government action.",
+        "The practical test is whether official decisions follow the public statements and political reaction."
+      ],
+      "what_to_watch": [
+        "Watch for official documents, votes, rulings or agency actions.",
+        "Track responses from elected officials, courts, campaigns and affected institutions."
+      ],
+      "editor_note": "Developing congress story; prioritize verified official action and source reporting.",
+      "source_feed": "https://thehill.com/feed/",
+      "source_name": "The Hill",
+      "published": "Thu, 03 Dec 2026 19:41:53 +0000",
+      "age_hours": "0.39",
       "freshness_status": "fresh",
       "editorial_score": "100",
       "urgency": "DEVELOPING"
