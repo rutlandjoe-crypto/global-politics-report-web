@@ -3,20 +3,20 @@
   "vertical": "Politics",
   "headline": "Trump fires off lengthy post amid heated Huang hearing",
   "snapshot": "President Trump said Thursday that the congressional probe into Nvidia's Jensen Hung should be \"strong,\" but he attacked leading Democratic critics of the tech titan in a lengthy Truth Social post sent out during the heated Senate Banking Committee hearing. \"The investigation... The key question is leverage: the next votes, negotiations and public pressure points will...",
-  "updated_at": "2026-12-03 04:53:56 PM ET",
-  "generated_at": "2026-12-03 04:53:56 PM ET",
+  "updated_at": "2026-12-03 06:29:01 PM ET",
+  "generated_at": "2026-12-03 06:29:01 PM ET",
   "video_url": "https://www.youtube.com/embed/21X5lGlDOfg?rel=0&autoplay=1&mute=1",
   "freshness": {
     "max_live_story_age_hours": 12,
     "max_editor_story_age_hours": 36,
     "max_public_fallback_age_hours": 72,
     "total_items_checked": 152,
-    "live_fresh_items": 119,
+    "live_fresh_items": 123,
     "editor_fresh_items": 149,
     "public_fallback_items": 149,
-    "stale_or_blocked_items": 33,
+    "stale_or_blocked_items": 29,
     "unknown_date_items": 0,
-    "last_checked": "2026-12-03 04:53:56 PM ET"
+    "last_checked": "2026-12-03 06:29:01 PM ET"
   },
   "live_newsroom": [
     {
@@ -44,9 +44,39 @@
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
       "published": "Thu, 03 Dec 2026 17:14:35 +0000",
-      "age_hours": "4.66",
+      "age_hours": "6.24",
       "freshness_status": "fresh",
       "editorial_score": "151",
+      "urgency": "DEVELOPING"
+    },
+    {
+      "headline": "Trump says Republicans should 'feel comfortable' to do what they want in Huang investigation",
+      "url": "https://thehill.com/homenews/administration/6258294-donald-trump-huang-senate-investigation/",
+      "snapshot": "President Trump said that Republicans should do what they want \"to feel comfortable\" regarding the investigation into Nvidia CEO Jensen Huang following the tech leader's blistering Senate Banking Committee hearing on Thursday. \"I feel the Republicans should do whatever they... The key question is leverage: the next votes, negotiations and public pressure points will determine...",
+      "key_data": [
+        "Key people or organizations: Trump, Republicans, Huang, President Trump",
+        "Politics desk signal: senate",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: Trump says Republicans should 'feel comfortable' to do what they want in Huang investigation",
+        "Source context: President Trump said that Republicans should do what they want \"to feel comfortable\" regarding the investigation into Nvidia CEO Jensen Huang..."
+      ],
+      "why_it_matters": [
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Trump.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+      "source_feed": "https://thehill.com/feed/",
+      "source_name": "The Hill",
+      "published": "Thu, 03 Dec 2026 22:38:13 +0000",
+      "age_hours": "0.85",
+      "freshness_status": "fresh",
+      "editorial_score": "141",
       "urgency": "DEVELOPING"
     },
     {
@@ -74,20 +104,21 @@
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
       "published": "Thu, 03 Dec 2026 14:44:38 -0500",
-      "age_hours": "2.15",
+      "age_hours": "3.74",
       "freshness_status": "fresh",
       "editorial_score": "106",
       "urgency": "DEVELOPING"
     },
     {
-      "headline": "Jared Kushner sues publisher over book claiming he controlled 'slush fund'",
-      "url": "https://www.aljazeera.com/news/2026/12/3/jared-kushner-sues-publisher-over-book-claiming-he-controlled-slush-fund?traffic_source=rss",
-      "snapshot": "The book alleges Kushner received billions from Middle Eastern leaders in his role as a senior government adviser. The key question is leverage: the next votes, negotiations and public pressure points will determine whether this becomes policy movement or political positioning.",
+      "headline": "Nvidia CEO apologises for affair amid Chinese chip-smuggling Senate probe",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/nvidia-ceo-apologises-for-affair-amid-chinese-chip-smuggling-senate-probe?traffic_source=rss",
+      "snapshot": "Nvidia CEO Jensen Huang faced a public Senate questioning on Thursday over his affair with an alleged Chinese spy. The key question is leverage: the next votes, negotiations and public pressure points will determine whether this becomes policy movement or political positioning.",
       "key_data": [
-        "Key people or organizations: Jared Kushner, Kushner, Middle Eastern",
+        "Key people or organizations: Nvidia CEO, Chinese, Senate, Nvidia CEO Jensen Huang",
+        "Politics desk signal: senate",
         "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Jared Kushner sues publisher over book claiming he controlled 'slush fund'",
-        "Source context: The book alleges Kushner received billions from Middle Eastern leaders in his role as a senior government adviser. The key question is leverage: the..."
+        "Story focus: Nvidia CEO apologises for affair amid Chinese chip-smuggling Senate probe",
+        "Source context: Nvidia CEO Jensen Huang faced a public Senate questioning on Thursday over his affair with an alleged Chinese spy. The key question is leverage: the..."
       ],
       "why_it_matters": [
         "This could affect legislative leverage, policy timing or party strategy.",
@@ -95,48 +126,18 @@
         "Editors should watch for the gap between messaging and actual governing outcomes."
       ],
       "what_to_watch": [
-        "Watch for the next official action involving Jared Kushner.",
+        "Watch for the next official action involving Nvidia CEO.",
         "Track vote counts, committee movement, leadership pressure and amendment fights.",
         "Separate official action from political messaging."
       ],
       "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
       "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_name": "Al Jazeera",
-      "published": "Thu, 03 Dec 2026 19:59:56 +0000",
-      "age_hours": "1.90",
+      "published": "Thu, 03 Dec 2026 22:12:15 +0000",
+      "age_hours": "1.28",
       "freshness_status": "fresh",
-      "editorial_score": "66",
-      "urgency": ""
-    },
-    {
-      "headline": "White House rips Democratic governors opting out of scholarship tax credit program",
-      "url": "https://thehill.com/homenews/education/6256404-white-house-democratic-governors-school-choice-scholarship-tax-credit-program-deadline/",
-      "snapshot": "The White House slammed Democratic governors on Wednesday for refusing to join the first federal school choice program ahead of its upcoming deadline for states to opt in. The new program allows a dollar-for-dollar tax credit of up to $1,700 for donations to organizations that... The key question is leverage: the next votes, negotiations and public pressure points will...",
-      "key_data": [
-        "Key people or organizations: White House, Democratic",
-        "Specific figures mentioned: $1, 700",
-        "Politics desk signal: house, white house",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: White House rips Democratic governors opting out of scholarship tax credit program"
-      ],
-      "why_it_matters": [
-        "This could affect legislative leverage, policy timing or party strategy.",
-        "The practical question is whether the development changes votes, negotiations or public pressure.",
-        "Editors should watch for the gap between messaging and actual governing outcomes."
-      ],
-      "what_to_watch": [
-        "Watch for the next official action involving White House.",
-        "Track vote counts, committee movement, leadership pressure and amendment fights.",
-        "Separate official action from political messaging."
-      ],
-      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
-      "source_feed": "https://thehill.com/feed/",
-      "source_name": "The Hill",
-      "published": "Thu, 03 Dec 2026 14:59:38 +0000",
-      "age_hours": "6.90",
-      "freshness_status": "fresh",
-      "editorial_score": "119",
-      "urgency": "BREAKING"
+      "editorial_score": "84",
+      "urgency": "DEVELOPING"
     },
     {
       "headline": "5 major takeaways from Jensen Huang's Senate testimony today",
@@ -162,8 +163,8 @@
       "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
-      "published": "Thu, 03 Dec 2026 16:45:14 -0500",
-      "age_hours": "0.14",
+      "published": "Thu, 03 Dec 2026 17:00:00 -0500",
+      "age_hours": "1.48",
       "freshness_status": "fresh",
       "editorial_score": "100",
       "urgency": ""
@@ -195,21 +196,21 @@
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
       "published": "Thu, 03 Dec 2026 17:14:35 +0000",
-      "age_hours": "4.66",
+      "age_hours": "6.24",
       "freshness_status": "fresh",
       "editorial_score": "151",
       "urgency": "DEVELOPING"
     },
     {
-      "headline": "White House rips Democratic governors opting out of scholarship tax credit program",
-      "url": "https://thehill.com/homenews/education/6256404-white-house-democratic-governors-school-choice-scholarship-tax-credit-program-deadline/",
-      "snapshot": "The White House slammed Democratic governors on Wednesday for refusing to join the first federal school choice program ahead of its upcoming deadline for states to opt in. The new program allows a dollar-for-dollar tax credit of up to $1,700 for donations to organizations that... The key question is leverage: the next votes, negotiations and public pressure points will...",
+      "headline": "Trump says Republicans should 'feel comfortable' to do what they want in Huang investigation",
+      "url": "https://thehill.com/homenews/administration/6258294-donald-trump-huang-senate-investigation/",
+      "snapshot": "President Trump said that Republicans should do what they want \"to feel comfortable\" regarding the investigation into Nvidia CEO Jensen Huang following the tech leader's blistering Senate Banking Committee hearing on Thursday. \"I feel the Republicans should do whatever they... The key question is leverage: the next votes, negotiations and public pressure points will determine...",
       "key_data": [
-        "Key people or organizations: White House, Democratic",
-        "Specific figures mentioned: $1, 700",
-        "Politics desk signal: house, white house",
+        "Key people or organizations: Trump, Republicans, Huang, President Trump",
+        "Politics desk signal: senate",
         "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: White House rips Democratic governors opting out of scholarship tax credit program"
+        "Story focus: Trump says Republicans should 'feel comfortable' to do what they want in Huang investigation",
+        "Source context: President Trump said that Republicans should do what they want \"to feel comfortable\" regarding the investigation into Nvidia CEO Jensen Huang..."
       ],
       "why_it_matters": [
         "This could affect legislative leverage, policy timing or party strategy.",
@@ -217,18 +218,18 @@
         "Editors should watch for the gap between messaging and actual governing outcomes."
       ],
       "what_to_watch": [
-        "Watch for the next official action involving White House.",
+        "Watch for the next official action involving Trump.",
         "Track vote counts, committee movement, leadership pressure and amendment fights.",
         "Separate official action from political messaging."
       ],
       "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
-      "published": "Thu, 03 Dec 2026 14:59:38 +0000",
-      "age_hours": "6.90",
+      "published": "Thu, 03 Dec 2026 22:38:13 +0000",
+      "age_hours": "0.85",
       "freshness_status": "fresh",
-      "editorial_score": "119",
-      "urgency": "BREAKING"
+      "editorial_score": "141",
+      "urgency": "DEVELOPING"
     },
     {
       "headline": "Senate Banking Committee authorizes subpoena to Howard Lutnick",
@@ -255,7 +256,7 @@
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
       "published": "Thu, 03 Dec 2026 14:44:38 -0500",
-      "age_hours": "2.15",
+      "age_hours": "3.74",
       "freshness_status": "fresh",
       "editorial_score": "106",
       "urgency": "DEVELOPING"
@@ -284,22 +285,22 @@
       "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
-      "published": "Thu, 03 Dec 2026 16:45:14 -0500",
-      "age_hours": "0.14",
+      "published": "Thu, 03 Dec 2026 17:00:00 -0500",
+      "age_hours": "1.48",
       "freshness_status": "fresh",
       "editorial_score": "100",
       "urgency": ""
     },
     {
-      "headline": "Nvidia CEO Jensen Huang testifies before US Senate: Key takeaways",
-      "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways?traffic_source=rss",
-      "snapshot": "Huang acknowledges chip smuggling in grilling over affair with alleged Chinese espionage, Trump's intervention. The key question is leverage: the next votes, negotiations and public pressure points will determine whether this becomes policy movement or political positioning.",
+      "headline": "Nvidia CEO apologises for affair amid Chinese chip-smuggling Senate probe",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/nvidia-ceo-apologises-for-affair-amid-chinese-chip-smuggling-senate-probe?traffic_source=rss",
+      "snapshot": "Nvidia CEO Jensen Huang faced a public Senate questioning on Thursday over his affair with an alleged Chinese spy. The key question is leverage: the next votes, negotiations and public pressure points will determine whether this becomes policy movement or political positioning.",
       "key_data": [
-        "Key people or organizations: Nvidia CEO Jensen Huang, US Senate, Huang",
+        "Key people or organizations: Nvidia CEO, Chinese, Senate, Nvidia CEO Jensen Huang",
         "Politics desk signal: senate",
         "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Nvidia CEO Jensen Huang testifies before US Senate",
-        "Source context: Huang acknowledges chip smuggling in grilling over affair with alleged Chinese espionage, Trump's intervention. The key question is leverage: the..."
+        "Story focus: Nvidia CEO apologises for affair amid Chinese chip-smuggling Senate probe",
+        "Source context: Nvidia CEO Jensen Huang faced a public Senate questioning on Thursday over his affair with an alleged Chinese spy. The key question is leverage: the..."
       ],
       "why_it_matters": [
         "This could affect legislative leverage, policy timing or party strategy.",
@@ -307,23 +308,23 @@
         "Editors should watch for the gap between messaging and actual governing outcomes."
       ],
       "what_to_watch": [
-        "Watch for the next official action involving Nvidia CEO Jensen Huang.",
+        "Watch for the next official action involving Nvidia CEO.",
         "Track vote counts, committee movement, leadership pressure and amendment fights.",
         "Separate official action from political messaging."
       ],
-      "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
       "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_name": "Al Jazeera",
-      "published": "Thu, 03 Dec 2026 20:45:35 +0000",
-      "age_hours": "1.14",
+      "published": "Thu, 03 Dec 2026 22:12:15 +0000",
+      "age_hours": "1.28",
       "freshness_status": "fresh",
-      "editorial_score": "70",
-      "urgency": ""
+      "editorial_score": "84",
+      "urgency": "DEVELOPING"
     }
   ],
   "key_storylines": [
     "Trump fires off lengthy post amid heated Huang hearing",
-    "White House rips Democratic governors opting out of scholarship tax credit program",
+    "Trump says Republicans should 'feel comfortable' to do what they want in Huang investigation",
     "Senate Banking Committee authorizes subpoena to Howard Lutnick"
   ],
   "sections": [
@@ -352,21 +353,21 @@
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
       "published": "Thu, 03 Dec 2026 17:14:35 +0000",
-      "age_hours": "4.66",
+      "age_hours": "6.24",
       "freshness_status": "fresh",
       "editorial_score": "151",
       "urgency": "DEVELOPING"
     },
     {
-      "headline": "White House rips Democratic governors opting out of scholarship tax credit program",
-      "url": "https://thehill.com/homenews/education/6256404-white-house-democratic-governors-school-choice-scholarship-tax-credit-program-deadline/",
-      "snapshot": "The White House slammed Democratic governors on Wednesday for refusing to join the first federal school choice program ahead of its upcoming deadline for states to opt in. The new program allows a dollar-for-dollar tax credit of up to $1,700 for donations to organizations that... The key question is leverage: the next votes, negotiations and public pressure points will...",
+      "headline": "Trump says Republicans should 'feel comfortable' to do what they want in Huang investigation",
+      "url": "https://thehill.com/homenews/administration/6258294-donald-trump-huang-senate-investigation/",
+      "snapshot": "President Trump said that Republicans should do what they want \"to feel comfortable\" regarding the investigation into Nvidia CEO Jensen Huang following the tech leader's blistering Senate Banking Committee hearing on Thursday. \"I feel the Republicans should do whatever they... The key question is leverage: the next votes, negotiations and public pressure points will determine...",
       "key_data": [
-        "Key people or organizations: White House, Democratic",
-        "Specific figures mentioned: $1, 700",
-        "Politics desk signal: house, white house",
+        "Key people or organizations: Trump, Republicans, Huang, President Trump",
+        "Politics desk signal: senate",
         "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: White House rips Democratic governors opting out of scholarship tax credit program"
+        "Story focus: Trump says Republicans should 'feel comfortable' to do what they want in Huang investigation",
+        "Source context: President Trump said that Republicans should do what they want \"to feel comfortable\" regarding the investigation into Nvidia CEO Jensen Huang..."
       ],
       "why_it_matters": [
         "This could affect legislative leverage, policy timing or party strategy.",
@@ -374,18 +375,18 @@
         "Editors should watch for the gap between messaging and actual governing outcomes."
       ],
       "what_to_watch": [
-        "Watch for the next official action involving White House.",
+        "Watch for the next official action involving Trump.",
         "Track vote counts, committee movement, leadership pressure and amendment fights.",
         "Separate official action from political messaging."
       ],
       "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
-      "published": "Thu, 03 Dec 2026 14:59:38 +0000",
-      "age_hours": "6.90",
+      "published": "Thu, 03 Dec 2026 22:38:13 +0000",
+      "age_hours": "0.85",
       "freshness_status": "fresh",
-      "editorial_score": "119",
-      "urgency": "BREAKING"
+      "editorial_score": "141",
+      "urgency": "DEVELOPING"
     },
     {
       "headline": "Senate Banking Committee authorizes subpoena to Howard Lutnick",
@@ -412,7 +413,7 @@
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
       "published": "Thu, 03 Dec 2026 14:44:38 -0500",
-      "age_hours": "2.15",
+      "age_hours": "3.74",
       "freshness_status": "fresh",
       "editorial_score": "106",
       "urgency": "DEVELOPING"
@@ -441,11 +442,41 @@
       "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
-      "published": "Thu, 03 Dec 2026 16:45:14 -0500",
-      "age_hours": "0.14",
+      "published": "Thu, 03 Dec 2026 17:00:00 -0500",
+      "age_hours": "1.48",
       "freshness_status": "fresh",
       "editorial_score": "100",
       "urgency": ""
+    },
+    {
+      "headline": "Nvidia CEO apologises for affair amid Chinese chip-smuggling Senate probe",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/nvidia-ceo-apologises-for-affair-amid-chinese-chip-smuggling-senate-probe?traffic_source=rss",
+      "snapshot": "Nvidia CEO Jensen Huang faced a public Senate questioning on Thursday over his affair with an alleged Chinese spy. The key question is leverage: the next votes, negotiations and public pressure points will determine whether this becomes policy movement or political positioning.",
+      "key_data": [
+        "Key people or organizations: Nvidia CEO, Chinese, Senate, Nvidia CEO Jensen Huang",
+        "Politics desk signal: senate",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: Nvidia CEO apologises for affair amid Chinese chip-smuggling Senate probe",
+        "Source context: Nvidia CEO Jensen Huang faced a public Senate questioning on Thursday over his affair with an alleged Chinese spy. The key question is leverage: the..."
+      ],
+      "why_it_matters": [
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Nvidia CEO.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+      "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
+      "source_name": "Al Jazeera",
+      "published": "Thu, 03 Dec 2026 22:12:15 +0000",
+      "age_hours": "1.28",
+      "freshness_status": "fresh",
+      "editorial_score": "84",
+      "urgency": "DEVELOPING"
     },
     {
       "headline": "Nvidia CEO Jensen Huang testifies before US Senate: Key takeaways",
@@ -472,38 +503,9 @@
       "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_name": "Al Jazeera",
       "published": "Thu, 03 Dec 2026 20:45:35 +0000",
-      "age_hours": "1.14",
+      "age_hours": "2.72",
       "freshness_status": "fresh",
       "editorial_score": "70",
-      "urgency": ""
-    },
-    {
-      "headline": "Jared Kushner sues publisher over book claiming he controlled 'slush fund'",
-      "url": "https://www.aljazeera.com/news/2026/12/3/jared-kushner-sues-publisher-over-book-claiming-he-controlled-slush-fund?traffic_source=rss",
-      "snapshot": "The book alleges Kushner received billions from Middle Eastern leaders in his role as a senior government adviser. The key question is leverage: the next votes, negotiations and public pressure points will determine whether this becomes policy movement or political positioning.",
-      "key_data": [
-        "Key people or organizations: Jared Kushner, Kushner, Middle Eastern",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Jared Kushner sues publisher over book claiming he controlled 'slush fund'",
-        "Source context: The book alleges Kushner received billions from Middle Eastern leaders in his role as a senior government adviser. The key question is leverage: the..."
-      ],
-      "why_it_matters": [
-        "This could affect legislative leverage, policy timing or party strategy.",
-        "The practical question is whether the development changes votes, negotiations or public pressure.",
-        "Editors should watch for the gap between messaging and actual governing outcomes."
-      ],
-      "what_to_watch": [
-        "Watch for the next official action involving Jared Kushner.",
-        "Track vote counts, committee movement, leadership pressure and amendment fights.",
-        "Separate official action from political messaging."
-      ],
-      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
-      "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
-      "source_name": "Al Jazeera",
-      "published": "Thu, 03 Dec 2026 19:59:56 +0000",
-      "age_hours": "1.90",
-      "freshness_status": "fresh",
-      "editorial_score": "66",
       "urgency": ""
     }
   ],
