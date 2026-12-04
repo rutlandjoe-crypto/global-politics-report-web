@@ -1,509 +1,448 @@
 {
   "site": "Global Politics Report",
   "vertical": "Politics",
-  "headline": "GOP lawmakers reevaluate relationship with lame-duck President Trump",
-  "snapshot": "Republican lawmakers are reevaluating their relationship with President Trump after a \"disastrous\" midterm election and are more forcefully resisting him on multiple fronts, including his handling of the Nvidia scandal, the war with Iran and his more controversial nominees.... The election angle is whether this changes voter attention, campaign strategy or party messaging...",
-  "updated_at": "2026-12-04 02:30:38 PM ET",
-  "generated_at": "2026-12-04 02:30:38 PM ET",
+  "headline": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+  "snapshot": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+  "updated_at": "2026-12-04 04:16:09 PM ET",
+  "generated_at": "2026-12-04 04:16:09 PM ET",
   "video_url": "https://www.youtube.com/embed/21X5lGlDOfg?rel=0&autoplay=1&mute=1",
   "freshness": {
     "max_live_story_age_hours": 12,
     "max_editor_story_age_hours": 36,
     "max_public_fallback_age_hours": 72,
-    "total_items_checked": 150,
-    "live_fresh_items": 83,
-    "editor_fresh_items": 147,
-    "public_fallback_items": 149,
-    "stale_or_blocked_items": 67,
+    "total_items_checked": 180,
+    "live_fresh_items": 105,
+    "editor_fresh_items": 168,
+    "public_fallback_items": 180,
+    "stale_or_blocked_items": 75,
     "unknown_date_items": 0,
-    "last_checked": "2026-12-04 02:30:38 PM ET"
+    "last_checked": "2026-12-04 04:16:09 PM ET"
   },
   "live_newsroom": [
     {
-      "headline": "Princeton student released from ICE custody after judge's order",
-      "url": "https://www.cbsnews.com/news/eva-yi-xie-release-princeton-student-detained-ice/",
-      "snapshot": "Eva Yi Xie, a third-year Ph.D. student at Princeton University, was detained by U.S. Immigration and Customs Enforcement last month after attending a neuroscience conference. The broader significance is institutional: court action can alter policy timelines, executive authority, legal precedent and the political incentives around the issue.",
+      "headline": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "snapshot": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
       "key_data": [
-        "Key people or organizations: Princeton, Eva Yi Xie",
-        "Politics desk signal: court, immigration",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Princeton student released from ICE custody after judge's order",
-        "Source context: Eva Yi Xie, a third-year Ph.D. student at Princeton University, was detained by U.S. Immigration and Customs Enforcement last month after attending a..."
+        "Source: BBC News",
+        "Politics desk: Policy",
+        "Published: Dec. 04, 2026 at 04:14 PM ET"
       ],
       "why_it_matters": [
-        "This has legal and institutional consequences beyond one news cycle.",
-        "Court action can change policy timelines, executive authority, precedent and accountability pressure.",
-        "Editors should frame the story around who gains power and who faces new limits."
+        "This development may affect public policy, political strategy or institutional decision-making.",
+        "The practical test is whether official decisions follow the public statements and political reaction."
       ],
       "what_to_watch": [
-        "Watch for the next official action involving Princeton.",
-        "Track filings, rulings, appeals and agency responses.",
-        "Separate official action from political messaging."
+        "Watch for official documents, votes, rulings or agency actions.",
+        "Track responses from elected officials, courts, campaigns and affected institutions."
       ],
-      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
-      "source_feed": "https://www.cbsnews.com/latest/rss/politics",
-      "source_name": "CBS News",
-      "published": "Fri, 04 Dec 2026 14:26:19 -0500",
-      "age_hours": "0.07",
+      "editor_note": "Developing policy story; prioritize verified official action and source reporting.",
+      "source_feed": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
+      "source_name": "BBC News",
+      "published": "Fri, 04 Dec 2026 21:14:42 GMT",
+      "age_hours": "0.02",
       "freshness_status": "fresh",
-      "editorial_score": "96",
-      "urgency": "WATCH"
-    },
-    {
-      "headline": "Senate Republican: Huang was 'compromised and naive'",
-      "url": "https://thehill.com/homenews/senate/6259279-dave-mccormick-jensen-huang-senate-hearing-reaction/",
-      "snapshot": "Sen. Dave McCormick (R-Pa.) joined a chorus of lawmakers on both sides of the aisle panning Nvidia's top executive, Jensen Huang, for his testimony at a Senate hearing Thursday. McCormick, who sits on the Senate Banking Committee, questioned the Nvidia CEO about his... The key question is leverage: the next votes, negotiations and public pressure points will determine whether...",
-      "key_data": [
-        "Key people or organizations: Senate Republican, Huang, Dave McCormick",
-        "Politics desk signal: senate",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Senate Republican",
-        "Source context: Sen. Dave McCormick (R-Pa.) joined a chorus of lawmakers on both sides of the aisle panning Nvidia's top executive, Jensen Huang, for his testimony..."
-      ],
-      "why_it_matters": [
-        "This could affect legislative leverage, policy timing or party strategy.",
-        "The practical question is whether the development changes votes, negotiations or public pressure.",
-        "Editors should watch for the gap between messaging and actual governing outcomes."
-      ],
-      "what_to_watch": [
-        "Watch for the next official action involving Senate Republican.",
-        "Track vote counts, committee movement, leadership pressure and amendment fights.",
-        "Separate official action from political messaging."
-      ],
-      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
-      "source_feed": "https://thehill.com/feed/",
-      "source_name": "The Hill",
-      "published": "Fri, 04 Dec 2026 15:15:54 +0000",
-      "age_hours": "4.24",
-      "freshness_status": "fresh",
-      "editorial_score": "103",
+      "editorial_score": "100",
       "urgency": "DEVELOPING"
     },
     {
-      "headline": "GOP lawmakers reevaluate relationship with lame-duck President Trump",
-      "url": "https://thehill.com/homenews/senate/6258368-senate-republican-opposition-trump/",
-      "snapshot": "Republican lawmakers are reevaluating their relationship with President Trump after a \"disastrous\" midterm election and are more forcefully resisting him on multiple fronts, including his handling of the Nvidia scandal, the war with Iran and his more controversial nominees.... The election angle is whether this changes voter attention, campaign strategy or party messaging...",
+      "headline": "Commission of Fine Arts OKs return of Confederate memorial to Arlington National Cemetery",
+      "url": "https://thehill.com/homenews/administration/6260367-confederate-memorial-arlington-return/",
+      "snapshot": "The U.S. Commission of Fine Arts greenlit a proposal to return a Confederate memorial to Arlington National Cemetery, reversing the Defense Department’s 2023 decision to remove it. The bronze statue can return to the cemetery but the commission said it will not be named after the sculpture’s creator, Confederate veteran Moses Ezekiel, the Associated Press…",
       "key_data": [
-        "Key people or organizations: GOP, President Trump",
-        "Politics desk signal: election, campaign",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: GOP lawmakers reevaluate relationship with lame-duck President Trump",
-        "Source context: Republican lawmakers are reevaluating their relationship with President Trump after a \"disastrous\" midterm election and are more forcefully resisting..."
+        "Source: The Hill",
+        "Politics desk: Policy",
+        "Published: Dec. 04, 2026 at 03:57 PM ET"
       ],
       "why_it_matters": [
-        "This could affect legislative leverage, policy timing or party strategy.",
-        "The practical question is whether the development changes votes, negotiations or public pressure.",
-        "Editors should watch for the gap between messaging and actual governing outcomes."
+        "This development may affect public policy, political strategy or institutional decision-making.",
+        "The practical test is whether official decisions follow the public statements and political reaction."
       ],
       "what_to_watch": [
-        "Watch for the next official action involving GOP.",
-        "Track vote counts, committee movement, leadership pressure and amendment fights.",
-        "Separate official action from political messaging."
+        "Watch for official documents, votes, rulings or agency actions.",
+        "Track responses from elected officials, courts, campaigns and affected institutions."
       ],
-      "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
+      "editor_note": "Developing policy story; prioritize verified official action and source reporting.",
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
-      "published": "Fri, 04 Dec 2026 11:00:00 +0000",
-      "age_hours": "8.51",
-      "freshness_status": "fresh",
-      "editorial_score": "115",
-      "urgency": ""
-    },
-    {
-      "headline": "5 major takeaways from Jensen Huang's Senate testimony",
-      "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-senate-hearing-takeaways/",
-      "snapshot": "Some lawmakers bluntly accused Jensen Huang of lying about Nvidia's chip sales in China, while others questioned his relationship with Alice Huang. The key question is leverage: the next votes, negotiations and public pressure points will determine whether this becomes policy movement or political positioning.",
-      "key_data": [
-        "Key people or organizations: Jensen Huang, Senate",
-        "Specific figures mentioned: 5",
-        "Politics desk signal: senate, china",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: 5 major takeaways from Jensen Huang's Senate testimony"
-      ],
-      "why_it_matters": [
-        "This could affect legislative leverage, policy timing or party strategy.",
-        "The practical question is whether the development changes votes, negotiations or public pressure.",
-        "Editors should watch for the gap between messaging and actual governing outcomes."
-      ],
-      "what_to_watch": [
-        "Watch for the next official action involving Jensen Huang.",
-        "Track vote counts, committee movement, leadership pressure and amendment fights.",
-        "Separate official action from political messaging."
-      ],
-      "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
-      "source_feed": "https://www.cbsnews.com/latest/rss/politics",
-      "source_name": "CBS News",
-      "published": "Fri, 04 Dec 2026 10:46:29 -0500",
-      "age_hours": "3.74",
+      "published": "Fri, 04 Dec 2026 20:57:33 +0000",
+      "age_hours": "0.31",
       "freshness_status": "fresh",
       "editorial_score": "100",
-      "urgency": ""
+      "urgency": "DEVELOPING"
     },
     {
-      "headline": "'Nobody cared about him': Trump hedges on signing new Epstein files bill",
-      "url": "https://www.aljazeera.com/news/2026/12/4/nobody-cared-about-him-trump-hedges-on-signing-new-epstein-files-bill?traffic_source=rss",
-      "snapshot": "The US president says he has no ties to Epstein as he weighs signing a measure that would give victims more leverage. The key question is leverage: the next votes, negotiations and public pressure points will determine whether this becomes policy movement or political positioning.",
+      "headline": "Supreme Court Allows Execution of Fort Hood Shooter, Nidal Malik Hasan",
+      "url": "https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html",
+      "snapshot": "Lawyers for former Maj. Nidal Malik Hasan had asked the justices to pause his execution to give him the opportunity challenge his conviction and death sentence in the federal courts.",
       "key_data": [
-        "Key people or organizations: Trump, Epstein",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: 'Nobody cared about him'",
-        "Source context: The US president says he has no ties to Epstein as he weighs signing a measure that would give victims more leverage. The key question is leverage:..."
+        "Source: The New York Times",
+        "Politics desk: Court",
+        "Published: Dec. 04, 2026 at 03:48 PM ET"
       ],
       "why_it_matters": [
-        "This could affect legislative leverage, policy timing or party strategy.",
-        "The practical question is whether the development changes votes, negotiations or public pressure.",
-        "Editors should watch for the gap between messaging and actual governing outcomes."
+        "This development may affect legal authority, enforcement or the balance of institutional power.",
+        "The practical test is whether official decisions follow the public statements and political reaction."
       ],
       "what_to_watch": [
-        "Watch for the next official action involving Trump.",
-        "Track vote counts, committee movement, leadership pressure and amendment fights.",
-        "Separate official action from political messaging."
+        "Watch for official documents, votes, rulings or agency actions.",
+        "Track responses from elected officials, courts, campaigns and affected institutions."
       ],
-      "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
+      "editor_note": "Developing courts story; prioritize verified official action and source reporting.",
+      "source_feed": "https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml",
+      "source_name": "The New York Times",
+      "published": "Fri, 04 Dec 2026 20:48:48 +0000",
+      "age_hours": "0.46",
+      "freshness_status": "fresh",
+      "editorial_score": "100",
+      "urgency": "DEVELOPING"
+    },
+    {
+      "headline": "Mosquitoes swarm Khartoum as authorities step up control campaigns",
+      "url": "https://www.aljazeera.com/news/2026/12/4/mosquitoes-swarm-khartoum-as-authorities-step-up-control-campaigns?traffic_source=rss",
+      "snapshot": "War-damaged infrastructure and inadequate sanitation fuel the spread of mosquito-borne diseases in Khartoum.",
+      "key_data": [
+        "Source: Al Jazeera",
+        "Politics desk: Election",
+        "Published: Dec. 04, 2026 at 03:33 PM ET"
+      ],
+      "why_it_matters": [
+        "This development may affect voter attention, campaign strategy or party positioning.",
+        "The practical test is whether official decisions follow the public statements and political reaction."
+      ],
+      "what_to_watch": [
+        "Watch for official documents, votes, rulings or agency actions.",
+        "Track responses from elected officials, courts, campaigns and affected institutions."
+      ],
+      "editor_note": "Developing elections story; prioritize verified official action and source reporting.",
       "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_name": "Al Jazeera",
-      "published": "Fri, 04 Dec 2026 16:13:27 +0000",
-      "age_hours": "3.29",
+      "published": "Fri, 04 Dec 2026 20:33:25 +0000",
+      "age_hours": "0.71",
       "freshness_status": "fresh",
-      "editorial_score": "78",
-      "urgency": ""
+      "editorial_score": "99",
+      "urgency": "DEVELOPING"
+    },
+    {
+      "headline": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
+      "snapshot": "Hasan and his legal team had filed an emergency request to halt the execution late Wednesday night.",
+      "key_data": [
+        "Source: NPR Politics",
+        "Politics desk: Court",
+        "Published: Dec. 04, 2026 at 02:43 PM ET"
+      ],
+      "why_it_matters": [
+        "This development may affect legal authority, enforcement or the balance of institutional power.",
+        "The practical test is whether official decisions follow the public statements and political reaction."
+      ],
+      "what_to_watch": [
+        "Watch for official documents, votes, rulings or agency actions.",
+        "Track responses from elected officials, courts, campaigns and affected institutions."
+      ],
+      "editor_note": "Developing courts story; prioritize verified official action and source reporting.",
+      "source_feed": "https://feeds.npr.org/1014/rss.xml",
+      "source_name": "NPR Politics",
+      "published": "Fri, 04 Dec 2026 14:43:17 -0500",
+      "age_hours": "1.55",
+      "freshness_status": "fresh",
+      "editorial_score": "98",
+      "urgency": "DEVELOPING"
     }
   ],
   "editor_signals": [
     {
-      "headline": "GOP lawmakers reevaluate relationship with lame-duck President Trump",
-      "url": "https://thehill.com/homenews/senate/6258368-senate-republican-opposition-trump/",
-      "snapshot": "Republican lawmakers are reevaluating their relationship with President Trump after a \"disastrous\" midterm election and are more forcefully resisting him on multiple fronts, including his handling of the Nvidia scandal, the war with Iran and his more controversial nominees.... The election angle is whether this changes voter attention, campaign strategy or party messaging...",
+      "headline": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "snapshot": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
       "key_data": [
-        "Key people or organizations: GOP, President Trump",
-        "Politics desk signal: election, campaign",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: GOP lawmakers reevaluate relationship with lame-duck President Trump",
-        "Source context: Republican lawmakers are reevaluating their relationship with President Trump after a \"disastrous\" midterm election and are more forcefully resisting..."
+        "Source: BBC News",
+        "Politics desk: Congress",
+        "Published: Dec. 04, 2026 at 04:13 PM ET"
       ],
       "why_it_matters": [
-        "This could affect legislative leverage, policy timing or party strategy.",
-        "The practical question is whether the development changes votes, negotiations or public pressure.",
-        "Editors should watch for the gap between messaging and actual governing outcomes."
+        "This development may affect legislative leverage, negotiations or the timing of government action.",
+        "The practical test is whether official decisions follow the public statements and political reaction."
       ],
       "what_to_watch": [
-        "Watch for the next official action involving GOP.",
-        "Track vote counts, committee movement, leadership pressure and amendment fights.",
-        "Separate official action from political messaging."
+        "Watch for official documents, votes, rulings or agency actions.",
+        "Track responses from elected officials, courts, campaigns and affected institutions."
       ],
-      "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
-      "source_feed": "https://thehill.com/feed/",
-      "source_name": "The Hill",
-      "published": "Fri, 04 Dec 2026 11:00:00 +0000",
-      "age_hours": "8.51",
+      "editor_note": "Developing congress story; prioritize verified official action and source reporting.",
+      "source_feed": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
+      "source_name": "BBC News",
+      "published": "Fri, 04 Dec 2026 21:13:36 GMT",
+      "age_hours": "0.04",
       "freshness_status": "fresh",
-      "editorial_score": "115",
-      "urgency": ""
-    },
-    {
-      "headline": "Trump: Republicans should 'feel comfortable' to do what they want in Huang investigation",
-      "url": "https://thehill.com/homenews/administration/6258294-donald-trump-huang-senate-investigation/",
-      "snapshot": "President Trump said that Republicans should do what they want \"to feel comfortable\" regarding the investigation into Nvidia CEO Jensen Huang following the tech leader's blistering Senate Banking Committee hearing Thursday. \"I feel the Republicans should do whatever they want... The key question is leverage: the next votes, negotiations and public pressure points will...",
-      "key_data": [
-        "Key people or organizations: Trump, Republicans, Huang, President Trump",
-        "Politics desk signal: senate",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Trump",
-        "Source context: President Trump said that Republicans should do what they want \"to feel comfortable\" regarding the investigation into Nvidia CEO Jensen Huang..."
-      ],
-      "why_it_matters": [
-        "This could affect legislative leverage, policy timing or party strategy.",
-        "The practical question is whether the development changes votes, negotiations or public pressure.",
-        "Editors should watch for the gap between messaging and actual governing outcomes."
-      ],
-      "what_to_watch": [
-        "Watch for the next official action involving Trump.",
-        "Track vote counts, committee movement, leadership pressure and amendment fights.",
-        "Separate official action from political messaging."
-      ],
-      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
-      "source_feed": "https://thehill.com/feed/",
-      "source_name": "The Hill",
-      "published": "Thu, 03 Dec 2026 22:38:13 +0000",
-      "age_hours": "20.87",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "111",
+      "editorial_score": "100",
       "urgency": "DEVELOPING"
     },
     {
-      "headline": "5 major takeaways from Jensen Huang's Senate testimony",
-      "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-senate-hearing-takeaways/",
-      "snapshot": "Some lawmakers bluntly accused Jensen Huang of lying about Nvidia's chip sales in China, while others questioned his relationship with Alice Huang. The key question is leverage: the next votes, negotiations and public pressure points will determine whether this becomes policy movement or political positioning.",
+      "headline": "Siding With D.C. and Virginia, Judge Keeps Trump’s Triumphal Arch on Hold",
+      "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-arch-injunction.html",
+      "snapshot": "Construction had been temporarily halted in parallel cases in two districts, with Democrats poised to scrutinize the project further after taking control of Congress.",
       "key_data": [
-        "Key people or organizations: Jensen Huang, Senate",
-        "Specific figures mentioned: 5",
-        "Politics desk signal: senate, china",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: 5 major takeaways from Jensen Huang's Senate testimony"
+        "Source: The New York Times",
+        "Politics desk: Congress",
+        "Published: Dec. 04, 2026 at 03:45 PM ET"
       ],
       "why_it_matters": [
-        "This could affect legislative leverage, policy timing or party strategy.",
-        "The practical question is whether the development changes votes, negotiations or public pressure.",
-        "Editors should watch for the gap between messaging and actual governing outcomes."
+        "This development may affect legislative leverage, negotiations or the timing of government action.",
+        "The practical test is whether official decisions follow the public statements and political reaction."
       ],
       "what_to_watch": [
-        "Watch for the next official action involving Jensen Huang.",
-        "Track vote counts, committee movement, leadership pressure and amendment fights.",
-        "Separate official action from political messaging."
+        "Watch for official documents, votes, rulings or agency actions.",
+        "Track responses from elected officials, courts, campaigns and affected institutions."
       ],
-      "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
-      "source_feed": "https://www.cbsnews.com/latest/rss/politics",
-      "source_name": "CBS News",
-      "published": "Fri, 04 Dec 2026 10:46:29 -0500",
-      "age_hours": "3.74",
+      "editor_note": "Developing congress story; prioritize verified official action and source reporting.",
+      "source_feed": "https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml",
+      "source_name": "The New York Times",
+      "published": "Fri, 04 Dec 2026 20:45:37 +0000",
+      "age_hours": "0.51",
       "freshness_status": "fresh",
-      "editorial_score": "100",
-      "urgency": ""
+      "editorial_score": "99",
+      "urgency": "DEVELOPING"
     },
     {
-      "headline": "Princeton student released from ICE custody after judge's order",
-      "url": "https://www.cbsnews.com/news/eva-yi-xie-release-princeton-student-detained-ice/",
-      "snapshot": "Eva Yi Xie, a third-year Ph.D. student at Princeton University, was detained by U.S. Immigration and Customs Enforcement last month after attending a neuroscience conference. The broader significance is institutional: court action can alter policy timelines, executive authority, legal precedent and the political incentives around the issue.",
+      "headline": "Nidal Hasan execution to proceed after US Supreme Court denies appeal",
+      "url": "https://www.aljazeera.com/news/2026/12/4/nidal-hasan-execution-to-proceed-after-us-supreme-court-denies-appeal?traffic_source=rss",
+      "snapshot": "Hasan is scheduled to be executed by firing squad after lawyers argued he still had the right to seek a review of case.",
       "key_data": [
-        "Key people or organizations: Princeton, Eva Yi Xie",
-        "Politics desk signal: court, immigration",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Princeton student released from ICE custody after judge's order",
-        "Source context: Eva Yi Xie, a third-year Ph.D. student at Princeton University, was detained by U.S. Immigration and Customs Enforcement last month after attending a..."
+        "Source: Al Jazeera",
+        "Politics desk: Court",
+        "Published: Dec. 04, 2026 at 03:29 PM ET"
       ],
       "why_it_matters": [
-        "This has legal and institutional consequences beyond one news cycle.",
-        "Court action can change policy timelines, executive authority, precedent and accountability pressure.",
-        "Editors should frame the story around who gains power and who faces new limits."
+        "This development may affect legal authority, enforcement or the balance of institutional power.",
+        "The practical test is whether official decisions follow the public statements and political reaction."
       ],
       "what_to_watch": [
-        "Watch for the next official action involving Princeton.",
-        "Track filings, rulings, appeals and agency responses.",
-        "Separate official action from political messaging."
+        "Watch for official documents, votes, rulings or agency actions.",
+        "Track responses from elected officials, courts, campaigns and affected institutions."
       ],
-      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
-      "source_feed": "https://www.cbsnews.com/latest/rss/politics",
-      "source_name": "CBS News",
-      "published": "Fri, 04 Dec 2026 14:26:19 -0500",
-      "age_hours": "0.07",
-      "freshness_status": "fresh",
-      "editorial_score": "96",
-      "urgency": "WATCH"
-    },
-    {
-      "headline": "'Nobody cared about him': Trump hedges on signing new Epstein files bill",
-      "url": "https://www.aljazeera.com/news/2026/12/4/nobody-cared-about-him-trump-hedges-on-signing-new-epstein-files-bill?traffic_source=rss",
-      "snapshot": "The US president says he has no ties to Epstein as he weighs signing a measure that would give victims more leverage. The key question is leverage: the next votes, negotiations and public pressure points will determine whether this becomes policy movement or political positioning.",
-      "key_data": [
-        "Key people or organizations: Trump, Epstein",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: 'Nobody cared about him'",
-        "Source context: The US president says he has no ties to Epstein as he weighs signing a measure that would give victims more leverage. The key question is leverage:..."
-      ],
-      "why_it_matters": [
-        "This could affect legislative leverage, policy timing or party strategy.",
-        "The practical question is whether the development changes votes, negotiations or public pressure.",
-        "Editors should watch for the gap between messaging and actual governing outcomes."
-      ],
-      "what_to_watch": [
-        "Watch for the next official action involving Trump.",
-        "Track vote counts, committee movement, leadership pressure and amendment fights.",
-        "Separate official action from political messaging."
-      ],
-      "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
+      "editor_note": "Developing courts story; prioritize verified official action and source reporting.",
       "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_name": "Al Jazeera",
-      "published": "Fri, 04 Dec 2026 16:13:27 +0000",
-      "age_hours": "3.29",
+      "published": "Fri, 04 Dec 2026 20:29:29 +0000",
+      "age_hours": "0.78",
       "freshness_status": "fresh",
-      "editorial_score": "78",
-      "urgency": ""
+      "editorial_score": "99",
+      "urgency": "DEVELOPING"
+    },
+    {
+      "headline": "Clancy lawyers urge Massachusetts Supreme Court to drop case citing juror ‘hijacking’",
+      "url": "https://thehill.com/homenews/state-watch/6259937-lindsay-clancy-trial-massachusetts-supreme-court/",
+      "snapshot": "Lindsay Clancy's attorneys are asking Massachusett's highest court to throw out the case against her.",
+      "key_data": [
+        "Source: The Hill",
+        "Politics desk: Court",
+        "Published: Dec. 04, 2026 at 03:22 PM ET"
+      ],
+      "why_it_matters": [
+        "This development may affect legal authority, enforcement or the balance of institutional power.",
+        "The practical test is whether official decisions follow the public statements and political reaction."
+      ],
+      "what_to_watch": [
+        "Watch for official documents, votes, rulings or agency actions.",
+        "Track responses from elected officials, courts, campaigns and affected institutions."
+      ],
+      "editor_note": "Developing courts story; prioritize verified official action and source reporting.",
+      "source_feed": "https://thehill.com/feed/",
+      "source_name": "The Hill",
+      "published": "Fri, 04 Dec 2026 20:22:18 +0000",
+      "age_hours": "0.90",
+      "freshness_status": "fresh",
+      "editorial_score": "99",
+      "urgency": "DEVELOPING"
+    },
+    {
+      "headline": "John Bolton sentenced to 6 months in prison over sharing classified materials",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
+      "snapshot": "Bolton was a former national security adviser to President Trump who later became a staunch critic of the president.",
+      "key_data": [
+        "Source: NPR Politics",
+        "Politics desk: Government",
+        "Published: Dec. 04, 2026 at 02:33 PM ET"
+      ],
+      "why_it_matters": [
+        "This development may affect executive authority, public policy or government accountability.",
+        "The practical test is whether official decisions follow the public statements and political reaction."
+      ],
+      "what_to_watch": [
+        "Watch for official documents, votes, rulings or agency actions.",
+        "Track responses from elected officials, courts, campaigns and affected institutions."
+      ],
+      "editor_note": "Developing government story; prioritize verified official action and source reporting.",
+      "source_feed": "https://feeds.npr.org/1014/rss.xml",
+      "source_name": "NPR Politics",
+      "published": "Fri, 04 Dec 2026 14:33:51 -0500",
+      "age_hours": "1.70",
+      "freshness_status": "fresh",
+      "editorial_score": "98",
+      "urgency": "DEVELOPING"
     }
   ],
   "key_storylines": [
-    "GOP lawmakers reevaluate relationship with lame-duck President Trump",
-    "Senate Republican: Huang was 'compromised and naive'",
-    "5 major takeaways from Jensen Huang's Senate testimony"
+    "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+    "Commission of Fine Arts OKs return of Confederate memorial to Arlington National Cemetery",
+    "Supreme Court Allows Execution of Fort Hood Shooter, Nidal Malik Hasan"
   ],
   "sections": [
     {
-      "headline": "GOP lawmakers reevaluate relationship with lame-duck President Trump",
-      "url": "https://thehill.com/homenews/senate/6258368-senate-republican-opposition-trump/",
-      "snapshot": "Republican lawmakers are reevaluating their relationship with President Trump after a \"disastrous\" midterm election and are more forcefully resisting him on multiple fronts, including his handling of the Nvidia scandal, the war with Iran and his more controversial nominees.... The election angle is whether this changes voter attention, campaign strategy or party messaging...",
+      "headline": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "snapshot": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
       "key_data": [
-        "Key people or organizations: GOP, President Trump",
-        "Politics desk signal: election, campaign",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: GOP lawmakers reevaluate relationship with lame-duck President Trump",
-        "Source context: Republican lawmakers are reevaluating their relationship with President Trump after a \"disastrous\" midterm election and are more forcefully resisting..."
+        "Source: BBC News",
+        "Politics desk: Policy",
+        "Published: Dec. 04, 2026 at 04:14 PM ET"
       ],
       "why_it_matters": [
-        "This could affect legislative leverage, policy timing or party strategy.",
-        "The practical question is whether the development changes votes, negotiations or public pressure.",
-        "Editors should watch for the gap between messaging and actual governing outcomes."
+        "This development may affect public policy, political strategy or institutional decision-making.",
+        "The practical test is whether official decisions follow the public statements and political reaction."
       ],
       "what_to_watch": [
-        "Watch for the next official action involving GOP.",
-        "Track vote counts, committee movement, leadership pressure and amendment fights.",
-        "Separate official action from political messaging."
+        "Watch for official documents, votes, rulings or agency actions.",
+        "Track responses from elected officials, courts, campaigns and affected institutions."
       ],
-      "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
-      "source_feed": "https://thehill.com/feed/",
-      "source_name": "The Hill",
-      "published": "Fri, 04 Dec 2026 11:00:00 +0000",
-      "age_hours": "8.51",
+      "editor_note": "Developing policy story; prioritize verified official action and source reporting.",
+      "source_feed": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
+      "source_name": "BBC News",
+      "published": "Fri, 04 Dec 2026 21:14:42 GMT",
+      "age_hours": "0.02",
       "freshness_status": "fresh",
-      "editorial_score": "115",
-      "urgency": ""
-    },
-    {
-      "headline": "Senate Republican: Huang was 'compromised and naive'",
-      "url": "https://thehill.com/homenews/senate/6259279-dave-mccormick-jensen-huang-senate-hearing-reaction/",
-      "snapshot": "Sen. Dave McCormick (R-Pa.) joined a chorus of lawmakers on both sides of the aisle panning Nvidia's top executive, Jensen Huang, for his testimony at a Senate hearing Thursday. McCormick, who sits on the Senate Banking Committee, questioned the Nvidia CEO about his... The key question is leverage: the next votes, negotiations and public pressure points will determine whether...",
-      "key_data": [
-        "Key people or organizations: Senate Republican, Huang, Dave McCormick",
-        "Politics desk signal: senate",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Senate Republican",
-        "Source context: Sen. Dave McCormick (R-Pa.) joined a chorus of lawmakers on both sides of the aisle panning Nvidia's top executive, Jensen Huang, for his testimony..."
-      ],
-      "why_it_matters": [
-        "This could affect legislative leverage, policy timing or party strategy.",
-        "The practical question is whether the development changes votes, negotiations or public pressure.",
-        "Editors should watch for the gap between messaging and actual governing outcomes."
-      ],
-      "what_to_watch": [
-        "Watch for the next official action involving Senate Republican.",
-        "Track vote counts, committee movement, leadership pressure and amendment fights.",
-        "Separate official action from political messaging."
-      ],
-      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
-      "source_feed": "https://thehill.com/feed/",
-      "source_name": "The Hill",
-      "published": "Fri, 04 Dec 2026 15:15:54 +0000",
-      "age_hours": "4.24",
-      "freshness_status": "fresh",
-      "editorial_score": "103",
+      "editorial_score": "100",
       "urgency": "DEVELOPING"
     },
     {
-      "headline": "5 major takeaways from Jensen Huang's Senate testimony",
-      "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-senate-hearing-takeaways/",
-      "snapshot": "Some lawmakers bluntly accused Jensen Huang of lying about Nvidia's chip sales in China, while others questioned his relationship with Alice Huang. The key question is leverage: the next votes, negotiations and public pressure points will determine whether this becomes policy movement or political positioning.",
+      "headline": "Commission of Fine Arts OKs return of Confederate memorial to Arlington National Cemetery",
+      "url": "https://thehill.com/homenews/administration/6260367-confederate-memorial-arlington-return/",
+      "snapshot": "The U.S. Commission of Fine Arts greenlit a proposal to return a Confederate memorial to Arlington National Cemetery, reversing the Defense Department’s 2023 decision to remove it. The bronze statue can return to the cemetery but the commission said it will not be named after the sculpture’s creator, Confederate veteran Moses Ezekiel, the Associated Press…",
       "key_data": [
-        "Key people or organizations: Jensen Huang, Senate",
-        "Specific figures mentioned: 5",
-        "Politics desk signal: senate, china",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: 5 major takeaways from Jensen Huang's Senate testimony"
+        "Source: The Hill",
+        "Politics desk: Policy",
+        "Published: Dec. 04, 2026 at 03:57 PM ET"
       ],
       "why_it_matters": [
-        "This could affect legislative leverage, policy timing or party strategy.",
-        "The practical question is whether the development changes votes, negotiations or public pressure.",
-        "Editors should watch for the gap between messaging and actual governing outcomes."
+        "This development may affect public policy, political strategy or institutional decision-making.",
+        "The practical test is whether official decisions follow the public statements and political reaction."
       ],
       "what_to_watch": [
-        "Watch for the next official action involving Jensen Huang.",
-        "Track vote counts, committee movement, leadership pressure and amendment fights.",
-        "Separate official action from political messaging."
+        "Watch for official documents, votes, rulings or agency actions.",
+        "Track responses from elected officials, courts, campaigns and affected institutions."
       ],
-      "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
-      "source_feed": "https://www.cbsnews.com/latest/rss/politics",
-      "source_name": "CBS News",
-      "published": "Fri, 04 Dec 2026 10:46:29 -0500",
-      "age_hours": "3.74",
+      "editor_note": "Developing policy story; prioritize verified official action and source reporting.",
+      "source_feed": "https://thehill.com/feed/",
+      "source_name": "The Hill",
+      "published": "Fri, 04 Dec 2026 20:57:33 +0000",
+      "age_hours": "0.31",
       "freshness_status": "fresh",
       "editorial_score": "100",
-      "urgency": ""
+      "urgency": "DEVELOPING"
     },
     {
-      "headline": "Princeton student released from ICE custody after judge's order",
-      "url": "https://www.cbsnews.com/news/eva-yi-xie-release-princeton-student-detained-ice/",
-      "snapshot": "Eva Yi Xie, a third-year Ph.D. student at Princeton University, was detained by U.S. Immigration and Customs Enforcement last month after attending a neuroscience conference. The broader significance is institutional: court action can alter policy timelines, executive authority, legal precedent and the political incentives around the issue.",
+      "headline": "Supreme Court Allows Execution of Fort Hood Shooter, Nidal Malik Hasan",
+      "url": "https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html",
+      "snapshot": "Lawyers for former Maj. Nidal Malik Hasan had asked the justices to pause his execution to give him the opportunity challenge his conviction and death sentence in the federal courts.",
       "key_data": [
-        "Key people or organizations: Princeton, Eva Yi Xie",
-        "Politics desk signal: court, immigration",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Princeton student released from ICE custody after judge's order",
-        "Source context: Eva Yi Xie, a third-year Ph.D. student at Princeton University, was detained by U.S. Immigration and Customs Enforcement last month after attending a..."
+        "Source: The New York Times",
+        "Politics desk: Court",
+        "Published: Dec. 04, 2026 at 03:48 PM ET"
       ],
       "why_it_matters": [
-        "This has legal and institutional consequences beyond one news cycle.",
-        "Court action can change policy timelines, executive authority, precedent and accountability pressure.",
-        "Editors should frame the story around who gains power and who faces new limits."
+        "This development may affect legal authority, enforcement or the balance of institutional power.",
+        "The practical test is whether official decisions follow the public statements and political reaction."
       ],
       "what_to_watch": [
-        "Watch for the next official action involving Princeton.",
-        "Track filings, rulings, appeals and agency responses.",
-        "Separate official action from political messaging."
+        "Watch for official documents, votes, rulings or agency actions.",
+        "Track responses from elected officials, courts, campaigns and affected institutions."
       ],
-      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
-      "source_feed": "https://www.cbsnews.com/latest/rss/politics",
-      "source_name": "CBS News",
-      "published": "Fri, 04 Dec 2026 14:26:19 -0500",
-      "age_hours": "0.07",
+      "editor_note": "Developing courts story; prioritize verified official action and source reporting.",
+      "source_feed": "https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml",
+      "source_name": "The New York Times",
+      "published": "Fri, 04 Dec 2026 20:48:48 +0000",
+      "age_hours": "0.46",
       "freshness_status": "fresh",
-      "editorial_score": "96",
-      "urgency": "WATCH"
+      "editorial_score": "100",
+      "urgency": "DEVELOPING"
     },
     {
-      "headline": "'Nobody cared about him': Trump hedges on signing new Epstein files bill",
-      "url": "https://www.aljazeera.com/news/2026/12/4/nobody-cared-about-him-trump-hedges-on-signing-new-epstein-files-bill?traffic_source=rss",
-      "snapshot": "The US president says he has no ties to Epstein as he weighs signing a measure that would give victims more leverage. The key question is leverage: the next votes, negotiations and public pressure points will determine whether this becomes policy movement or political positioning.",
+      "headline": "Mosquitoes swarm Khartoum as authorities step up control campaigns",
+      "url": "https://www.aljazeera.com/news/2026/12/4/mosquitoes-swarm-khartoum-as-authorities-step-up-control-campaigns?traffic_source=rss",
+      "snapshot": "War-damaged infrastructure and inadequate sanitation fuel the spread of mosquito-borne diseases in Khartoum.",
       "key_data": [
-        "Key people or organizations: Trump, Epstein",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: 'Nobody cared about him'",
-        "Source context: The US president says he has no ties to Epstein as he weighs signing a measure that would give victims more leverage. The key question is leverage:..."
+        "Source: Al Jazeera",
+        "Politics desk: Election",
+        "Published: Dec. 04, 2026 at 03:33 PM ET"
       ],
       "why_it_matters": [
-        "This could affect legislative leverage, policy timing or party strategy.",
-        "The practical question is whether the development changes votes, negotiations or public pressure.",
-        "Editors should watch for the gap between messaging and actual governing outcomes."
+        "This development may affect voter attention, campaign strategy or party positioning.",
+        "The practical test is whether official decisions follow the public statements and political reaction."
       ],
       "what_to_watch": [
-        "Watch for the next official action involving Trump.",
-        "Track vote counts, committee movement, leadership pressure and amendment fights.",
-        "Separate official action from political messaging."
+        "Watch for official documents, votes, rulings or agency actions.",
+        "Track responses from elected officials, courts, campaigns and affected institutions."
       ],
-      "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
+      "editor_note": "Developing elections story; prioritize verified official action and source reporting.",
       "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_name": "Al Jazeera",
-      "published": "Fri, 04 Dec 2026 16:13:27 +0000",
-      "age_hours": "3.29",
+      "published": "Fri, 04 Dec 2026 20:33:25 +0000",
+      "age_hours": "0.71",
       "freshness_status": "fresh",
-      "editorial_score": "78",
-      "urgency": ""
+      "editorial_score": "99",
+      "urgency": "DEVELOPING"
     },
     {
-      "headline": "Trump defends Jensen Huang after Senate grilling",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/trump-defends-jensen-huang-after-senate-grilling?traffic_source=rss",
-      "snapshot": "US President Donald Trump praised Nvidia CEO Jensen Huang, calling him the \"Babe Ruth\" of the chip industry. The key question is leverage: the next votes, negotiations and public pressure points will determine whether this becomes policy movement or political positioning.",
+      "headline": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
+      "snapshot": "Hasan and his legal team had filed an emergency request to halt the execution late Wednesday night.",
       "key_data": [
-        "Key people or organizations: Trump, Jensen Huang, Senate, US President Donald Trump",
-        "Politics desk signal: senate",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Trump defends Jensen Huang after Senate grilling",
-        "Source context: US President Donald Trump praised Nvidia CEO Jensen Huang, calling him the \"Babe Ruth\" of the chip industry. The key question is leverage: the next..."
+        "Source: NPR Politics",
+        "Politics desk: Court",
+        "Published: Dec. 04, 2026 at 02:43 PM ET"
       ],
       "why_it_matters": [
-        "This could affect legislative leverage, policy timing or party strategy.",
-        "The practical question is whether the development changes votes, negotiations or public pressure.",
-        "Editors should watch for the gap between messaging and actual governing outcomes."
+        "This development may affect legal authority, enforcement or the balance of institutional power.",
+        "The practical test is whether official decisions follow the public statements and political reaction."
       ],
       "what_to_watch": [
-        "Watch for the next official action involving Trump.",
-        "Track vote counts, committee movement, leadership pressure and amendment fights.",
-        "Separate official action from political messaging."
+        "Watch for official documents, votes, rulings or agency actions.",
+        "Track responses from elected officials, courts, campaigns and affected institutions."
       ],
-      "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
-      "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
-      "source_name": "Al Jazeera",
-      "published": "Fri, 04 Dec 2026 15:44:36 +0000",
-      "age_hours": "3.77",
+      "editor_note": "Developing courts story; prioritize verified official action and source reporting.",
+      "source_feed": "https://feeds.npr.org/1014/rss.xml",
+      "source_name": "NPR Politics",
+      "published": "Fri, 04 Dec 2026 14:43:17 -0500",
+      "age_hours": "1.55",
       "freshness_status": "fresh",
-      "editorial_score": "78",
-      "urgency": ""
+      "editorial_score": "98",
+      "urgency": "DEVELOPING"
+    },
+    {
+      "headline": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "snapshot": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "key_data": [
+        "Source: BBC News",
+        "Politics desk: Congress",
+        "Published: Dec. 04, 2026 at 04:13 PM ET"
+      ],
+      "why_it_matters": [
+        "This development may affect legislative leverage, negotiations or the timing of government action.",
+        "The practical test is whether official decisions follow the public statements and political reaction."
+      ],
+      "what_to_watch": [
+        "Watch for official documents, votes, rulings or agency actions.",
+        "Track responses from elected officials, courts, campaigns and affected institutions."
+      ],
+      "editor_note": "Developing congress story; prioritize verified official action and source reporting.",
+      "source_feed": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
+      "source_name": "BBC News",
+      "published": "Fri, 04 Dec 2026 21:13:36 GMT",
+      "age_hours": "0.04",
+      "freshness_status": "fresh",
+      "editorial_score": "100",
+      "urgency": "DEVELOPING"
     }
   ],
   "editorial_brain": {
