@@ -24,7 +24,7 @@
     "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
     "source_name": "Al Jazeera",
     "published": "Sat, 05 Dec 2026 09:47:03 +0000",
-    "age_hours": "1.50",
+    "age_hours": "3.10",
     "freshness_status": "fresh",
     "editorial_score": "66",
     "urgency": "DEVELOPING"
@@ -106,7 +106,7 @@
     "source_feed": "https://www.cbsnews.com/latest/rss/politics",
     "source_name": "CBS News",
     "published": "Sat, 05 Dec 2026 01:35:36 -0500",
-    "age_hours": "4.69",
+    "age_hours": "6.30",
     "freshness_status": "fresh",
     "editorial_score": "86",
     "urgency": ""
@@ -162,7 +162,7 @@
     "source_feed": "https://thehill.com/feed/",
     "source_name": "The Hill",
     "published": "Sat, 05 Dec 2026 04:40:41 +0000",
-    "age_hours": "6.60",
+    "age_hours": "8.21",
     "freshness_status": "fresh",
     "editorial_score": "99",
     "urgency": ""
@@ -298,6 +298,36 @@
     "urgency": "DEVELOPING"
   },
   {
+    "headline": "Trump official says Huang lost security clearance, 'no plans' for reinstatement",
+    "url": "https://thehill.com/policy/technology/6260847-nvidia-ceo-security-clearance-revoked/",
+    "snapshot": "Energy Secretary Chris Wright said Friday Nvidia CEO Jensen Huang lost the security clearance needed for government lab access when he resigned amid a high-profile scandal surrounding his extramarital affairs, one of which involved an alleged Chinese intelligence asset. \"It... The election angle is whether this changes voter attention, campaign strategy or party messaging...",
+    "key_data": [
+      "Key people or organizations: Trump, Huang, Energy Secretary Chris Wright, Nvidia CEO Jensen",
+      "Politics desk signal: election, campaign",
+      "Institutional context: story may affect policy, legal pressure or governing leverage",
+      "Story focus: Trump official says Huang lost security clearance, 'no plans' for reinstatement",
+      "Source context: Energy Secretary Chris Wright said Friday Nvidia CEO Jensen Huang lost the security clearance needed for government lab access when he resigned amid..."
+    ],
+    "why_it_matters": [
+      "This could affect legislative leverage, policy timing or party strategy.",
+      "The practical question is whether the development changes votes, negotiations or public pressure.",
+      "Editors should watch for the gap between messaging and actual governing outcomes."
+    ],
+    "what_to_watch": [
+      "Watch for the next official action involving Trump.",
+      "Track vote counts, committee movement, leadership pressure and amendment fights.",
+      "Separate official action from political messaging."
+    ],
+    "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+    "source_feed": "https://thehill.com/feed/",
+    "source_name": "The Hill",
+    "published": "Sat, 05 Dec 2026 01:18:36 +0000",
+    "age_hours": "11.58",
+    "freshness_status": "fresh",
+    "editorial_score": "87",
+    "urgency": ""
+  },
+  {
     "headline": "Trump pardons singer Billie Holiday, golfer Stephen Ames",
     "url": "https://www.cbsnews.com/news/trump-pardons-billie-holiday-stephen-ames-clemency/",
     "snapshot": "President Trump granted clemency to dozens of people this week, including a posthumous pardon for jazz singer Billie Holiday and a pardon for professional golfer Stephen Ames. The key question is leverage: the next votes, negotiations and public pressure points will determine whether this becomes policy movement or political positioning.",
@@ -377,9 +407,9 @@
     "source_feed": "https://thehill.com/feed/",
     "source_name": "The Hill",
     "published": "Fri, 04 Dec 2026 23:18:31 +0000",
-    "age_hours": "11.97",
-    "freshness_status": "fresh",
-    "editorial_score": "129",
+    "age_hours": "13.58",
+    "freshness_status": "editor_fresh",
+    "editorial_score": "99",
     "urgency": "DEVELOPING"
   },
   {
