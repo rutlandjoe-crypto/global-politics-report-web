@@ -3,20 +3,20 @@
   "vertical": "Politics",
   "headline": "House and Senate push ahead with different plans to avoid shutdown",
   "snapshot": "The House and Senate are expected to move forward with different plans to keep the government funded past Friday night's deadline. The key question is leverage: the next votes, negotiations and public pressure points will determine whether this becomes policy movement or political positioning.",
-  "updated_at": "2026-12-09 02:30:41 PM ET",
-  "generated_at": "2026-12-09 02:30:41 PM ET",
+  "updated_at": "2026-12-09 06:02:30 PM ET",
+  "generated_at": "2026-12-09 06:02:30 PM ET",
   "video_url": "https://www.youtube.com/embed/21X5lGlDOfg?rel=0&autoplay=1&mute=1",
   "freshness": {
     "max_live_story_age_hours": 12,
     "max_editor_story_age_hours": 36,
     "max_public_fallback_age_hours": 72,
     "total_items_checked": 150,
-    "live_fresh_items": 100,
+    "live_fresh_items": 126,
     "editor_fresh_items": 147,
     "public_fallback_items": 150,
-    "stale_or_blocked_items": 50,
+    "stale_or_blocked_items": 24,
     "unknown_date_items": 0,
-    "last_checked": "2026-12-09 02:30:41 PM ET"
+    "last_checked": "2026-12-09 06:02:30 PM ET"
   },
   "live_newsroom": [
     {
@@ -44,21 +44,21 @@
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
       "published": "Wed, 09 Dec 2026 09:17:00 -0500",
-      "age_hours": "5.23",
+      "age_hours": "8.76",
       "freshness_status": "fresh",
       "editorial_score": "126",
       "urgency": "BREAKING"
     },
     {
-      "headline": "House passes narrow short-term funding bill to avoid shutdown",
-      "url": "https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/",
-      "snapshot": "The Senate is pursuing a broader package ahead of the Friday shutdown deadline. The key question is leverage: the next votes, negotiations and public pressure points will determine whether this becomes policy movement or political positioning.",
+      "headline": "US House passes stopgap funding bill as government shutdown looms",
+      "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss",
+      "snapshot": "Unclear if measure, which does not include limits on Iran war funding, will proceed in Senate before Friday deadline. The key question is leverage: the next votes, negotiations and public pressure points will determine whether this becomes policy movement or political positioning.",
       "key_data": [
-        "Key people or organizations: Senate",
+        "Key people or organizations: US House, Iran, Senate",
         "Politics desk signal: senate, house",
         "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: House passes narrow short-term funding bill to avoid shutdown",
-        "Source context: The Senate is pursuing a broader package ahead of the Friday shutdown deadline. The key question is leverage: the next votes, negotiations and public..."
+        "Story focus: US House passes stopgap funding bill as government shutdown looms",
+        "Source context: Unclear if measure, which does not include limits on Iran war funding, will proceed in Senate before Friday deadline. The key question is leverage:..."
       ],
       "why_it_matters": [
         "This could affect legislative leverage, policy timing or party strategy.",
@@ -66,17 +66,17 @@
         "Editors should watch for the gap between messaging and actual governing outcomes."
       ],
       "what_to_watch": [
-        "Watch for the next official action involving Senate.",
+        "Watch for the next official action involving US House.",
         "Track vote counts, committee movement, leadership pressure and amendment fights.",
         "Separate official action from political messaging."
       ],
       "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
-      "source_feed": "https://www.cbsnews.com/latest/rss/politics",
-      "source_name": "CBS News",
-      "published": "Wed, 09 Dec 2026 13:59:32 -0500",
-      "age_hours": "0.52",
+      "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
+      "source_name": "Al Jazeera",
+      "published": "Wed, 09 Dec 2026 20:02:41 +0000",
+      "age_hours": "3.00",
       "freshness_status": "fresh",
-      "editorial_score": "116",
+      "editorial_score": "102",
       "urgency": "BREAKING"
     },
     {
@@ -104,7 +104,7 @@
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
       "published": "Wed, 09 Dec 2026 17:51:34 +0000",
-      "age_hours": "1.65",
+      "age_hours": "5.18",
       "freshness_status": "fresh",
       "editorial_score": "123",
       "urgency": "BREAKING"
@@ -134,7 +134,7 @@
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
       "published": "Wed, 09 Dec 2026 16:50:43 +0000",
-      "age_hours": "2.67",
+      "age_hours": "6.20",
       "freshness_status": "fresh",
       "editorial_score": "121",
       "urgency": ""
@@ -164,7 +164,7 @@
       "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_name": "Al Jazeera",
       "published": "Wed, 09 Dec 2026 18:52:51 +0000",
-      "age_hours": "0.63",
+      "age_hours": "4.16",
       "freshness_status": "fresh",
       "editorial_score": "90",
       "urgency": "DEVELOPING"
@@ -196,7 +196,7 @@
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
       "published": "Wed, 09 Dec 2026 09:17:00 -0500",
-      "age_hours": "5.23",
+      "age_hours": "8.76",
       "freshness_status": "fresh",
       "editorial_score": "126",
       "urgency": "BREAKING"
@@ -226,7 +226,7 @@
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
       "published": "Wed, 09 Dec 2026 17:51:34 +0000",
-      "age_hours": "1.65",
+      "age_hours": "5.18",
       "freshness_status": "fresh",
       "editorial_score": "123",
       "urgency": "BREAKING"
@@ -256,51 +256,21 @@
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
       "published": "Wed, 09 Dec 2026 16:50:43 +0000",
-      "age_hours": "2.67",
+      "age_hours": "6.20",
       "freshness_status": "fresh",
       "editorial_score": "121",
       "urgency": ""
     },
     {
-      "headline": "House passes narrow short-term funding bill to avoid shutdown",
-      "url": "https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/",
-      "snapshot": "The Senate is pursuing a broader package ahead of the Friday shutdown deadline. The key question is leverage: the next votes, negotiations and public pressure points will determine whether this becomes policy movement or political positioning.",
+      "headline": "House blocks latest Trump impeachment effort from Rep. Al Green",
+      "url": "https://www.cbsnews.com/news/house-trump-impeachment-al-green/",
+      "snapshot": "The Texas Democrat accused the president of waging an unauthorized war against Iran. The key question is leverage: the next votes, negotiations and public pressure points will determine whether this becomes policy movement or political positioning.",
       "key_data": [
-        "Key people or organizations: Senate",
-        "Politics desk signal: senate, house",
+        "Key people or organizations: Trump, Al Green",
+        "Politics desk signal: house",
         "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: House passes narrow short-term funding bill to avoid shutdown",
-        "Source context: The Senate is pursuing a broader package ahead of the Friday shutdown deadline. The key question is leverage: the next votes, negotiations and public..."
-      ],
-      "why_it_matters": [
-        "This could affect legislative leverage, policy timing or party strategy.",
-        "The practical question is whether the development changes votes, negotiations or public pressure.",
-        "Editors should watch for the gap between messaging and actual governing outcomes."
-      ],
-      "what_to_watch": [
-        "Watch for the next official action involving Senate.",
-        "Track vote counts, committee movement, leadership pressure and amendment fights.",
-        "Separate official action from political messaging."
-      ],
-      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
-      "source_feed": "https://www.cbsnews.com/latest/rss/politics",
-      "source_name": "CBS News",
-      "published": "Wed, 09 Dec 2026 13:59:32 -0500",
-      "age_hours": "0.52",
-      "freshness_status": "fresh",
-      "editorial_score": "116",
-      "urgency": "BREAKING"
-    },
-    {
-      "headline": "Rubio backs Trump's troop, Ukraine aid threats: 'Makes all the sense'",
-      "url": "https://www.aljazeera.com/news/2026/12/9/rubio-backs-trumps-troop-ukraine-aid-threats-makes-all-the?traffic_source=rss",
-      "snapshot": "The top US diplomat doubles down on remarks by President Donald Trump as the country veers towards a shutdown. The election angle is whether this changes voter attention, campaign strategy or party messaging beyond the immediate news cycle.",
-      "key_data": [
-        "Key people or organizations: Trump, Ukraine",
-        "Politics desk signal: election, campaign, ukraine",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Rubio backs Trump's troop, Ukraine aid threats",
-        "Source context: The top US diplomat doubles down on remarks by President Donald Trump as the country veers towards a shutdown. The election angle is whether this..."
+        "Story focus: House blocks latest Trump impeachment effort from Rep. Al Green",
+        "Source context: The Texas Democrat accused the president of waging an unauthorized war against Iran. The key question is leverage: the next votes, negotiations and..."
       ],
       "why_it_matters": [
         "This could affect legislative leverage, policy timing or party strategy.",
@@ -312,14 +282,44 @@
         "Track vote counts, committee movement, leadership pressure and amendment fights.",
         "Separate official action from political messaging."
       ],
+      "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
+      "source_feed": "https://www.cbsnews.com/latest/rss/politics",
+      "source_name": "CBS News",
+      "published": "Wed, 09 Dec 2026 17:40:56 -0500",
+      "age_hours": "0.36",
+      "freshness_status": "fresh",
+      "editorial_score": "116",
+      "urgency": ""
+    },
+    {
+      "headline": "US House passes stopgap funding bill as government shutdown looms",
+      "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss",
+      "snapshot": "Unclear if measure, which does not include limits on Iran war funding, will proceed in Senate before Friday deadline. The key question is leverage: the next votes, negotiations and public pressure points will determine whether this becomes policy movement or political positioning.",
+      "key_data": [
+        "Key people or organizations: US House, Iran, Senate",
+        "Politics desk signal: senate, house",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: US House passes stopgap funding bill as government shutdown looms",
+        "Source context: Unclear if measure, which does not include limits on Iran war funding, will proceed in Senate before Friday deadline. The key question is leverage:..."
+      ],
+      "why_it_matters": [
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving US House.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
+      ],
       "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
       "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_name": "Al Jazeera",
-      "published": "Wed, 09 Dec 2026 18:52:51 +0000",
-      "age_hours": "0.63",
+      "published": "Wed, 09 Dec 2026 20:02:41 +0000",
+      "age_hours": "3.00",
       "freshness_status": "fresh",
-      "editorial_score": "90",
-      "urgency": "DEVELOPING"
+      "editorial_score": "102",
+      "urgency": "BREAKING"
     }
   ],
   "key_storylines": [
@@ -353,7 +353,7 @@
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
       "published": "Wed, 09 Dec 2026 09:17:00 -0500",
-      "age_hours": "5.23",
+      "age_hours": "8.76",
       "freshness_status": "fresh",
       "editorial_score": "126",
       "urgency": "BREAKING"
@@ -383,7 +383,7 @@
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
       "published": "Wed, 09 Dec 2026 17:51:34 +0000",
-      "age_hours": "1.65",
+      "age_hours": "5.18",
       "freshness_status": "fresh",
       "editorial_score": "123",
       "urgency": "BREAKING"
@@ -413,21 +413,21 @@
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
       "published": "Wed, 09 Dec 2026 16:50:43 +0000",
-      "age_hours": "2.67",
+      "age_hours": "6.20",
       "freshness_status": "fresh",
       "editorial_score": "121",
       "urgency": ""
     },
     {
-      "headline": "House passes narrow short-term funding bill to avoid shutdown",
-      "url": "https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/",
-      "snapshot": "The Senate is pursuing a broader package ahead of the Friday shutdown deadline. The key question is leverage: the next votes, negotiations and public pressure points will determine whether this becomes policy movement or political positioning.",
+      "headline": "House blocks latest Trump impeachment effort from Rep. Al Green",
+      "url": "https://www.cbsnews.com/news/house-trump-impeachment-al-green/",
+      "snapshot": "The Texas Democrat accused the president of waging an unauthorized war against Iran. The key question is leverage: the next votes, negotiations and public pressure points will determine whether this becomes policy movement or political positioning.",
       "key_data": [
-        "Key people or organizations: Senate",
-        "Politics desk signal: senate, house",
+        "Key people or organizations: Trump, Al Green",
+        "Politics desk signal: house",
         "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: House passes narrow short-term funding bill to avoid shutdown",
-        "Source context: The Senate is pursuing a broader package ahead of the Friday shutdown deadline. The key question is leverage: the next votes, negotiations and public..."
+        "Story focus: House blocks latest Trump impeachment effort from Rep. Al Green",
+        "Source context: The Texas Democrat accused the president of waging an unauthorized war against Iran. The key question is leverage: the next votes, negotiations and..."
       ],
       "why_it_matters": [
         "This could affect legislative leverage, policy timing or party strategy.",
@@ -435,17 +435,47 @@
         "Editors should watch for the gap between messaging and actual governing outcomes."
       ],
       "what_to_watch": [
-        "Watch for the next official action involving Senate.",
+        "Watch for the next official action involving Trump.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
+      "source_feed": "https://www.cbsnews.com/latest/rss/politics",
+      "source_name": "CBS News",
+      "published": "Wed, 09 Dec 2026 17:40:56 -0500",
+      "age_hours": "0.36",
+      "freshness_status": "fresh",
+      "editorial_score": "116",
+      "urgency": ""
+    },
+    {
+      "headline": "US House passes stopgap funding bill as government shutdown looms",
+      "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss",
+      "snapshot": "Unclear if measure, which does not include limits on Iran war funding, will proceed in Senate before Friday deadline. The key question is leverage: the next votes, negotiations and public pressure points will determine whether this becomes policy movement or political positioning.",
+      "key_data": [
+        "Key people or organizations: US House, Iran, Senate",
+        "Politics desk signal: senate, house",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: US House passes stopgap funding bill as government shutdown looms",
+        "Source context: Unclear if measure, which does not include limits on Iran war funding, will proceed in Senate before Friday deadline. The key question is leverage:..."
+      ],
+      "why_it_matters": [
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving US House.",
         "Track vote counts, committee movement, leadership pressure and amendment fights.",
         "Separate official action from political messaging."
       ],
       "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
-      "source_feed": "https://www.cbsnews.com/latest/rss/politics",
-      "source_name": "CBS News",
-      "published": "Wed, 09 Dec 2026 13:59:32 -0500",
-      "age_hours": "0.52",
+      "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
+      "source_name": "Al Jazeera",
+      "published": "Wed, 09 Dec 2026 20:02:41 +0000",
+      "age_hours": "3.00",
       "freshness_status": "fresh",
-      "editorial_score": "116",
+      "editorial_score": "102",
       "urgency": "BREAKING"
     },
     {
@@ -473,40 +503,10 @@
       "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_name": "Al Jazeera",
       "published": "Wed, 09 Dec 2026 18:52:51 +0000",
-      "age_hours": "0.63",
+      "age_hours": "4.16",
       "freshness_status": "fresh",
       "editorial_score": "90",
       "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "Dani Alves's rape conviction reversal confirmed by Spanish Supreme Court",
-      "url": "https://www.aljazeera.com/sports/2026/12/9/dani-alvess-rape-conviction-reversal-confirmed-by-spanish-supreme-court?traffic_source=rss",
-      "snapshot": "Spain's top court reversed the decision on the basis of 'sufficient evidence to convict' the Brazilian footballer. The broader significance is institutional: court action can alter policy timelines, executive authority, legal precedent and the political incentives around the issue.",
-      "key_data": [
-        "Key people or organizations: Dani Alves, Spanish Supreme Court",
-        "Politics desk signal: supreme court, court",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Dani Alves's rape conviction reversal confirmed by Spanish Supreme Court",
-        "Source context: Spain's top court reversed the decision on the basis of 'sufficient evidence to convict' the Brazilian footballer. The broader significance is..."
-      ],
-      "why_it_matters": [
-        "This has legal and institutional consequences beyond one news cycle.",
-        "Court action can change policy timelines, executive authority, precedent and accountability pressure.",
-        "Editors should frame the story around who gains power and who faces new limits."
-      ],
-      "what_to_watch": [
-        "Watch for the next official action involving Dani Alves.",
-        "Track filings, rulings, appeals and agency responses.",
-        "Separate official action from political messaging."
-      ],
-      "editor_note": "Institutional accountability angle: legal process, precedent and limits on power.",
-      "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
-      "source_name": "Al Jazeera",
-      "published": "Wed, 09 Dec 2026 15:08:01 +0000",
-      "age_hours": "4.38",
-      "freshness_status": "fresh",
-      "editorial_score": "70",
-      "urgency": ""
     }
   ],
   "editorial_brain": {
