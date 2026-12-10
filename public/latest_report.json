@@ -1,448 +1,508 @@
 {
   "site": "Global Politics Report",
   "vertical": "Politics",
-  "headline": "Storms claim more victims as they batter Gaza’s displaced population",
-  "snapshot": "At least 15 people have died as a result of the winds and rain lashing the enclave.",
-  "updated_at": "2026-12-10 03:06:35 AM ET",
-  "generated_at": "2026-12-10 03:06:35 AM ET",
+  "headline": "Trump lets Congress flail as shutdown fight nears deadline",
+  "snapshot": "President Trump has been publicly sitting on the sidelines as the House and Senate battle over government funding, leaving both chambers to clash over the best approach to avert a shutdown before the Friday deadline. The Senate has been pushing for a megabill that would lump... The key question is leverage: the next votes, negotiations and public pressure points will determine...",
+  "updated_at": "2026-12-10 03:38:22 AM ET",
+  "generated_at": "2026-12-10 03:38:22 AM ET",
   "video_url": "https://www.youtube.com/embed/21X5lGlDOfg?rel=0&autoplay=1&mute=1",
   "freshness": {
     "max_live_story_age_hours": 12,
     "max_editor_story_age_hours": 36,
     "max_public_fallback_age_hours": 72,
-    "total_items_checked": 177,
-    "live_fresh_items": 75,
-    "editor_fresh_items": 176,
-    "public_fallback_items": 177,
-    "stale_or_blocked_items": 102,
+    "total_items_checked": 152,
+    "live_fresh_items": 71,
+    "editor_fresh_items": 151,
+    "public_fallback_items": 151,
+    "stale_or_blocked_items": 81,
     "unknown_date_items": 0,
-    "last_checked": "2026-12-10 03:06:35 AM ET"
+    "last_checked": "2026-12-10 03:38:22 AM ET"
   },
   "live_newsroom": [
     {
-      "headline": "Storms claim more victims as they batter Gaza’s displaced population",
-      "url": "https://www.aljazeera.com/news/2026/12/10/storms-claim-more-victims-as-they-batter-gazas-displaced-population?traffic_source=rss",
-      "snapshot": "At least 15 people have died as a result of the winds and rain lashing the enclave.",
+      "headline": "Senate Democrats block 'shell bill' to fund government, avoid shutdown",
+      "url": "https://thehill.com/homenews/senate/6270332-senate-democrats-block-thune-funding-bill/",
+      "snapshot": "Senate Democrats on Wednesday blocked a \"shell bill\" that Senate Majority Leader John Thune (R-S.D.) brought to the floor in hope of passing a broad government funding package before Friday's deadline. The Senate voted 45 to 50 to defeat a cloture motion to advance the... The key question is leverage: the next votes, negotiations and public pressure points will determine...",
       "key_data": [
-        "Source: Al Jazeera",
-        "Politics desk: Foreign Policy",
-        "Published: Dec. 10, 2026 at 02:25 AM ET"
+        "Key people or organizations: Senate Democrats, Senate Majority Leader John, Senate",
+        "Specific figures mentioned: 45, 50",
+        "Politics desk signal: senate",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: Senate Democrats block 'shell bill' to fund government, avoid shutdown"
       ],
       "why_it_matters": [
-        "This development may affect alliances, security commitments or diplomatic leverage.",
-        "The practical test is whether official decisions follow the public statements and political reaction."
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
       ],
       "what_to_watch": [
-        "Watch for official documents, votes, rulings or agency actions.",
-        "Track responses from elected officials, courts, campaigns and affected institutions."
+        "Watch for the next official action involving Senate Democrats.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
       ],
-      "editor_note": "Developing foreign policy story; prioritize verified official action and source reporting.",
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+      "source_feed": "https://thehill.com/feed/",
+      "source_name": "The Hill",
+      "published": "Wed, 09 Dec 2026 23:58:58 +0000",
+      "age_hours": "8.66",
+      "freshness_status": "fresh",
+      "editorial_score": "137",
+      "urgency": "BREAKING"
+    },
+    {
+      "headline": "Trump lets Congress flail as shutdown fight nears deadline",
+      "url": "https://thehill.com/homenews/administration/6270528-trump-stays-sidelines-funding-battle/",
+      "snapshot": "President Trump has been publicly sitting on the sidelines as the House and Senate battle over government funding, leaving both chambers to clash over the best approach to avert a shutdown before the Friday deadline. The Senate has been pushing for a megabill that would lump... The key question is leverage: the next votes, negotiations and public pressure points will determine...",
+      "key_data": [
+        "Key people or organizations: Trump, Congress, President Trump",
+        "Politics desk signal: congress, senate, house",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: Trump lets Congress flail as shutdown fight nears deadline",
+        "Source context: President Trump has been publicly sitting on the sidelines as the House and Senate battle over government funding, leaving both chambers to clash..."
+      ],
+      "why_it_matters": [
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Trump.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+      "source_feed": "https://thehill.com/feed/",
+      "source_name": "The Hill",
+      "published": "Thu, 10 Dec 2026 00:43:46 +0000",
+      "age_hours": "7.91",
+      "freshness_status": "fresh",
+      "editorial_score": "141",
+      "urgency": "BREAKING"
+    },
+    {
+      "headline": "House passes bill to avoid shutdown as broader Senate deal stalls",
+      "url": "https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/",
+      "snapshot": "The Senate is pursuing a broader package ahead of the Friday shutdown deadline. The key question is leverage: the next votes, negotiations and public pressure points will determine whether this becomes policy movement or political positioning.",
+      "key_data": [
+        "Key people or organizations: Senate",
+        "Politics desk signal: senate, house",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: House passes bill to avoid shutdown as broader Senate deal stalls",
+        "Source context: The Senate is pursuing a broader package ahead of the Friday shutdown deadline. The key question is leverage: the next votes, negotiations and public..."
+      ],
+      "why_it_matters": [
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Senate.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+      "source_feed": "https://www.cbsnews.com/latest/rss/politics",
+      "source_name": "CBS News",
+      "published": "Thu, 10 Dec 2026 00:45:35 -0500",
+      "age_hours": "2.88",
+      "freshness_status": "fresh",
+      "editorial_score": "134",
+      "urgency": "BREAKING"
+    },
+    {
+      "headline": "Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows",
+      "url": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows?traffic_source=rss",
+      "snapshot": "Government forces said 133 air strikes had been carried out against the Houthis in Sanaa over a 24-hour period.",
+      "key_data": [
+        "Key people or organizations: Air, Sanaa, Saudi Arabia, Houthis",
+        "Specific figures mentioned: 133, 24",
+        "Story focus: Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows",
+        "Source context: Government forces said 133 air strikes had been carried out against the Houthis in Sanaa over a 24-hour period."
+      ],
+      "why_it_matters": [
+        "This affects the balance of power, policy debate or public trust.",
+        "The newsroom should identify who gains leverage and who faces accountability.",
+        "Editors should connect the story to the next governing, legal or electoral consequence."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Air.",
+        "Track responses from lawmakers, courts, agencies or campaigns.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
       "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_name": "Al Jazeera",
-      "published": "Thu, 10 Dec 2026 07:25:54 +0000",
-      "age_hours": "0.68",
+      "published": "Thu, 10 Dec 2026 03:42:56 +0000",
+      "age_hours": "4.92",
       "freshness_status": "fresh",
-      "editorial_score": "99",
+      "editorial_score": "58",
       "urgency": "DEVELOPING"
     },
     {
-      "headline": "Trump rejects calls to take troops out of Iran conflict",
-      "url": "https://thehill.com/homenews/administration/6270666-trump-rejects-iran-troop-withdrawal/",
-      "snapshot": "President Trump on Wednesday rejected calls to pull U.S. troops out of the Iran war, as Democratic lawmakers seek to include a proposal to defund offensive military operations against Iran as part of a potential deal to fund the government and prevent a shutdown later in the week. “We’re in the process of winning the…",
+      "headline": "Rubio calls Zelenskyy \"ungrateful\" after Trump admin. comments",
+      "url": "https://www.cbsnews.com/news/rubio-zelenskyy-ungrateful-trump-ukraine-russia/",
+      "snapshot": "One day after Ukrainian President Volodymyr Zelenskyy said the Trump administration doesn't want Ukraine to win its war with Russia, Secretary of State Marco Rubio chided Zelenskyy for his \"ungrateful statement.\" The election angle is whether this changes voter attention, campaign strategy or party messaging beyond the immediate news cycle.",
       "key_data": [
-        "Source: The Hill",
-        "Politics desk: Congress",
-        "Published: Dec. 09, 2026 at 10:50 PM ET"
+        "Key people or organizations: Rubio, Zelenskyy, Trump",
+        "Politics desk signal: election, campaign, ukraine",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: Rubio calls Zelenskyy \"ungrateful\" after Trump admin. comments",
+        "Source context: One day after Ukrainian President Volodymyr Zelenskyy said the Trump administration doesn't want Ukraine to win its war with Russia, Secretary of..."
       ],
       "why_it_matters": [
-        "This development may affect legislative leverage, negotiations or the timing of government action.",
-        "The practical test is whether official decisions follow the public statements and political reaction."
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
       ],
       "what_to_watch": [
-        "Watch for official documents, votes, rulings or agency actions.",
-        "Track responses from elected officials, courts, campaigns and affected institutions."
+        "Watch for the next official action involving Rubio.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
       ],
-      "editor_note": "Developing congress story; prioritize verified official action and source reporting.",
-      "source_feed": "https://thehill.com/feed/",
-      "source_name": "The Hill",
-      "published": "Thu, 10 Dec 2026 03:50:08 +0000",
-      "age_hours": "4.27",
+      "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
+      "source_feed": "https://www.cbsnews.com/latest/rss/politics",
+      "source_name": "CBS News",
+      "published": "Wed, 09 Dec 2026 17:48:00 -0500",
+      "age_hours": "9.84",
       "freshness_status": "fresh",
-      "editorial_score": "96",
-      "urgency": ""
-    },
-    {
-      "headline": "Trump’s Attorney General Pushes New York to Accept Federal Agents to Combat Subway Crime",
-      "url": "https://www.nytimes.com/2026/12/09/us/politics/new-york-subway-attack-blanche-mamdani.html",
-      "snapshot": "“The only path forward” was a surge of federal law enforcement, the U.S. attorney general said in a letter to Mayor Zohran Mamdani, echoing an offer President Trump made to the mayor.",
-      "key_data": [
-        "Source: The New York Times",
-        "Politics desk: Government",
-        "Published: Dec. 09, 2026 at 10:35 PM ET"
-      ],
-      "why_it_matters": [
-        "This development may affect executive authority, public policy or government accountability.",
-        "The practical test is whether official decisions follow the public statements and political reaction."
-      ],
-      "what_to_watch": [
-        "Watch for official documents, votes, rulings or agency actions.",
-        "Track responses from elected officials, courts, campaigns and affected institutions."
-      ],
-      "editor_note": "Developing government story; prioritize verified official action and source reporting.",
-      "source_feed": "https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml",
-      "source_name": "The New York Times",
-      "published": "Thu, 10 Dec 2026 03:35:32 +0000",
-      "age_hours": "4.52",
-      "freshness_status": "fresh",
-      "editorial_score": "95",
-      "urgency": ""
-    },
-    {
-      "headline": "House passes bill that would ban lawmakers from buying stocks",
-      "url": "https://www.npr.org/2026/12/09/nx-s1-6070728/congress-stock-trading-ban",
-      "snapshot": "The bill would bar lawmakers from stock purchases, but also apply to the president, vice president and members of the Supreme Court.",
-      "key_data": [
-        "Source: NPR Politics",
-        "Politics desk: Congress",
-        "Published: Dec. 09, 2026 at 09:07 PM ET"
-      ],
-      "why_it_matters": [
-        "This development may affect legislative leverage, negotiations or the timing of government action.",
-        "The practical test is whether official decisions follow the public statements and political reaction."
-      ],
-      "what_to_watch": [
-        "Watch for official documents, votes, rulings or agency actions.",
-        "Track responses from elected officials, courts, campaigns and affected institutions."
-      ],
-      "editor_note": "Developing congress story; prioritize verified official action and source reporting.",
-      "source_feed": "https://feeds.npr.org/1014/rss.xml",
-      "source_name": "NPR Politics",
-      "published": "Wed, 09 Dec 2026 21:07:07 -0500",
-      "age_hours": "5.99",
-      "freshness_status": "fresh",
-      "editorial_score": "94",
-      "urgency": ""
-    },
-    {
-      "headline": "'I don't think Vance has it in the bag' - some top Republicans sceptical of VP's 2028 chances",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn9g0141wo?at_medium=RSS&at_campaign=rss",
-      "snapshot": "Vance’s statements after the party's midterms defeat have rankled some, while others are waiting to see how the race shapes up.",
-      "key_data": [
-        "Source: BBC News",
-        "Politics desk: Policy",
-        "Published: Dec. 09, 2026 at 07:30 PM ET"
-      ],
-      "why_it_matters": [
-        "This development may affect public policy, political strategy or institutional decision-making.",
-        "The practical test is whether official decisions follow the public statements and political reaction."
-      ],
-      "what_to_watch": [
-        "Watch for official documents, votes, rulings or agency actions.",
-        "Track responses from elected officials, courts, campaigns and affected institutions."
-      ],
-      "editor_note": "Developing policy story; prioritize verified official action and source reporting.",
-      "source_feed": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
-      "source_name": "BBC News",
-      "published": "Thu, 10 Dec 2026 00:30:51 GMT",
-      "age_hours": "7.60",
-      "freshness_status": "fresh",
-      "editorial_score": "92",
+      "editorial_score": "124",
       "urgency": ""
     }
   ],
   "editor_signals": [
     {
-      "headline": "‘Lives are like hell’: Gaza’s children forced to grow up before their time",
-      "url": "https://www.aljazeera.com/news/2026/12/10/lives-are-like-hell-gazas-children-forced-to-grow-up-before-their-time?traffic_source=rss",
-      "snapshot": "Children in Gaza shoulder adult responsibilities amid loss, displacement, and trauma.",
+      "headline": "Trump lets Congress flail as shutdown fight nears deadline",
+      "url": "https://thehill.com/homenews/administration/6270528-trump-stays-sidelines-funding-battle/",
+      "snapshot": "President Trump has been publicly sitting on the sidelines as the House and Senate battle over government funding, leaving both chambers to clash over the best approach to avert a shutdown before the Friday deadline. The Senate has been pushing for a megabill that would lump... The key question is leverage: the next votes, negotiations and public pressure points will determine...",
       "key_data": [
-        "Source: Al Jazeera",
-        "Politics desk: Foreign Policy",
-        "Published: Dec. 10, 2026 at 01:39 AM ET"
+        "Key people or organizations: Trump, Congress, President Trump",
+        "Politics desk signal: congress, senate, house",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: Trump lets Congress flail as shutdown fight nears deadline",
+        "Source context: President Trump has been publicly sitting on the sidelines as the House and Senate battle over government funding, leaving both chambers to clash..."
       ],
       "why_it_matters": [
-        "This development may affect alliances, security commitments or diplomatic leverage.",
-        "The practical test is whether official decisions follow the public statements and political reaction."
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
       ],
       "what_to_watch": [
-        "Watch for official documents, votes, rulings or agency actions.",
-        "Track responses from elected officials, courts, campaigns and affected institutions."
+        "Watch for the next official action involving Trump.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
       ],
-      "editor_note": "Developing foreign policy story; prioritize verified official action and source reporting.",
-      "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
-      "source_name": "Al Jazeera",
-      "published": "Thu, 10 Dec 2026 06:39:53 +0000",
-      "age_hours": "1.45",
-      "freshness_status": "fresh",
-      "editorial_score": "99",
-      "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "Vance to Hannity on 2028 presidential run: ‘I don’t know’",
-      "url": "https://thehill.com/homenews/campaign/6270632-vance-undecided-2028-presidential-run/",
-      "snapshot": "Vice President Vance on Wednesday told Fox News’s Sean Hannity that he will determine whether he chooses to run for the Republican nomination for president in 2028, but said he’s unsure if he will toss his hat in the ring. “All right, but the real question is are you going to run?” Hannity asked the…",
-      "key_data": [
-        "Source: The Hill",
-        "Politics desk: Government",
-        "Published: Dec. 09, 2026 at 10:16 PM ET"
-      ],
-      "why_it_matters": [
-        "This development may affect executive authority, public policy or government accountability.",
-        "The practical test is whether official decisions follow the public statements and political reaction."
-      ],
-      "what_to_watch": [
-        "Watch for official documents, votes, rulings or agency actions.",
-        "Track responses from elected officials, courts, campaigns and affected institutions."
-      ],
-      "editor_note": "Developing government story; prioritize verified official action and source reporting.",
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
-      "published": "Thu, 10 Dec 2026 03:16:06 +0000",
-      "age_hours": "4.84",
+      "published": "Thu, 10 Dec 2026 00:43:46 +0000",
+      "age_hours": "7.91",
       "freshness_status": "fresh",
-      "editorial_score": "95",
+      "editorial_score": "141",
+      "urgency": "BREAKING"
+    },
+    {
+      "headline": "Senate Democrats block 'shell bill' to fund government, avoid shutdown",
+      "url": "https://thehill.com/homenews/senate/6270332-senate-democrats-block-thune-funding-bill/",
+      "snapshot": "Senate Democrats on Wednesday blocked a \"shell bill\" that Senate Majority Leader John Thune (R-S.D.) brought to the floor in hope of passing a broad government funding package before Friday's deadline. The Senate voted 45 to 50 to defeat a cloture motion to advance the... The key question is leverage: the next votes, negotiations and public pressure points will determine...",
+      "key_data": [
+        "Key people or organizations: Senate Democrats, Senate Majority Leader John, Senate",
+        "Specific figures mentioned: 45, 50",
+        "Politics desk signal: senate",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: Senate Democrats block 'shell bill' to fund government, avoid shutdown"
+      ],
+      "why_it_matters": [
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Senate Democrats.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+      "source_feed": "https://thehill.com/feed/",
+      "source_name": "The Hill",
+      "published": "Wed, 09 Dec 2026 23:58:58 +0000",
+      "age_hours": "8.66",
+      "freshness_status": "fresh",
+      "editorial_score": "137",
+      "urgency": "BREAKING"
+    },
+    {
+      "headline": "House passes bill to avoid shutdown as broader Senate deal stalls",
+      "url": "https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/",
+      "snapshot": "The Senate is pursuing a broader package ahead of the Friday shutdown deadline. The key question is leverage: the next votes, negotiations and public pressure points will determine whether this becomes policy movement or political positioning.",
+      "key_data": [
+        "Key people or organizations: Senate",
+        "Politics desk signal: senate, house",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: House passes bill to avoid shutdown as broader Senate deal stalls",
+        "Source context: The Senate is pursuing a broader package ahead of the Friday shutdown deadline. The key question is leverage: the next votes, negotiations and public..."
+      ],
+      "why_it_matters": [
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Senate.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+      "source_feed": "https://www.cbsnews.com/latest/rss/politics",
+      "source_name": "CBS News",
+      "published": "Thu, 10 Dec 2026 00:45:35 -0500",
+      "age_hours": "2.88",
+      "freshness_status": "fresh",
+      "editorial_score": "134",
+      "urgency": "BREAKING"
+    },
+    {
+      "headline": "Rubio calls Zelenskyy \"ungrateful\" after Trump admin. comments",
+      "url": "https://www.cbsnews.com/news/rubio-zelenskyy-ungrateful-trump-ukraine-russia/",
+      "snapshot": "One day after Ukrainian President Volodymyr Zelenskyy said the Trump administration doesn't want Ukraine to win its war with Russia, Secretary of State Marco Rubio chided Zelenskyy for his \"ungrateful statement.\" The election angle is whether this changes voter attention, campaign strategy or party messaging beyond the immediate news cycle.",
+      "key_data": [
+        "Key people or organizations: Rubio, Zelenskyy, Trump",
+        "Politics desk signal: election, campaign, ukraine",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: Rubio calls Zelenskyy \"ungrateful\" after Trump admin. comments",
+        "Source context: One day after Ukrainian President Volodymyr Zelenskyy said the Trump administration doesn't want Ukraine to win its war with Russia, Secretary of..."
+      ],
+      "why_it_matters": [
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Rubio.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
+      "source_feed": "https://www.cbsnews.com/latest/rss/politics",
+      "source_name": "CBS News",
+      "published": "Wed, 09 Dec 2026 17:48:00 -0500",
+      "age_hours": "9.84",
+      "freshness_status": "fresh",
+      "editorial_score": "124",
       "urgency": ""
     },
     {
-      "headline": "Supreme Court Justices Appear Skeptical of Trump’s Third-Country Deportation Process",
-      "url": "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-third-country-deportations.html",
-      "snapshot": "A majority of the justices questioned whether migrants were provided enough notice before the Trump administration sent them to third countries.",
+      "headline": "Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows",
+      "url": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows?traffic_source=rss",
+      "snapshot": "Government forces said 133 air strikes had been carried out against the Houthis in Sanaa over a 24-hour period.",
       "key_data": [
-        "Source: The New York Times",
-        "Politics desk: Court",
-        "Published: Dec. 09, 2026 at 10:04 PM ET"
+        "Key people or organizations: Air, Sanaa, Saudi Arabia, Houthis",
+        "Specific figures mentioned: 133, 24",
+        "Story focus: Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows",
+        "Source context: Government forces said 133 air strikes had been carried out against the Houthis in Sanaa over a 24-hour period."
       ],
       "why_it_matters": [
-        "This development may affect legal authority, enforcement or the balance of institutional power.",
-        "The practical test is whether official decisions follow the public statements and political reaction."
+        "This affects the balance of power, policy debate or public trust.",
+        "The newsroom should identify who gains leverage and who faces accountability.",
+        "Editors should connect the story to the next governing, legal or electoral consequence."
       ],
       "what_to_watch": [
-        "Watch for official documents, votes, rulings or agency actions.",
-        "Track responses from elected officials, courts, campaigns and affected institutions."
+        "Watch for the next official action involving Air.",
+        "Track responses from lawmakers, courts, agencies or campaigns.",
+        "Separate official action from political messaging."
       ],
-      "editor_note": "Developing courts story; prioritize verified official action and source reporting.",
-      "source_feed": "https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml",
-      "source_name": "The New York Times",
-      "published": "Thu, 10 Dec 2026 03:04:29 +0000",
-      "age_hours": "5.04",
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+      "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
+      "source_name": "Al Jazeera",
+      "published": "Thu, 10 Dec 2026 03:42:56 +0000",
+      "age_hours": "4.92",
       "freshness_status": "fresh",
-      "editorial_score": "95",
-      "urgency": ""
-    },
-    {
-      "headline": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
-      "url": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary",
-      "snapshot": "In a regulatory filing, the company said Huang also forfeited $189 million in shares and that multiple federal and state investigations are underway as a national security scandal grows.",
-      "key_data": [
-        "Source: NPR Politics",
-        "Politics desk: Policy",
-        "Published: Dec. 09, 2026 at 06:47 PM ET"
-      ],
-      "why_it_matters": [
-        "This development may affect public policy, political strategy or institutional decision-making.",
-        "The practical test is whether official decisions follow the public statements and political reaction."
-      ],
-      "what_to_watch": [
-        "Watch for official documents, votes, rulings or agency actions.",
-        "Track responses from elected officials, courts, campaigns and affected institutions."
-      ],
-      "editor_note": "Developing policy story; prioritize verified official action and source reporting.",
-      "source_feed": "https://feeds.npr.org/1014/rss.xml",
-      "source_name": "NPR Politics",
-      "published": "Wed, 09 Dec 2026 18:47:39 -0500",
-      "age_hours": "8.32",
-      "freshness_status": "fresh",
-      "editorial_score": "92",
-      "urgency": ""
-    },
-    {
-      "headline": "Mitch McConnell makes first Senate speech since medical leave",
-      "url": "https://www.bbc.co.uk/news/videos/c3pw4p4e8wwdo?at_medium=RSS&at_campaign=rss",
-      "snapshot": "The longtime senator's extended absence earlier this year provoked rampant speculation about his health.",
-      "key_data": [
-        "Source: BBC News",
-        "Politics desk: Congress",
-        "Published: Dec. 09, 2026 at 04:29 PM ET"
-      ],
-      "why_it_matters": [
-        "This development may affect legislative leverage, negotiations or the timing of government action.",
-        "The practical test is whether official decisions follow the public statements and political reaction."
-      ],
-      "what_to_watch": [
-        "Watch for official documents, votes, rulings or agency actions.",
-        "Track responses from elected officials, courts, campaigns and affected institutions."
-      ],
-      "editor_note": "Developing congress story; prioritize verified official action and source reporting.",
-      "source_feed": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
-      "source_name": "BBC News",
-      "published": "Wed, 09 Dec 2026 21:29:31 GMT",
-      "age_hours": "10.62",
-      "freshness_status": "fresh",
-      "editorial_score": "89",
-      "urgency": ""
+      "editorial_score": "58",
+      "urgency": "DEVELOPING"
     }
   ],
   "key_storylines": [
-    "Storms claim more victims as they batter Gaza’s displaced population",
-    "Trump rejects calls to take troops out of Iran conflict",
-    "Trump’s Attorney General Pushes New York to Accept Federal Agents to Combat Subway Crime"
+    "Trump lets Congress flail as shutdown fight nears deadline",
+    "Senate Democrats block 'shell bill' to fund government, avoid shutdown",
+    "House passes bill to avoid shutdown as broader Senate deal stalls"
   ],
   "sections": [
     {
-      "headline": "Storms claim more victims as they batter Gaza’s displaced population",
-      "url": "https://www.aljazeera.com/news/2026/12/10/storms-claim-more-victims-as-they-batter-gazas-displaced-population?traffic_source=rss",
-      "snapshot": "At least 15 people have died as a result of the winds and rain lashing the enclave.",
+      "headline": "Trump lets Congress flail as shutdown fight nears deadline",
+      "url": "https://thehill.com/homenews/administration/6270528-trump-stays-sidelines-funding-battle/",
+      "snapshot": "President Trump has been publicly sitting on the sidelines as the House and Senate battle over government funding, leaving both chambers to clash over the best approach to avert a shutdown before the Friday deadline. The Senate has been pushing for a megabill that would lump... The key question is leverage: the next votes, negotiations and public pressure points will determine...",
       "key_data": [
-        "Source: Al Jazeera",
-        "Politics desk: Foreign Policy",
-        "Published: Dec. 10, 2026 at 02:25 AM ET"
+        "Key people or organizations: Trump, Congress, President Trump",
+        "Politics desk signal: congress, senate, house",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: Trump lets Congress flail as shutdown fight nears deadline",
+        "Source context: President Trump has been publicly sitting on the sidelines as the House and Senate battle over government funding, leaving both chambers to clash..."
       ],
       "why_it_matters": [
-        "This development may affect alliances, security commitments or diplomatic leverage.",
-        "The practical test is whether official decisions follow the public statements and political reaction."
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
       ],
       "what_to_watch": [
-        "Watch for official documents, votes, rulings or agency actions.",
-        "Track responses from elected officials, courts, campaigns and affected institutions."
+        "Watch for the next official action involving Trump.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
       ],
-      "editor_note": "Developing foreign policy story; prioritize verified official action and source reporting.",
-      "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
-      "source_name": "Al Jazeera",
-      "published": "Thu, 10 Dec 2026 07:25:54 +0000",
-      "age_hours": "0.68",
-      "freshness_status": "fresh",
-      "editorial_score": "99",
-      "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "Trump rejects calls to take troops out of Iran conflict",
-      "url": "https://thehill.com/homenews/administration/6270666-trump-rejects-iran-troop-withdrawal/",
-      "snapshot": "President Trump on Wednesday rejected calls to pull U.S. troops out of the Iran war, as Democratic lawmakers seek to include a proposal to defund offensive military operations against Iran as part of a potential deal to fund the government and prevent a shutdown later in the week. “We’re in the process of winning the…",
-      "key_data": [
-        "Source: The Hill",
-        "Politics desk: Congress",
-        "Published: Dec. 09, 2026 at 10:50 PM ET"
-      ],
-      "why_it_matters": [
-        "This development may affect legislative leverage, negotiations or the timing of government action.",
-        "The practical test is whether official decisions follow the public statements and political reaction."
-      ],
-      "what_to_watch": [
-        "Watch for official documents, votes, rulings or agency actions.",
-        "Track responses from elected officials, courts, campaigns and affected institutions."
-      ],
-      "editor_note": "Developing congress story; prioritize verified official action and source reporting.",
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
-      "published": "Thu, 10 Dec 2026 03:50:08 +0000",
-      "age_hours": "4.27",
+      "published": "Thu, 10 Dec 2026 00:43:46 +0000",
+      "age_hours": "7.91",
       "freshness_status": "fresh",
-      "editorial_score": "96",
+      "editorial_score": "141",
+      "urgency": "BREAKING"
+    },
+    {
+      "headline": "Senate Democrats block 'shell bill' to fund government, avoid shutdown",
+      "url": "https://thehill.com/homenews/senate/6270332-senate-democrats-block-thune-funding-bill/",
+      "snapshot": "Senate Democrats on Wednesday blocked a \"shell bill\" that Senate Majority Leader John Thune (R-S.D.) brought to the floor in hope of passing a broad government funding package before Friday's deadline. The Senate voted 45 to 50 to defeat a cloture motion to advance the... The key question is leverage: the next votes, negotiations and public pressure points will determine...",
+      "key_data": [
+        "Key people or organizations: Senate Democrats, Senate Majority Leader John, Senate",
+        "Specific figures mentioned: 45, 50",
+        "Politics desk signal: senate",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: Senate Democrats block 'shell bill' to fund government, avoid shutdown"
+      ],
+      "why_it_matters": [
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Senate Democrats.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+      "source_feed": "https://thehill.com/feed/",
+      "source_name": "The Hill",
+      "published": "Wed, 09 Dec 2026 23:58:58 +0000",
+      "age_hours": "8.66",
+      "freshness_status": "fresh",
+      "editorial_score": "137",
+      "urgency": "BREAKING"
+    },
+    {
+      "headline": "House passes bill to avoid shutdown as broader Senate deal stalls",
+      "url": "https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/",
+      "snapshot": "The Senate is pursuing a broader package ahead of the Friday shutdown deadline. The key question is leverage: the next votes, negotiations and public pressure points will determine whether this becomes policy movement or political positioning.",
+      "key_data": [
+        "Key people or organizations: Senate",
+        "Politics desk signal: senate, house",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: House passes bill to avoid shutdown as broader Senate deal stalls",
+        "Source context: The Senate is pursuing a broader package ahead of the Friday shutdown deadline. The key question is leverage: the next votes, negotiations and public..."
+      ],
+      "why_it_matters": [
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Senate.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+      "source_feed": "https://www.cbsnews.com/latest/rss/politics",
+      "source_name": "CBS News",
+      "published": "Thu, 10 Dec 2026 00:45:35 -0500",
+      "age_hours": "2.88",
+      "freshness_status": "fresh",
+      "editorial_score": "134",
+      "urgency": "BREAKING"
+    },
+    {
+      "headline": "Rubio calls Zelenskyy \"ungrateful\" after Trump admin. comments",
+      "url": "https://www.cbsnews.com/news/rubio-zelenskyy-ungrateful-trump-ukraine-russia/",
+      "snapshot": "One day after Ukrainian President Volodymyr Zelenskyy said the Trump administration doesn't want Ukraine to win its war with Russia, Secretary of State Marco Rubio chided Zelenskyy for his \"ungrateful statement.\" The election angle is whether this changes voter attention, campaign strategy or party messaging beyond the immediate news cycle.",
+      "key_data": [
+        "Key people or organizations: Rubio, Zelenskyy, Trump",
+        "Politics desk signal: election, campaign, ukraine",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: Rubio calls Zelenskyy \"ungrateful\" after Trump admin. comments",
+        "Source context: One day after Ukrainian President Volodymyr Zelenskyy said the Trump administration doesn't want Ukraine to win its war with Russia, Secretary of..."
+      ],
+      "why_it_matters": [
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Rubio.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
+      "source_feed": "https://www.cbsnews.com/latest/rss/politics",
+      "source_name": "CBS News",
+      "published": "Wed, 09 Dec 2026 17:48:00 -0500",
+      "age_hours": "9.84",
+      "freshness_status": "fresh",
+      "editorial_score": "124",
       "urgency": ""
     },
     {
-      "headline": "Trump’s Attorney General Pushes New York to Accept Federal Agents to Combat Subway Crime",
-      "url": "https://www.nytimes.com/2026/12/09/us/politics/new-york-subway-attack-blanche-mamdani.html",
-      "snapshot": "“The only path forward” was a surge of federal law enforcement, the U.S. attorney general said in a letter to Mayor Zohran Mamdani, echoing an offer President Trump made to the mayor.",
+      "headline": "Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows",
+      "url": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows?traffic_source=rss",
+      "snapshot": "Government forces said 133 air strikes had been carried out against the Houthis in Sanaa over a 24-hour period.",
       "key_data": [
-        "Source: The New York Times",
-        "Politics desk: Government",
-        "Published: Dec. 09, 2026 at 10:35 PM ET"
+        "Key people or organizations: Air, Sanaa, Saudi Arabia, Houthis",
+        "Specific figures mentioned: 133, 24",
+        "Story focus: Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows",
+        "Source context: Government forces said 133 air strikes had been carried out against the Houthis in Sanaa over a 24-hour period."
       ],
       "why_it_matters": [
-        "This development may affect executive authority, public policy or government accountability.",
-        "The practical test is whether official decisions follow the public statements and political reaction."
+        "This affects the balance of power, policy debate or public trust.",
+        "The newsroom should identify who gains leverage and who faces accountability.",
+        "Editors should connect the story to the next governing, legal or electoral consequence."
       ],
       "what_to_watch": [
-        "Watch for official documents, votes, rulings or agency actions.",
-        "Track responses from elected officials, courts, campaigns and affected institutions."
+        "Watch for the next official action involving Air.",
+        "Track responses from lawmakers, courts, agencies or campaigns.",
+        "Separate official action from political messaging."
       ],
-      "editor_note": "Developing government story; prioritize verified official action and source reporting.",
-      "source_feed": "https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml",
-      "source_name": "The New York Times",
-      "published": "Thu, 10 Dec 2026 03:35:32 +0000",
-      "age_hours": "4.52",
-      "freshness_status": "fresh",
-      "editorial_score": "95",
-      "urgency": ""
-    },
-    {
-      "headline": "House passes bill that would ban lawmakers from buying stocks",
-      "url": "https://www.npr.org/2026/12/09/nx-s1-6070728/congress-stock-trading-ban",
-      "snapshot": "The bill would bar lawmakers from stock purchases, but also apply to the president, vice president and members of the Supreme Court.",
-      "key_data": [
-        "Source: NPR Politics",
-        "Politics desk: Congress",
-        "Published: Dec. 09, 2026 at 09:07 PM ET"
-      ],
-      "why_it_matters": [
-        "This development may affect legislative leverage, negotiations or the timing of government action.",
-        "The practical test is whether official decisions follow the public statements and political reaction."
-      ],
-      "what_to_watch": [
-        "Watch for official documents, votes, rulings or agency actions.",
-        "Track responses from elected officials, courts, campaigns and affected institutions."
-      ],
-      "editor_note": "Developing congress story; prioritize verified official action and source reporting.",
-      "source_feed": "https://feeds.npr.org/1014/rss.xml",
-      "source_name": "NPR Politics",
-      "published": "Wed, 09 Dec 2026 21:07:07 -0500",
-      "age_hours": "5.99",
-      "freshness_status": "fresh",
-      "editorial_score": "94",
-      "urgency": ""
-    },
-    {
-      "headline": "'I don't think Vance has it in the bag' - some top Republicans sceptical of VP's 2028 chances",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn9g0141wo?at_medium=RSS&at_campaign=rss",
-      "snapshot": "Vance’s statements after the party's midterms defeat have rankled some, while others are waiting to see how the race shapes up.",
-      "key_data": [
-        "Source: BBC News",
-        "Politics desk: Policy",
-        "Published: Dec. 09, 2026 at 07:30 PM ET"
-      ],
-      "why_it_matters": [
-        "This development may affect public policy, political strategy or institutional decision-making.",
-        "The practical test is whether official decisions follow the public statements and political reaction."
-      ],
-      "what_to_watch": [
-        "Watch for official documents, votes, rulings or agency actions.",
-        "Track responses from elected officials, courts, campaigns and affected institutions."
-      ],
-      "editor_note": "Developing policy story; prioritize verified official action and source reporting.",
-      "source_feed": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
-      "source_name": "BBC News",
-      "published": "Thu, 10 Dec 2026 00:30:51 GMT",
-      "age_hours": "7.60",
-      "freshness_status": "fresh",
-      "editorial_score": "92",
-      "urgency": ""
-    },
-    {
-      "headline": "‘Lives are like hell’: Gaza’s children forced to grow up before their time",
-      "url": "https://www.aljazeera.com/news/2026/12/10/lives-are-like-hell-gazas-children-forced-to-grow-up-before-their-time?traffic_source=rss",
-      "snapshot": "Children in Gaza shoulder adult responsibilities amid loss, displacement, and trauma.",
-      "key_data": [
-        "Source: Al Jazeera",
-        "Politics desk: Foreign Policy",
-        "Published: Dec. 10, 2026 at 01:39 AM ET"
-      ],
-      "why_it_matters": [
-        "This development may affect alliances, security commitments or diplomatic leverage.",
-        "The practical test is whether official decisions follow the public statements and political reaction."
-      ],
-      "what_to_watch": [
-        "Watch for official documents, votes, rulings or agency actions.",
-        "Track responses from elected officials, courts, campaigns and affected institutions."
-      ],
-      "editor_note": "Developing foreign policy story; prioritize verified official action and source reporting.",
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
       "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_name": "Al Jazeera",
-      "published": "Thu, 10 Dec 2026 06:39:53 +0000",
-      "age_hours": "1.45",
+      "published": "Thu, 10 Dec 2026 03:42:56 +0000",
+      "age_hours": "4.92",
       "freshness_status": "fresh",
-      "editorial_score": "99",
+      "editorial_score": "58",
       "urgency": "DEVELOPING"
+    },
+    {
+      "headline": "Eisenkot's minority government set for confidence vote",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkots-minority-government-set-for-confidence-vote?traffic_source=rss",
+      "snapshot": "Eisenkot's minority government set for confidence vote The key question is leverage: the next votes, negotiations and public pressure points will determine whether this becomes policy movement or political positioning.",
+      "key_data": [
+        "Key people or organizations: Eisenkot",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: Eisenkot's minority government set for confidence vote",
+        "Source context: Eisenkot's minority government set for confidence vote The key question is leverage: the next votes, negotiations and public pressure points will..."
+      ],
+      "why_it_matters": [
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Eisenkot.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
+      "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
+      "source_name": "Al Jazeera",
+      "published": "Thu, 10 Dec 2026 08:04:55 +0000",
+      "age_hours": "0.56",
+      "freshness_status": "fresh",
+      "editorial_score": "44",
+      "urgency": ""
     }
   ],
   "editorial_brain": {
