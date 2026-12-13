@@ -1,34 +1,34 @@
 {
   "site": "Global Politics Report",
   "vertical": "Politics",
-  "headline": "Here's why 14 senators voted 'no' on the House-backed government funding bill",
-  "snapshot": "The Senate averted a government shutdown Friday night by approving the House-passed bill to extend appropriations until March, just hours before the funding deadline. After weeks of negotiations, lawmakers ultimately acted to approve a narrower bill than Republicans had hoped... The key question is leverage: the next votes, negotiations and public pressure points will...",
-  "updated_at": "2026-12-12 10:18:38 AM ET",
-  "generated_at": "2026-12-12 10:18:38 AM ET",
+  "headline": "Sunday shows preview: Congress races through agenda after averting shutdown; G20 meets in Miami",
+  "snapshot": "After the Senate passed a funding bill Friday hours before a midnight deadline to avert a government shutdown, lawmakers are now turning to their final agenda items before they are scheduled to leave Washington, D.C. next week. Up next are a slew of key legislative priorities... The key question is leverage: the next votes, negotiations and public pressure points will...",
+  "updated_at": "2026-12-12 08:42:36 PM ET",
+  "generated_at": "2026-12-12 08:42:36 PM ET",
   "video_url": "https://www.youtube.com/embed/21X5lGlDOfg?rel=0&autoplay=1&mute=1",
   "freshness": {
     "max_live_story_age_hours": 12,
     "max_editor_story_age_hours": 36,
     "max_public_fallback_age_hours": 72,
-    "total_items_checked": 147,
-    "live_fresh_items": 35,
-    "editor_fresh_items": 117,
-    "public_fallback_items": 142,
-    "stale_or_blocked_items": 112,
+    "total_items_checked": 144,
+    "live_fresh_items": 55,
+    "editor_fresh_items": 131,
+    "public_fallback_items": 139,
+    "stale_or_blocked_items": 89,
     "unknown_date_items": 0,
-    "last_checked": "2026-12-12 10:18:38 AM ET"
+    "last_checked": "2026-12-12 08:42:36 PM ET"
   },
   "live_newsroom": [
     {
-      "headline": "Belgian government collapses as king accepts prime minister's resignation",
-      "url": "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king?traffic_source=rss",
-      "snapshot": "King Philippe faces renewed political crisis as Bart De Wever quits after government fails to break budget deadlock. The key question is leverage: the next votes, negotiations and public pressure points will determine whether this becomes policy movement or political positioning.",
+      "headline": "Sunday shows preview: Congress races through agenda after averting shutdown; G20 meets in Miami",
+      "url": "https://thehill.com/video-clips/sunday-shows/6276940-sunday-shows-congress-agenda-trump-g20/",
+      "snapshot": "After the Senate passed a funding bill Friday hours before a midnight deadline to avert a government shutdown, lawmakers are now turning to their final agenda items before they are scheduled to leave Washington, D.C. next week. Up next are a slew of key legislative priorities... The key question is leverage: the next votes, negotiations and public pressure points will...",
       "key_data": [
-        "Key people or organizations: King Philippe, Bart De Wever",
-        "Politics desk signal: budget",
+        "Key people or organizations: Congress, Senate",
+        "Politics desk signal: congress, senate",
         "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Belgian government collapses as king accepts prime minister's resignation",
-        "Source context: King Philippe faces renewed political crisis as Bart De Wever quits after government fails to break budget deadlock. The key question is leverage:..."
+        "Story focus: Sunday shows preview",
+        "Source context: After the Senate passed a funding bill Friday hours before a midnight deadline to avert a government shutdown, lawmakers are now turning to their..."
       ],
       "why_it_matters": [
         "This could affect legislative leverage, policy timing or party strategy.",
@@ -36,29 +36,87 @@
         "Editors should watch for the gap between messaging and actual governing outcomes."
       ],
       "what_to_watch": [
-        "Watch for the next official action involving King Philippe.",
+        "Watch for the next official action involving Congress.",
         "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+      "source_feed": "https://thehill.com/feed/",
+      "source_name": "The Hill",
+      "published": "Sat, 12 Dec 2026 23:07:11 +0000",
+      "age_hours": "2.59",
+      "freshness_status": "fresh",
+      "editorial_score": "125",
+      "urgency": "BREAKING"
+    },
+    {
+      "headline": "Shutdown bill gives Trump control of U.S. Copyright Office",
+      "url": "https://thehill.com/homenews/administration/6276743-trump-copyright-office-control-ai-infringement/",
+      "snapshot": "A bipartisan bill to avert a government shutdown passed late Friday handed over control of the U.S. Copyright Office to the executive branch, putting the agency in the hands of President Trump as opposed to the Library of Congress. A Republican-backed resolution to allow the... The key question is leverage: the next votes, negotiations and public pressure points will determine...",
+      "key_data": [
+        "Key people or organizations: Shutdown, Trump, Copyright Office, President Trump",
+        "Politics desk signal: congress",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: Shutdown bill gives Trump control of U.S. Copyright Office",
+        "Source context: A bipartisan bill to avert a government shutdown passed late Friday handed over control of the U.S. Copyright Office to the executive branch, putting..."
+      ],
+      "why_it_matters": [
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Shutdown.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+      "source_feed": "https://thehill.com/feed/",
+      "source_name": "The Hill",
+      "published": "Sat, 12 Dec 2026 17:04:45 +0000",
+      "age_hours": "8.63",
+      "freshness_status": "fresh",
+      "editorial_score": "121",
+      "urgency": "DEVELOPING"
+    },
+    {
+      "headline": "Italian police fire water cannon as clashes erupt at Rome protest",
+      "url": "https://www.aljazeera.com/news/2026/12/12/italian-police-fire-water-cannon-as-clashes-erupt-at-rome-protest?traffic_source=rss",
+      "snapshot": "Thousands demand higher wages, affordable housing and the resignation of Prime Minister Giorgia Meloni's government.",
+      "key_data": [
+        "Key people or organizations: Prime Minister Giorgia Meloni",
+        "Story focus: Italian police fire water cannon as clashes erupt at Rome protest",
+        "Source context: Thousands demand higher wages, affordable housing and the resignation of Prime Minister Giorgia Meloni's government."
+      ],
+      "why_it_matters": [
+        "This affects the balance of power, policy debate or public trust.",
+        "The newsroom should identify who gains leverage and who faces accountability.",
+        "Editors should connect the story to the next governing, legal or electoral consequence."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Prime Minister Giorgia Meloni.",
+        "Track responses from lawmakers, courts, agencies or campaigns.",
         "Separate official action from political messaging."
       ],
       "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
       "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_name": "Al Jazeera",
-      "published": "Sat, 12 Dec 2026 12:57:33 +0000",
-      "age_hours": "2.35",
+      "published": "Sat, 12 Dec 2026 20:55:33 +0000",
+      "age_hours": "4.78",
       "freshness_status": "fresh",
-      "editorial_score": "78",
-      "urgency": "BREAKING"
+      "editorial_score": "48",
+      "urgency": ""
     },
     {
-      "headline": "Here's why 14 senators voted 'no' on the House-backed government funding bill",
-      "url": "https://thehill.com/homenews/senate/6276626-14-senators-vote-no-funding-bill/",
-      "snapshot": "The Senate averted a government shutdown Friday night by approving the House-passed bill to extend appropriations until March, just hours before the funding deadline. After weeks of negotiations, lawmakers ultimately acted to approve a narrower bill than Republicans had hoped... The key question is leverage: the next votes, negotiations and public pressure points will...",
+      "headline": "Trump says Ukraine war needs to end, confident Putin will stop escalations",
+      "url": "https://www.cbsnews.com/news/trump-ukraine-russia-war-putin-escalations/",
+      "snapshot": "The president's comments come after he said Friday that Putin had agreed to a ceasefire with Ukraine to mark the new year and Orthodox Christmas later this month. The election angle is whether this changes voter attention, campaign strategy or party messaging beyond the immediate news cycle.",
       "key_data": [
-        "Key people or organizations: House, Senate, Republicans",
-        "Specific figures mentioned: 14",
-        "Politics desk signal: senate, house",
+        "Key people or organizations: Trump, Ukraine, Putin, Orthodox Christmas",
+        "Politics desk signal: election, campaign, ukraine",
         "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Here's why 14 senators voted 'no' on the House-backed government funding bill"
+        "Story focus: Trump says Ukraine war needs to end, confident Putin will stop escalations",
+        "Source context: The president's comments come after he said Friday that Putin had agreed to a ceasefire with Ukraine to mark the new year and Orthodox Christmas..."
       ],
       "why_it_matters": [
         "This could affect legislative leverage, policy timing or party strategy.",
@@ -66,28 +124,29 @@
         "Editors should watch for the gap between messaging and actual governing outcomes."
       ],
       "what_to_watch": [
-        "Watch for the next official action involving House.",
+        "Watch for the next official action involving Trump.",
         "Track vote counts, committee movement, leadership pressure and amendment fights.",
         "Separate official action from political messaging."
       ],
-      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
-      "source_feed": "https://thehill.com/feed/",
-      "source_name": "The Hill",
-      "published": "Sat, 12 Dec 2026 13:21:20 +0000",
-      "age_hours": "1.95",
+      "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
+      "source_feed": "https://www.cbsnews.com/latest/rss/politics",
+      "source_name": "CBS News",
+      "published": "Sat, 12 Dec 2026 15:18:37 -0500",
+      "age_hours": "5.40",
       "freshness_status": "fresh",
-      "editorial_score": "113",
-      "urgency": "BREAKING"
+      "editorial_score": "100",
+      "urgency": ""
     },
     {
-      "headline": "Mike Johnson's chaotic final days on shutdown sum up his Speakership",
-      "url": "https://thehill.com/homenews/house/6276076-mike-johnson-defies-expectations/",
-      "snapshot": "The last week has been a fitting legislative swan song for Mike Johnson's (R-La.) Speakership: A floor holdup, concessions to obstructionist Republicans and historic procedural vote failures. But through all the procedural mess to which he has grown accustomed over the last... The key question is leverage: the next votes, negotiations and public pressure points will determine...",
+      "headline": "Trump urges Zelenskyy to make deal to end Ukraine war",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss",
+      "snapshot": "US President Donald Trump urged Ukrainian President Volodymyr Zelenskyy to reach a peace deal with Russia. The election angle is whether this changes voter attention, campaign strategy or party messaging beyond the immediate news cycle.",
       "key_data": [
-        "Key people or organizations: Mike Johnson, Speakership, Republicans",
+        "Key people or organizations: Trump, Zelenskyy, Ukraine, US President Donald Trump",
+        "Politics desk signal: election, campaign, ukraine",
         "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Mike Johnson's chaotic final days on shutdown sum up his Speakership",
-        "Source context: The last week has been a fitting legislative swan song for Mike Johnson's (R-La.) Speakership: A floor holdup, concessions to obstructionist..."
+        "Story focus: Trump urges Zelenskyy to make deal to end Ukraine war",
+        "Source context: US President Donald Trump urged Ukrainian President Volodymyr Zelenskyy to reach a peace deal with Russia. The election angle is whether this changes..."
       ],
       "why_it_matters": [
         "This could affect legislative leverage, policy timing or party strategy.",
@@ -95,151 +154,31 @@
         "Editors should watch for the gap between messaging and actual governing outcomes."
       ],
       "what_to_watch": [
-        "Watch for the next official action involving Mike Johnson.",
+        "Watch for the next official action involving Trump.",
         "Track vote counts, committee movement, leadership pressure and amendment fights.",
         "Separate official action from political messaging."
       ],
-      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
-      "source_feed": "https://thehill.com/feed/",
-      "source_name": "The Hill",
-      "published": "Sat, 12 Dec 2026 11:00:00 +0000",
-      "age_hours": "4.31",
+      "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
+      "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
+      "source_name": "Al Jazeera",
+      "published": "Sat, 12 Dec 2026 21:35:21 +0000",
+      "age_hours": "4.12",
       "freshness_status": "fresh",
-      "editorial_score": "79",
-      "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "Supreme Court halts order reinstating deportation protections for some",
-      "url": "https://www.cbsnews.com/news/supreme-court-halts-venezuelan-tps-deportation-protections/",
-      "snapshot": "The Supreme Court on Friday temporarily halted an order that could restore deportation protections for hundreds of thousands of Venezuelan migrants. The broader significance is institutional: court action can alter policy timelines, executive authority, legal precedent and the political incentives around the issue.",
-      "key_data": [
-        "Key people or organizations: Supreme Court",
-        "Politics desk signal: supreme court, court",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Supreme Court halts order reinstating deportation protections for some",
-        "Source context: The Supreme Court on Friday temporarily halted an order that could restore deportation protections for hundreds of thousands of Venezuelan migrants...."
-      ],
-      "why_it_matters": [
-        "This has legal and institutional consequences beyond one news cycle.",
-        "Court action can change policy timelines, executive authority, precedent and accountability pressure.",
-        "Editors should frame the story around who gains power and who faces new limits."
-      ],
-      "what_to_watch": [
-        "Watch for the next official action involving Supreme Court.",
-        "Track filings, rulings, appeals and agency responses.",
-        "Separate official action from political messaging."
-      ],
-      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
-      "source_feed": "https://www.cbsnews.com/latest/rss/politics",
-      "source_name": "CBS News",
-      "published": "Fri, 11 Dec 2026 22:35:00 -0500",
-      "age_hours": "11.73",
-      "freshness_status": "fresh",
-      "editorial_score": "104",
-      "urgency": ""
-    },
-    {
-      "headline": "Supreme Court agrees to look at Trump's acting U.S. attorney moves",
-      "url": "https://www.cbsnews.com/news/supreme-court-trump-acting-us-attorney-appointments/",
-      "snapshot": "The Supreme Court will review cases involving the appointments of President Trump's allies to serve as acting U.S. attorneys in New York and Nevada. The broader significance is institutional: court action can alter policy timelines, executive authority, legal precedent and the political incentives around the issue.",
-      "key_data": [
-        "Key people or organizations: Supreme Court, Trump, President Trump",
-        "Politics desk signal: supreme court, court",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Supreme Court agrees to look at Trump's acting U.S. attorney moves",
-        "Source context: The Supreme Court will review cases involving the appointments of President Trump's allies to serve as acting U.S. attorneys in New York and Nevada...."
-      ],
-      "why_it_matters": [
-        "This has legal and institutional consequences beyond one news cycle.",
-        "Court action can change policy timelines, executive authority, precedent and accountability pressure.",
-        "Editors should frame the story around who gains power and who faces new limits."
-      ],
-      "what_to_watch": [
-        "Watch for the next official action involving Supreme Court.",
-        "Track filings, rulings, appeals and agency responses.",
-        "Separate official action from political messaging."
-      ],
-      "editor_note": "Institutional accountability angle: legal process, precedent and limits on power.",
-      "source_feed": "https://www.cbsnews.com/latest/rss/politics",
-      "source_name": "CBS News",
-      "published": "Fri, 11 Dec 2026 16:29:51 -0500",
-      "age_hours": "17.81",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "78",
-      "urgency": ""
+      "editorial_score": "86",
+      "urgency": "WATCH"
     }
   ],
   "editor_signals": [
     {
-      "headline": "Here's why 14 senators voted 'no' on the House-backed government funding bill",
-      "url": "https://thehill.com/homenews/senate/6276626-14-senators-vote-no-funding-bill/",
-      "snapshot": "The Senate averted a government shutdown Friday night by approving the House-passed bill to extend appropriations until March, just hours before the funding deadline. After weeks of negotiations, lawmakers ultimately acted to approve a narrower bill than Republicans had hoped... The key question is leverage: the next votes, negotiations and public pressure points will...",
+      "headline": "Sunday shows preview: Congress races through agenda after averting shutdown; G20 meets in Miami",
+      "url": "https://thehill.com/video-clips/sunday-shows/6276940-sunday-shows-congress-agenda-trump-g20/",
+      "snapshot": "After the Senate passed a funding bill Friday hours before a midnight deadline to avert a government shutdown, lawmakers are now turning to their final agenda items before they are scheduled to leave Washington, D.C. next week. Up next are a slew of key legislative priorities... The key question is leverage: the next votes, negotiations and public pressure points will...",
       "key_data": [
-        "Key people or organizations: House, Senate, Republicans",
-        "Specific figures mentioned: 14",
-        "Politics desk signal: senate, house",
+        "Key people or organizations: Congress, Senate",
+        "Politics desk signal: congress, senate",
         "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Here's why 14 senators voted 'no' on the House-backed government funding bill"
-      ],
-      "why_it_matters": [
-        "This could affect legislative leverage, policy timing or party strategy.",
-        "The practical question is whether the development changes votes, negotiations or public pressure.",
-        "Editors should watch for the gap between messaging and actual governing outcomes."
-      ],
-      "what_to_watch": [
-        "Watch for the next official action involving House.",
-        "Track vote counts, committee movement, leadership pressure and amendment fights.",
-        "Separate official action from political messaging."
-      ],
-      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
-      "source_feed": "https://thehill.com/feed/",
-      "source_name": "The Hill",
-      "published": "Sat, 12 Dec 2026 13:21:20 +0000",
-      "age_hours": "1.95",
-      "freshness_status": "fresh",
-      "editorial_score": "113",
-      "urgency": "BREAKING"
-    },
-    {
-      "headline": "Supreme Court halts order reinstating deportation protections for some",
-      "url": "https://www.cbsnews.com/news/supreme-court-halts-venezuelan-tps-deportation-protections/",
-      "snapshot": "The Supreme Court on Friday temporarily halted an order that could restore deportation protections for hundreds of thousands of Venezuelan migrants. The broader significance is institutional: court action can alter policy timelines, executive authority, legal precedent and the political incentives around the issue.",
-      "key_data": [
-        "Key people or organizations: Supreme Court",
-        "Politics desk signal: supreme court, court",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Supreme Court halts order reinstating deportation protections for some",
-        "Source context: The Supreme Court on Friday temporarily halted an order that could restore deportation protections for hundreds of thousands of Venezuelan migrants...."
-      ],
-      "why_it_matters": [
-        "This has legal and institutional consequences beyond one news cycle.",
-        "Court action can change policy timelines, executive authority, precedent and accountability pressure.",
-        "Editors should frame the story around who gains power and who faces new limits."
-      ],
-      "what_to_watch": [
-        "Watch for the next official action involving Supreme Court.",
-        "Track filings, rulings, appeals and agency responses.",
-        "Separate official action from political messaging."
-      ],
-      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
-      "source_feed": "https://www.cbsnews.com/latest/rss/politics",
-      "source_name": "CBS News",
-      "published": "Fri, 11 Dec 2026 22:35:00 -0500",
-      "age_hours": "11.73",
-      "freshness_status": "fresh",
-      "editorial_score": "104",
-      "urgency": ""
-    },
-    {
-      "headline": "Turbulent day in Congress leaves chunks of Trump agenda in limbo",
-      "url": "https://thehill.com/homenews/administration/6273549-gop-trump-agenda-limbo-ndaa-farm-bill/",
-      "snapshot": "As the slimmed-down House funding bill's passage appears all but inevitable, it's unclear whether Republicans will be able to pass other pieces of President Trump's agenda before the party relinquishes its majority to Democrats. The funding bill is the only true \"must-pass\"... The key question is leverage: the next votes, negotiations and public pressure points will determine...",
-      "key_data": [
-        "Key people or organizations: Congress, Trump",
-        "Politics desk signal: congress, house",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Turbulent day in Congress leaves chunks of Trump agenda in limbo",
-        "Source context: As the slimmed-down House funding bill's passage appears all but inevitable, it's unclear whether Republicans will be able to pass other pieces of..."
+        "Story focus: Sunday shows preview",
+        "Source context: After the Senate passed a funding bill Friday hours before a midnight deadline to avert a government shutdown, lawmakers are now turning to their..."
       ],
       "why_it_matters": [
         "This could affect legislative leverage, policy timing or party strategy.",
@@ -251,151 +190,25 @@
         "Track vote counts, committee movement, leadership pressure and amendment fights.",
         "Separate official action from political messaging."
       ],
-      "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
-      "source_feed": "https://thehill.com/feed/",
-      "source_name": "The Hill",
-      "published": "Fri, 11 Dec 2026 11:00:00 +0000",
-      "age_hours": "28.31",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "85",
-      "urgency": "WATCH"
-    },
-    {
-      "headline": "Supreme Court agrees to look at Trump's acting U.S. attorney moves",
-      "url": "https://www.cbsnews.com/news/supreme-court-trump-acting-us-attorney-appointments/",
-      "snapshot": "The Supreme Court will review cases involving the appointments of President Trump's allies to serve as acting U.S. attorneys in New York and Nevada. The broader significance is institutional: court action can alter policy timelines, executive authority, legal precedent and the political incentives around the issue.",
-      "key_data": [
-        "Key people or organizations: Supreme Court, Trump, President Trump",
-        "Politics desk signal: supreme court, court",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Supreme Court agrees to look at Trump's acting U.S. attorney moves",
-        "Source context: The Supreme Court will review cases involving the appointments of President Trump's allies to serve as acting U.S. attorneys in New York and Nevada...."
-      ],
-      "why_it_matters": [
-        "This has legal and institutional consequences beyond one news cycle.",
-        "Court action can change policy timelines, executive authority, precedent and accountability pressure.",
-        "Editors should frame the story around who gains power and who faces new limits."
-      ],
-      "what_to_watch": [
-        "Watch for the next official action involving Supreme Court.",
-        "Track filings, rulings, appeals and agency responses.",
-        "Separate official action from political messaging."
-      ],
-      "editor_note": "Institutional accountability angle: legal process, precedent and limits on power.",
-      "source_feed": "https://www.cbsnews.com/latest/rss/politics",
-      "source_name": "CBS News",
-      "published": "Fri, 11 Dec 2026 16:29:51 -0500",
-      "age_hours": "17.81",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "78",
-      "urgency": ""
-    },
-    {
-      "headline": "Belgian government collapses as king accepts prime minister's resignation",
-      "url": "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king?traffic_source=rss",
-      "snapshot": "King Philippe faces renewed political crisis as Bart De Wever quits after government fails to break budget deadlock. The key question is leverage: the next votes, negotiations and public pressure points will determine whether this becomes policy movement or political positioning.",
-      "key_data": [
-        "Key people or organizations: King Philippe, Bart De Wever",
-        "Politics desk signal: budget",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Belgian government collapses as king accepts prime minister's resignation",
-        "Source context: King Philippe faces renewed political crisis as Bart De Wever quits after government fails to break budget deadlock. The key question is leverage:..."
-      ],
-      "why_it_matters": [
-        "This could affect legislative leverage, policy timing or party strategy.",
-        "The practical question is whether the development changes votes, negotiations or public pressure.",
-        "Editors should watch for the gap between messaging and actual governing outcomes."
-      ],
-      "what_to_watch": [
-        "Watch for the next official action involving King Philippe.",
-        "Track vote counts, committee movement, leadership pressure and amendment fights.",
-        "Separate official action from political messaging."
-      ],
-      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
-      "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
-      "source_name": "Al Jazeera",
-      "published": "Sat, 12 Dec 2026 12:57:33 +0000",
-      "age_hours": "2.35",
-      "freshness_status": "fresh",
-      "editorial_score": "78",
-      "urgency": "BREAKING"
-    }
-  ],
-  "key_storylines": [
-    "Here's why 14 senators voted 'no' on the House-backed government funding bill",
-    "Supreme Court halts order reinstating deportation protections for some",
-    "Mike Johnson's chaotic final days on shutdown sum up his Speakership"
-  ],
-  "sections": [
-    {
-      "headline": "Here's why 14 senators voted 'no' on the House-backed government funding bill",
-      "url": "https://thehill.com/homenews/senate/6276626-14-senators-vote-no-funding-bill/",
-      "snapshot": "The Senate averted a government shutdown Friday night by approving the House-passed bill to extend appropriations until March, just hours before the funding deadline. After weeks of negotiations, lawmakers ultimately acted to approve a narrower bill than Republicans had hoped... The key question is leverage: the next votes, negotiations and public pressure points will...",
-      "key_data": [
-        "Key people or organizations: House, Senate, Republicans",
-        "Specific figures mentioned: 14",
-        "Politics desk signal: senate, house",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Here's why 14 senators voted 'no' on the House-backed government funding bill"
-      ],
-      "why_it_matters": [
-        "This could affect legislative leverage, policy timing or party strategy.",
-        "The practical question is whether the development changes votes, negotiations or public pressure.",
-        "Editors should watch for the gap between messaging and actual governing outcomes."
-      ],
-      "what_to_watch": [
-        "Watch for the next official action involving House.",
-        "Track vote counts, committee movement, leadership pressure and amendment fights.",
-        "Separate official action from political messaging."
-      ],
       "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
-      "published": "Sat, 12 Dec 2026 13:21:20 +0000",
-      "age_hours": "1.95",
+      "published": "Sat, 12 Dec 2026 23:07:11 +0000",
+      "age_hours": "2.59",
       "freshness_status": "fresh",
-      "editorial_score": "113",
+      "editorial_score": "125",
       "urgency": "BREAKING"
     },
     {
-      "headline": "Supreme Court halts order reinstating deportation protections for some",
-      "url": "https://www.cbsnews.com/news/supreme-court-halts-venezuelan-tps-deportation-protections/",
-      "snapshot": "The Supreme Court on Friday temporarily halted an order that could restore deportation protections for hundreds of thousands of Venezuelan migrants. The broader significance is institutional: court action can alter policy timelines, executive authority, legal precedent and the political incentives around the issue.",
+      "headline": "Shutdown bill gives Trump control of U.S. Copyright Office",
+      "url": "https://thehill.com/homenews/administration/6276743-trump-copyright-office-control-ai-infringement/",
+      "snapshot": "A bipartisan bill to avert a government shutdown passed late Friday handed over control of the U.S. Copyright Office to the executive branch, putting the agency in the hands of President Trump as opposed to the Library of Congress. A Republican-backed resolution to allow the... The key question is leverage: the next votes, negotiations and public pressure points will determine...",
       "key_data": [
-        "Key people or organizations: Supreme Court",
-        "Politics desk signal: supreme court, court",
+        "Key people or organizations: Shutdown, Trump, Copyright Office, President Trump",
+        "Politics desk signal: congress",
         "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Supreme Court halts order reinstating deportation protections for some",
-        "Source context: The Supreme Court on Friday temporarily halted an order that could restore deportation protections for hundreds of thousands of Venezuelan migrants...."
-      ],
-      "why_it_matters": [
-        "This has legal and institutional consequences beyond one news cycle.",
-        "Court action can change policy timelines, executive authority, precedent and accountability pressure.",
-        "Editors should frame the story around who gains power and who faces new limits."
-      ],
-      "what_to_watch": [
-        "Watch for the next official action involving Supreme Court.",
-        "Track filings, rulings, appeals and agency responses.",
-        "Separate official action from political messaging."
-      ],
-      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
-      "source_feed": "https://www.cbsnews.com/latest/rss/politics",
-      "source_name": "CBS News",
-      "published": "Fri, 11 Dec 2026 22:35:00 -0500",
-      "age_hours": "11.73",
-      "freshness_status": "fresh",
-      "editorial_score": "104",
-      "urgency": ""
-    },
-    {
-      "headline": "Mike Johnson's chaotic final days on shutdown sum up his Speakership",
-      "url": "https://thehill.com/homenews/house/6276076-mike-johnson-defies-expectations/",
-      "snapshot": "The last week has been a fitting legislative swan song for Mike Johnson's (R-La.) Speakership: A floor holdup, concessions to obstructionist Republicans and historic procedural vote failures. But through all the procedural mess to which he has grown accustomed over the last... The key question is leverage: the next votes, negotiations and public pressure points will determine...",
-      "key_data": [
-        "Key people or organizations: Mike Johnson, Speakership, Republicans",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Mike Johnson's chaotic final days on shutdown sum up his Speakership",
-        "Source context: The last week has been a fitting legislative swan song for Mike Johnson's (R-La.) Speakership: A floor holdup, concessions to obstructionist..."
+        "Story focus: Shutdown bill gives Trump control of U.S. Copyright Office",
+        "Source context: A bipartisan bill to avert a government shutdown passed late Friday handed over control of the U.S. Copyright Office to the executive branch, putting..."
       ],
       "why_it_matters": [
         "This could affect legislative leverage, policy timing or party strategy.",
@@ -403,29 +216,29 @@
         "Editors should watch for the gap between messaging and actual governing outcomes."
       ],
       "what_to_watch": [
-        "Watch for the next official action involving Mike Johnson.",
+        "Watch for the next official action involving Shutdown.",
         "Track vote counts, committee movement, leadership pressure and amendment fights.",
         "Separate official action from political messaging."
       ],
       "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
-      "published": "Sat, 12 Dec 2026 11:00:00 +0000",
-      "age_hours": "4.31",
+      "published": "Sat, 12 Dec 2026 17:04:45 +0000",
+      "age_hours": "8.63",
       "freshness_status": "fresh",
-      "editorial_score": "79",
+      "editorial_score": "121",
       "urgency": "DEVELOPING"
     },
     {
-      "headline": "Belgian government collapses as king accepts prime minister's resignation",
-      "url": "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king?traffic_source=rss",
-      "snapshot": "King Philippe faces renewed political crisis as Bart De Wever quits after government fails to break budget deadlock. The key question is leverage: the next votes, negotiations and public pressure points will determine whether this becomes policy movement or political positioning.",
+      "headline": "Trump says Ukraine war needs to end, confident Putin will stop escalations",
+      "url": "https://www.cbsnews.com/news/trump-ukraine-russia-war-putin-escalations/",
+      "snapshot": "The president's comments come after he said Friday that Putin had agreed to a ceasefire with Ukraine to mark the new year and Orthodox Christmas later this month. The election angle is whether this changes voter attention, campaign strategy or party messaging beyond the immediate news cycle.",
       "key_data": [
-        "Key people or organizations: King Philippe, Bart De Wever",
-        "Politics desk signal: budget",
+        "Key people or organizations: Trump, Ukraine, Putin, Orthodox Christmas",
+        "Politics desk signal: election, campaign, ukraine",
         "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Belgian government collapses as king accepts prime minister's resignation",
-        "Source context: King Philippe faces renewed political crisis as Bart De Wever quits after government fails to break budget deadlock. The key question is leverage:..."
+        "Story focus: Trump says Ukraine war needs to end, confident Putin will stop escalations",
+        "Source context: The president's comments come after he said Friday that Putin had agreed to a ceasefire with Ukraine to mark the new year and Orthodox Christmas..."
       ],
       "why_it_matters": [
         "This could affect legislative leverage, policy timing or party strategy.",
@@ -433,18 +246,48 @@
         "Editors should watch for the gap between messaging and actual governing outcomes."
       ],
       "what_to_watch": [
-        "Watch for the next official action involving King Philippe.",
+        "Watch for the next official action involving Trump.",
         "Track vote counts, committee movement, leadership pressure and amendment fights.",
         "Separate official action from political messaging."
       ],
-      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+      "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
+      "source_feed": "https://www.cbsnews.com/latest/rss/politics",
+      "source_name": "CBS News",
+      "published": "Sat, 12 Dec 2026 15:18:37 -0500",
+      "age_hours": "5.40",
+      "freshness_status": "fresh",
+      "editorial_score": "100",
+      "urgency": ""
+    },
+    {
+      "headline": "Trump urges Zelenskyy to make deal to end Ukraine war",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss",
+      "snapshot": "US President Donald Trump urged Ukrainian President Volodymyr Zelenskyy to reach a peace deal with Russia. The election angle is whether this changes voter attention, campaign strategy or party messaging beyond the immediate news cycle.",
+      "key_data": [
+        "Key people or organizations: Trump, Zelenskyy, Ukraine, US President Donald Trump",
+        "Politics desk signal: election, campaign, ukraine",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: Trump urges Zelenskyy to make deal to end Ukraine war",
+        "Source context: US President Donald Trump urged Ukrainian President Volodymyr Zelenskyy to reach a peace deal with Russia. The election angle is whether this changes..."
+      ],
+      "why_it_matters": [
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Trump.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
       "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_name": "Al Jazeera",
-      "published": "Sat, 12 Dec 2026 12:57:33 +0000",
-      "age_hours": "2.35",
+      "published": "Sat, 12 Dec 2026 21:35:21 +0000",
+      "age_hours": "4.12",
       "freshness_status": "fresh",
-      "editorial_score": "78",
-      "urgency": "BREAKING"
+      "editorial_score": "86",
+      "urgency": "WATCH"
     },
     {
       "headline": "Supreme Court agrees to look at Trump's acting U.S. attorney moves",
@@ -471,21 +314,28 @@
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
       "published": "Fri, 11 Dec 2026 16:29:51 -0500",
-      "age_hours": "17.81",
+      "age_hours": "28.21",
       "freshness_status": "editor_fresh",
       "editorial_score": "78",
       "urgency": ""
-    },
+    }
+  ],
+  "key_storylines": [
+    "Sunday shows preview: Congress races through agenda after averting shutdown; G20 meets in Miami",
+    "Shutdown bill gives Trump control of U.S. Copyright Office",
+    "Trump says Ukraine war needs to end, confident Putin will stop escalations"
+  ],
+  "sections": [
     {
-      "headline": "Turbulent day in Congress leaves chunks of Trump agenda in limbo",
-      "url": "https://thehill.com/homenews/administration/6273549-gop-trump-agenda-limbo-ndaa-farm-bill/",
-      "snapshot": "As the slimmed-down House funding bill's passage appears all but inevitable, it's unclear whether Republicans will be able to pass other pieces of President Trump's agenda before the party relinquishes its majority to Democrats. The funding bill is the only true \"must-pass\"... The key question is leverage: the next votes, negotiations and public pressure points will determine...",
+      "headline": "Sunday shows preview: Congress races through agenda after averting shutdown; G20 meets in Miami",
+      "url": "https://thehill.com/video-clips/sunday-shows/6276940-sunday-shows-congress-agenda-trump-g20/",
+      "snapshot": "After the Senate passed a funding bill Friday hours before a midnight deadline to avert a government shutdown, lawmakers are now turning to their final agenda items before they are scheduled to leave Washington, D.C. next week. Up next are a slew of key legislative priorities... The key question is leverage: the next votes, negotiations and public pressure points will...",
       "key_data": [
-        "Key people or organizations: Congress, Trump",
-        "Politics desk signal: congress, house",
+        "Key people or organizations: Congress, Senate",
+        "Politics desk signal: congress, senate",
         "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Turbulent day in Congress leaves chunks of Trump agenda in limbo",
-        "Source context: As the slimmed-down House funding bill's passage appears all but inevitable, it's unclear whether Republicans will be able to pass other pieces of..."
+        "Story focus: Sunday shows preview",
+        "Source context: After the Senate passed a funding bill Friday hours before a midnight deadline to avert a government shutdown, lawmakers are now turning to their..."
       ],
       "why_it_matters": [
         "This could affect legislative leverage, policy timing or party strategy.",
@@ -497,14 +347,162 @@
         "Track vote counts, committee movement, leadership pressure and amendment fights.",
         "Separate official action from political messaging."
       ],
-      "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
-      "published": "Fri, 11 Dec 2026 11:00:00 +0000",
-      "age_hours": "28.31",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "85",
+      "published": "Sat, 12 Dec 2026 23:07:11 +0000",
+      "age_hours": "2.59",
+      "freshness_status": "fresh",
+      "editorial_score": "125",
+      "urgency": "BREAKING"
+    },
+    {
+      "headline": "Shutdown bill gives Trump control of U.S. Copyright Office",
+      "url": "https://thehill.com/homenews/administration/6276743-trump-copyright-office-control-ai-infringement/",
+      "snapshot": "A bipartisan bill to avert a government shutdown passed late Friday handed over control of the U.S. Copyright Office to the executive branch, putting the agency in the hands of President Trump as opposed to the Library of Congress. A Republican-backed resolution to allow the... The key question is leverage: the next votes, negotiations and public pressure points will determine...",
+      "key_data": [
+        "Key people or organizations: Shutdown, Trump, Copyright Office, President Trump",
+        "Politics desk signal: congress",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: Shutdown bill gives Trump control of U.S. Copyright Office",
+        "Source context: A bipartisan bill to avert a government shutdown passed late Friday handed over control of the U.S. Copyright Office to the executive branch, putting..."
+      ],
+      "why_it_matters": [
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Shutdown.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+      "source_feed": "https://thehill.com/feed/",
+      "source_name": "The Hill",
+      "published": "Sat, 12 Dec 2026 17:04:45 +0000",
+      "age_hours": "8.63",
+      "freshness_status": "fresh",
+      "editorial_score": "121",
+      "urgency": "DEVELOPING"
+    },
+    {
+      "headline": "Trump says Ukraine war needs to end, confident Putin will stop escalations",
+      "url": "https://www.cbsnews.com/news/trump-ukraine-russia-war-putin-escalations/",
+      "snapshot": "The president's comments come after he said Friday that Putin had agreed to a ceasefire with Ukraine to mark the new year and Orthodox Christmas later this month. The election angle is whether this changes voter attention, campaign strategy or party messaging beyond the immediate news cycle.",
+      "key_data": [
+        "Key people or organizations: Trump, Ukraine, Putin, Orthodox Christmas",
+        "Politics desk signal: election, campaign, ukraine",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: Trump says Ukraine war needs to end, confident Putin will stop escalations",
+        "Source context: The president's comments come after he said Friday that Putin had agreed to a ceasefire with Ukraine to mark the new year and Orthodox Christmas..."
+      ],
+      "why_it_matters": [
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Trump.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
+      "source_feed": "https://www.cbsnews.com/latest/rss/politics",
+      "source_name": "CBS News",
+      "published": "Sat, 12 Dec 2026 15:18:37 -0500",
+      "age_hours": "5.40",
+      "freshness_status": "fresh",
+      "editorial_score": "100",
+      "urgency": ""
+    },
+    {
+      "headline": "Trump urges Zelenskyy to make deal to end Ukraine war",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss",
+      "snapshot": "US President Donald Trump urged Ukrainian President Volodymyr Zelenskyy to reach a peace deal with Russia. The election angle is whether this changes voter attention, campaign strategy or party messaging beyond the immediate news cycle.",
+      "key_data": [
+        "Key people or organizations: Trump, Zelenskyy, Ukraine, US President Donald Trump",
+        "Politics desk signal: election, campaign, ukraine",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: Trump urges Zelenskyy to make deal to end Ukraine war",
+        "Source context: US President Donald Trump urged Ukrainian President Volodymyr Zelenskyy to reach a peace deal with Russia. The election angle is whether this changes..."
+      ],
+      "why_it_matters": [
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Trump.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
+      "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
+      "source_name": "Al Jazeera",
+      "published": "Sat, 12 Dec 2026 21:35:21 +0000",
+      "age_hours": "4.12",
+      "freshness_status": "fresh",
+      "editorial_score": "86",
       "urgency": "WATCH"
+    },
+    {
+      "headline": "Supreme Court agrees to look at Trump's acting U.S. attorney moves",
+      "url": "https://www.cbsnews.com/news/supreme-court-trump-acting-us-attorney-appointments/",
+      "snapshot": "The Supreme Court will review cases involving the appointments of President Trump's allies to serve as acting U.S. attorneys in New York and Nevada. The broader significance is institutional: court action can alter policy timelines, executive authority, legal precedent and the political incentives around the issue.",
+      "key_data": [
+        "Key people or organizations: Supreme Court, Trump, President Trump",
+        "Politics desk signal: supreme court, court",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: Supreme Court agrees to look at Trump's acting U.S. attorney moves",
+        "Source context: The Supreme Court will review cases involving the appointments of President Trump's allies to serve as acting U.S. attorneys in New York and Nevada...."
+      ],
+      "why_it_matters": [
+        "This has legal and institutional consequences beyond one news cycle.",
+        "Court action can change policy timelines, executive authority, precedent and accountability pressure.",
+        "Editors should frame the story around who gains power and who faces new limits."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Supreme Court.",
+        "Track filings, rulings, appeals and agency responses.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Institutional accountability angle: legal process, precedent and limits on power.",
+      "source_feed": "https://www.cbsnews.com/latest/rss/politics",
+      "source_name": "CBS News",
+      "published": "Fri, 11 Dec 2026 16:29:51 -0500",
+      "age_hours": "28.21",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "78",
+      "urgency": ""
+    },
+    {
+      "headline": "Italian police fire water cannon as clashes erupt at Rome protest",
+      "url": "https://www.aljazeera.com/news/2026/12/12/italian-police-fire-water-cannon-as-clashes-erupt-at-rome-protest?traffic_source=rss",
+      "snapshot": "Thousands demand higher wages, affordable housing and the resignation of Prime Minister Giorgia Meloni's government.",
+      "key_data": [
+        "Key people or organizations: Prime Minister Giorgia Meloni",
+        "Story focus: Italian police fire water cannon as clashes erupt at Rome protest",
+        "Source context: Thousands demand higher wages, affordable housing and the resignation of Prime Minister Giorgia Meloni's government."
+      ],
+      "why_it_matters": [
+        "This affects the balance of power, policy debate or public trust.",
+        "The newsroom should identify who gains leverage and who faces accountability.",
+        "Editors should connect the story to the next governing, legal or electoral consequence."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Prime Minister Giorgia Meloni.",
+        "Track responses from lawmakers, courts, agencies or campaigns.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+      "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
+      "source_name": "Al Jazeera",
+      "published": "Sat, 12 Dec 2026 20:55:33 +0000",
+      "age_hours": "4.78",
+      "freshness_status": "fresh",
+      "editorial_score": "48",
+      "urgency": ""
     }
   ],
   "editorial_brain": {
