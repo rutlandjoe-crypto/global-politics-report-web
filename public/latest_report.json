@@ -1,24 +1,52 @@
 {
   "site": "Global Politics Report",
   "vertical": "Politics",
-  "headline": "Suit accuses Trump admin. of trying to \"ram through\" D.C. golf course",
-  "snapshot": "The city of Washington, D.C., is suing to block the federal government from greenlighting a slate of projects championed by President Trump at a New Year's Eve meeting. The election angle is whether this changes voter attention, campaign strategy or party messaging beyond the immediate news cycle.",
-  "updated_at": "2026-12-18 08:36:29 AM ET",
-  "generated_at": "2026-12-18 08:36:29 AM ET",
+  "headline": "DC seeks to slam brakes on Trump's construction projects",
+  "snapshot": "Washington, D.C. Attorney General Brian Schwalb is suing the Trump administration to block a New Year's Eve vote that could advance several of President Trump's proposed construction projects around the nation's capital. Schwalb filed the lawsuit Thursday against the National... The broader significance is institutional: court action can alter policy timelines, executive...",
+  "updated_at": "2026-12-18 10:28:02 AM ET",
+  "generated_at": "2026-12-18 10:28:02 AM ET",
   "video_url": "https://www.youtube.com/embed/21X5lGlDOfg?rel=0&autoplay=1&mute=1",
   "freshness": {
     "max_live_story_age_hours": 12,
     "max_editor_story_age_hours": 36,
     "max_public_fallback_age_hours": 72,
-    "total_items_checked": 140,
-    "live_fresh_items": 34,
-    "editor_fresh_items": 135,
-    "public_fallback_items": 138,
-    "stale_or_blocked_items": 106,
+    "total_items_checked": 143,
+    "live_fresh_items": 48,
+    "editor_fresh_items": 138,
+    "public_fallback_items": 141,
+    "stale_or_blocked_items": 95,
     "unknown_date_items": 0,
-    "last_checked": "2026-12-18 08:36:29 AM ET"
+    "last_checked": "2026-12-18 10:28:02 AM ET"
   },
   "live_newsroom": [
+    {
+      "headline": "Israel strike on peacekeepers in Syria: What the investigation shows so far",
+      "url": "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss",
+      "snapshot": "Syria has pushed back on claims that the strike was a 'mistake', pointing to hundreds of recent Israeli incursions. The geopolitical angle is how the decision affects alliances, economic pressure, security commitments and U.S. positioning abroad.",
+      "key_data": [
+        "Key people or organizations: Israel, Syria",
+        "Story focus: Israel strike on peacekeepers in Syria",
+        "Source context: Syria has pushed back on claims that the strike was a 'mistake', pointing to hundreds of recent Israeli incursions. The geopolitical angle is how the..."
+      ],
+      "why_it_matters": [
+        "This carries foreign-policy or economic consequences beyond the immediate political reaction.",
+        "The story can affect alliances, security commitments, trade pressure or U.S. credibility abroad.",
+        "Editors should watch official actions, not just statements."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Israel.",
+        "Track responses from lawmakers, courts, agencies or campaigns.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+      "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
+      "source_name": "Al Jazeera",
+      "published": "Fri, 18 Dec 2026 13:45:57 +0000",
+      "age_hours": "1.70",
+      "freshness_status": "fresh",
+      "editorial_score": "86",
+      "urgency": "DEVELOPING"
+    },
     {
       "headline": "3 killed in latest U.S. strike on alleged drug boat in Caribbean",
       "url": "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-caribbean/",
@@ -44,20 +72,51 @@
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
       "published": "Thu, 17 Dec 2026 23:38:45 -0500",
-      "age_hours": "8.96",
+      "age_hours": "10.82",
       "freshness_status": "fresh",
       "editorial_score": "96",
       "urgency": "DEVELOPING"
     },
     {
-      "headline": "UN votes on terms of peacekeepers' exit. What that means for Lebanon",
-      "url": "https://www.aljazeera.com/news/2026/12/18/un-votes-on-terms-of-peacekeepers-exit-what-that-means-for-lebanon?traffic_source=rss",
-      "snapshot": "Beirut wants UNIFIL to stay to monitor hostilities and support aid delivery in Israel-occupied southern Lebanon. The key question is leverage: the next votes, negotiations and public pressure points will determine whether this becomes policy movement or political positioning.",
+      "headline": "DC seeks to slam brakes on Trump's construction projects",
+      "url": "https://thehill.com/homenews/state-watch/6290319-dc-sues-block-trump-construction-projects/",
+      "snapshot": "Washington, D.C. Attorney General Brian Schwalb is suing the Trump administration to block a New Year's Eve vote that could advance several of President Trump's proposed construction projects around the nation's capital. Schwalb filed the lawsuit Thursday against the National... The broader significance is institutional: court action can alter policy timelines, executive...",
       "key_data": [
-        "Key people or organizations: UN, Lebanon",
+        "Key people or organizations: Trump, Attorney General Brian Schwalb",
+        "Politics desk signal: court",
         "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: UN votes on terms of peacekeepers' exit. What that means for Lebanon",
-        "Source context: Beirut wants UNIFIL to stay to monitor hostilities and support aid delivery in Israel-occupied southern Lebanon. The key question is leverage: the..."
+        "Story focus: DC seeks to slam brakes on Trump's construction projects",
+        "Source context: Washington, D.C. Attorney General Brian Schwalb is suing the Trump administration to block a New Year's Eve vote that could advance several of..."
+      ],
+      "why_it_matters": [
+        "This has legal and institutional consequences beyond one news cycle.",
+        "Court action can change policy timelines, executive authority, precedent and accountability pressure.",
+        "Editors should frame the story around who gains power and who faces new limits."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Trump.",
+        "Track filings, rulings, appeals and agency responses.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+      "source_feed": "https://thehill.com/feed/",
+      "source_name": "The Hill",
+      "published": "Fri, 18 Dec 2026 15:13:55 +0000",
+      "age_hours": "0.23",
+      "freshness_status": "fresh",
+      "editorial_score": "111",
+      "urgency": "DEVELOPING"
+    },
+    {
+      "headline": "2027 will begin the post-Trump era",
+      "url": "https://thehill.com/opinion/campaign/6288776-post-trump-era-begins/",
+      "snapshot": "For the next two years, Democrats will be using investigations to seize the narrative and expose the Trump administration's soft underbelly of corruption. The election angle is whether this changes voter attention, campaign strategy or party messaging beyond the immediate news cycle.",
+      "key_data": [
+        "Key people or organizations: Trump, Democrats",
+        "Specific figures mentioned: 2027",
+        "Politics desk signal: election, campaign",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: 2027 will begin the post-Trump era"
       ],
       "why_it_matters": [
         "This could affect legislative leverage, policy timing or party strategy.",
@@ -65,17 +124,17 @@
         "Editors should watch for the gap between messaging and actual governing outcomes."
       ],
       "what_to_watch": [
-        "Watch for the next official action involving UN.",
+        "Watch for the next official action involving Trump.",
         "Track vote counts, committee movement, leadership pressure and amendment fights.",
         "Separate official action from political messaging."
       ],
       "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
-      "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
-      "source_name": "Al Jazeera",
-      "published": "Fri, 18 Dec 2026 12:07:17 +0000",
-      "age_hours": "1.49",
+      "source_feed": "https://thehill.com/feed/",
+      "source_name": "The Hill",
+      "published": "Fri, 18 Dec 2026 14:00:00 +0000",
+      "age_hours": "1.47",
       "freshness_status": "fresh",
-      "editorial_score": "74",
+      "editorial_score": "103",
       "urgency": "DEVELOPING"
     },
     {
@@ -103,74 +162,74 @@
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
       "published": "Thu, 17 Dec 2026 22:40:07 -0500",
-      "age_hours": "9.94",
+      "age_hours": "11.80",
       "freshness_status": "fresh",
       "editorial_score": "100",
-      "urgency": ""
-    },
-    {
-      "headline": "Why Massie pointed to the Laken Riley Act while defending his Epstein bill",
-      "url": "https://thehill.com/homenews/house/6289666-massie-epstein-law-laken-riley-act/",
-      "snapshot": "The Epstein Files Transparency Act II — which President Trump vetoed before Congress swiftly overrode the block — was modeled after the Laken Riley Act, a piece of legislation he signed after returning to the White House last year, Rep. Thomas Massie (R-Ky.) explained... The key question is leverage: the next votes, negotiations and public pressure points will determine...",
-      "key_data": [
-        "Key people or organizations: Massie, Laken Riley Act, Epstein, Epstein Files Transparency",
-        "Politics desk signal: congress, house, white house",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Why Massie pointed to the Laken Riley Act while defending his Epstein bill",
-        "Source context: The Epstein Files Transparency Act II — which President Trump vetoed before Congress swiftly overrode the block — was modeled after the Laken Riley..."
-      ],
-      "why_it_matters": [
-        "This could affect legislative leverage, policy timing or party strategy.",
-        "The practical question is whether the development changes votes, negotiations or public pressure.",
-        "Editors should watch for the gap between messaging and actual governing outcomes."
-      ],
-      "what_to_watch": [
-        "Watch for the next official action involving Massie.",
-        "Track vote counts, committee movement, leadership pressure and amendment fights.",
-        "Separate official action from political messaging."
-      ],
-      "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
-      "source_feed": "https://thehill.com/feed/",
-      "source_name": "The Hill",
-      "published": "Fri, 18 Dec 2026 02:13:12 +0000",
-      "age_hours": "11.39",
-      "freshness_status": "fresh",
-      "editorial_score": "89",
-      "urgency": ""
-    },
-    {
-      "headline": "Trump's Epstein veto incurs steep political cost, deepens suspicions",
-      "url": "https://thehill.com/homenews/administration/6289604-trump-epstein-veto-political-cost/",
-      "snapshot": "President Trump's dramatic veto of the second Epstein Files Transparency Act has put him at odds with the vast majority of his party and fueled suspicion that the president has something to hide — without any obvious benefits. Republicans quickly and overwhelmingly overrode... The election angle is whether this changes voter attention, campaign strategy or party messaging...",
-      "key_data": [
-        "Key people or organizations: Trump, Epstein, President Trump, Epstein Files Transparency Act",
-        "Politics desk signal: election, campaign",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Trump's Epstein veto incurs steep political cost, deepens suspicions",
-        "Source context: President Trump's dramatic veto of the second Epstein Files Transparency Act has put him at odds with the vast majority of his party and fueled..."
-      ],
-      "why_it_matters": [
-        "This could affect legislative leverage, policy timing or party strategy.",
-        "The practical question is whether the development changes votes, negotiations or public pressure.",
-        "Editors should watch for the gap between messaging and actual governing outcomes."
-      ],
-      "what_to_watch": [
-        "Watch for the next official action involving Trump.",
-        "Track vote counts, committee movement, leadership pressure and amendment fights.",
-        "Separate official action from political messaging."
-      ],
-      "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
-      "source_feed": "https://thehill.com/feed/",
-      "source_name": "The Hill",
-      "published": "Fri, 18 Dec 2026 11:00:00 +0000",
-      "age_hours": "2.61",
-      "freshness_status": "fresh",
-      "editorial_score": "83",
       "urgency": ""
     }
   ],
   "editor_signals": [
     {
+      "headline": "DC seeks to slam brakes on Trump's construction projects",
+      "url": "https://thehill.com/homenews/state-watch/6290319-dc-sues-block-trump-construction-projects/",
+      "snapshot": "Washington, D.C. Attorney General Brian Schwalb is suing the Trump administration to block a New Year's Eve vote that could advance several of President Trump's proposed construction projects around the nation's capital. Schwalb filed the lawsuit Thursday against the National... The broader significance is institutional: court action can alter policy timelines, executive...",
+      "key_data": [
+        "Key people or organizations: Trump, Attorney General Brian Schwalb",
+        "Politics desk signal: court",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: DC seeks to slam brakes on Trump's construction projects",
+        "Source context: Washington, D.C. Attorney General Brian Schwalb is suing the Trump administration to block a New Year's Eve vote that could advance several of..."
+      ],
+      "why_it_matters": [
+        "This has legal and institutional consequences beyond one news cycle.",
+        "Court action can change policy timelines, executive authority, precedent and accountability pressure.",
+        "Editors should frame the story around who gains power and who faces new limits."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Trump.",
+        "Track filings, rulings, appeals and agency responses.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+      "source_feed": "https://thehill.com/feed/",
+      "source_name": "The Hill",
+      "published": "Fri, 18 Dec 2026 15:13:55 +0000",
+      "age_hours": "0.23",
+      "freshness_status": "fresh",
+      "editorial_score": "111",
+      "urgency": "DEVELOPING"
+    },
+    {
+      "headline": "2027 will begin the post-Trump era",
+      "url": "https://thehill.com/opinion/campaign/6288776-post-trump-era-begins/",
+      "snapshot": "For the next two years, Democrats will be using investigations to seize the narrative and expose the Trump administration's soft underbelly of corruption. The election angle is whether this changes voter attention, campaign strategy or party messaging beyond the immediate news cycle.",
+      "key_data": [
+        "Key people or organizations: Trump, Democrats",
+        "Specific figures mentioned: 2027",
+        "Politics desk signal: election, campaign",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: 2027 will begin the post-Trump era"
+      ],
+      "why_it_matters": [
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Trump.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+      "source_feed": "https://thehill.com/feed/",
+      "source_name": "The Hill",
+      "published": "Fri, 18 Dec 2026 14:00:00 +0000",
+      "age_hours": "1.47",
+      "freshness_status": "fresh",
+      "editorial_score": "103",
+      "urgency": "DEVELOPING"
+    },
+    {
       "headline": "Suit accuses Trump admin. of trying to \"ram through\" D.C. golf course",
       "url": "https://www.cbsnews.com/news/lawsuit-trump-admin-ram-through-dc-golf-course-new-years-eve/",
       "snapshot": "The city of Washington, D.C., is suing to block the federal government from greenlighting a slate of projects championed by President Trump at a New Year's Eve meeting. The election angle is whether this changes voter attention, campaign strategy or party messaging beyond the immediate news cycle.",
@@ -195,138 +254,136 @@
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
       "published": "Thu, 17 Dec 2026 22:40:07 -0500",
-      "age_hours": "9.94",
+      "age_hours": "11.80",
       "freshness_status": "fresh",
       "editorial_score": "100",
       "urgency": ""
     },
     {
-      "headline": "In stunning rebuke to Trump, Epstein bill becomes law after Senate overrides veto",
-      "url": "https://thehill.com/homenews/senate/6288031-trump-epstein-files-bill-override/",
-      "snapshot": "The Senate voted Thursday to override President Trump's veto of a bill forcing the release of more investigation files on Jeffrey Epstein, joining the House in a stunning rebuke of Trump. Senators voted 98-1 to approve the bill over the objections of the president, easily... The key question is leverage: the next votes, negotiations and public pressure points will determine...",
+      "headline": "Trump vetoes Epstein files bill minutes before midnight deadline",
+      "url": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/",
+      "snapshot": "Minutes before a midnight deadline, President Trump vetoed legislation that would compel the release of the remaining Justice Department files related to the late sex offender Jeffrey Epstein. The broader significance is institutional: court action can alter policy timelines, executive authority, legal precedent and the political incentives around the issue.",
       "key_data": [
-        "Key people or organizations: In, Trump, Epstein, Senate",
-        "Specific figures mentioned: 98, 1",
-        "Politics desk signal: senate, house",
+        "Key people or organizations: Trump, Epstein, Minutes, President Trump",
+        "Politics desk signal: court",
         "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: In stunning rebuke to Trump, Epstein bill becomes law after Senate overrides veto"
+        "Story focus: Trump vetoes Epstein files bill minutes before midnight deadline",
+        "Source context: Minutes before a midnight deadline, President Trump vetoed legislation that would compel the release of the remaining Justice Department files..."
       ],
       "why_it_matters": [
-        "This could affect legislative leverage, policy timing or party strategy.",
-        "The practical question is whether the development changes votes, negotiations or public pressure.",
-        "Editors should watch for the gap between messaging and actual governing outcomes."
+        "This has legal and institutional consequences beyond one news cycle.",
+        "Court action can change policy timelines, executive authority, precedent and accountability pressure.",
+        "Editors should frame the story around who gains power and who faces new limits."
       ],
       "what_to_watch": [
-        "Watch for the next official action involving In.",
-        "Track vote counts, committee movement, leadership pressure and amendment fights.",
-        "Separate official action from political messaging."
-      ],
-      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
-      "source_feed": "https://thehill.com/feed/",
-      "source_name": "The Hill",
-      "published": "Thu, 17 Dec 2026 19:02:22 +0000",
-      "age_hours": "18.57",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "97",
-      "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "3 killed in latest U.S. strike on alleged drug boat in Caribbean",
-      "url": "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-caribbean/",
-      "snapshot": "The attack brings the death toll in the U.S. military's drug boat strikes in Latin America to more than 250 people since the Trump administration began targeting those it calls \"narco-terrorists\" in September 2025. The election angle is whether this changes voter attention, campaign strategy or party messaging beyond the immediate news cycle.",
-      "key_data": [
-        "Key people or organizations: Latin America, Trump",
-        "Specific figures mentioned: 3, 250, 2025",
-        "Politics desk signal: election, campaign",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: 3 killed in latest U.S. strike on alleged drug boat in Caribbean"
-      ],
-      "why_it_matters": [
-        "This could affect legislative leverage, policy timing or party strategy.",
-        "The practical question is whether the development changes votes, negotiations or public pressure.",
-        "Editors should watch for the gap between messaging and actual governing outcomes."
-      ],
-      "what_to_watch": [
-        "Watch for the next official action involving Latin America.",
-        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Watch for the next official action involving Trump.",
+        "Track filings, rulings, appeals and agency responses.",
         "Separate official action from political messaging."
       ],
       "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
-      "published": "Thu, 17 Dec 2026 23:38:45 -0500",
-      "age_hours": "8.96",
-      "freshness_status": "fresh",
-      "editorial_score": "96",
-      "urgency": "DEVELOPING"
+      "published": "Thu, 17 Dec 2026 08:35:41 -0500",
+      "age_hours": "25.87",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "100",
+      "urgency": "BREAKING"
     },
     {
-      "headline": "Lutnick faces Senate grilling over US chip exports",
-      "url": "https://thehill.com/homenews/senate/6287036-watch-live-howard-lutnick-senate-banking-committee-nvidia-megaspeed-us-export-controls-chip-scandal/",
-      "snapshot": "Commerce Secretary Howard Lutnick will testify before the Senate Banking Committee on Thursday morning over the Trump administration's enforcement of export controls. Lutnick is expected to face questions about the department's handling of an investigation into the... The key question is leverage: the next votes, negotiations and public pressure points will determine whether...",
+      "headline": "Israel strike on peacekeepers in Syria: What the investigation shows so far",
+      "url": "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss",
+      "snapshot": "Syria has pushed back on claims that the strike was a 'mistake', pointing to hundreds of recent Israeli incursions. The geopolitical angle is how the decision affects alliances, economic pressure, security commitments and U.S. positioning abroad.",
       "key_data": [
-        "Key people or organizations: Lutnick, Senate, Commerce Secretary Howard Lutnick",
-        "Politics desk signal: senate",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Lutnick faces Senate grilling over US chip exports",
-        "Source context: Commerce Secretary Howard Lutnick will testify before the Senate Banking Committee on Thursday morning over the Trump administration's enforcement of..."
+        "Key people or organizations: Israel, Syria",
+        "Story focus: Israel strike on peacekeepers in Syria",
+        "Source context: Syria has pushed back on claims that the strike was a 'mistake', pointing to hundreds of recent Israeli incursions. The geopolitical angle is how the..."
       ],
       "why_it_matters": [
-        "This could affect legislative leverage, policy timing or party strategy.",
-        "The practical question is whether the development changes votes, negotiations or public pressure.",
-        "Editors should watch for the gap between messaging and actual governing outcomes."
+        "This carries foreign-policy or economic consequences beyond the immediate political reaction.",
+        "The story can affect alliances, security commitments, trade pressure or U.S. credibility abroad.",
+        "Editors should watch official actions, not just statements."
       ],
       "what_to_watch": [
-        "Watch for the next official action involving Lutnick.",
-        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Watch for the next official action involving Israel.",
+        "Track responses from lawmakers, courts, agencies or campaigns.",
         "Separate official action from political messaging."
       ],
       "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
-      "source_feed": "https://thehill.com/feed/",
-      "source_name": "The Hill",
-      "published": "Thu, 17 Dec 2026 13:57:38 +0000",
-      "age_hours": "23.65",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "93",
-      "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "From Trump to Reagan, Nixon to Roosevelt: a history of US veto overrides",
-      "url": "https://www.aljazeera.com/news/2026/12/18/from-trump-to-reagan-nixon-to-roosevelt-a-history-of-us-veto-overrides?traffic_source=rss",
-      "snapshot": "US presidential vetoes have been overridden only 112 times, often amid dramatic political clashes in Congress. The key question is leverage: the next votes, negotiations and public pressure points will determine whether this becomes policy movement or political positioning.",
-      "key_data": [
-        "Key people or organizations: Trump",
-        "Specific figures mentioned: 112",
-        "Politics desk signal: congress",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: From Trump to Reagan, Nixon to Roosevelt"
-      ],
-      "why_it_matters": [
-        "This could affect legislative leverage, policy timing or party strategy.",
-        "The practical question is whether the development changes votes, negotiations or public pressure.",
-        "Editors should watch for the gap between messaging and actual governing outcomes."
-      ],
-      "what_to_watch": [
-        "Watch for the next official action involving Trump.",
-        "Track vote counts, committee movement, leadership pressure and amendment fights.",
-        "Separate official action from political messaging."
-      ],
-      "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
       "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_name": "Al Jazeera",
-      "published": "Fri, 18 Dec 2026 11:35:05 +0000",
-      "age_hours": "2.02",
+      "published": "Fri, 18 Dec 2026 13:45:57 +0000",
+      "age_hours": "1.70",
       "freshness_status": "fresh",
-      "editorial_score": "78",
-      "urgency": ""
+      "editorial_score": "86",
+      "urgency": "DEVELOPING"
     }
   ],
   "key_storylines": [
-    "Suit accuses Trump admin. of trying to \"ram through\" D.C. golf course",
-    "3 killed in latest U.S. strike on alleged drug boat in Caribbean",
-    "Why Massie pointed to the Laken Riley Act while defending his Epstein bill"
+    "DC seeks to slam brakes on Trump's construction projects",
+    "2027 will begin the post-Trump era",
+    "Suit accuses Trump admin. of trying to \"ram through\" D.C. golf course"
   ],
   "sections": [
+    {
+      "headline": "DC seeks to slam brakes on Trump's construction projects",
+      "url": "https://thehill.com/homenews/state-watch/6290319-dc-sues-block-trump-construction-projects/",
+      "snapshot": "Washington, D.C. Attorney General Brian Schwalb is suing the Trump administration to block a New Year's Eve vote that could advance several of President Trump's proposed construction projects around the nation's capital. Schwalb filed the lawsuit Thursday against the National... The broader significance is institutional: court action can alter policy timelines, executive...",
+      "key_data": [
+        "Key people or organizations: Trump, Attorney General Brian Schwalb",
+        "Politics desk signal: court",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: DC seeks to slam brakes on Trump's construction projects",
+        "Source context: Washington, D.C. Attorney General Brian Schwalb is suing the Trump administration to block a New Year's Eve vote that could advance several of..."
+      ],
+      "why_it_matters": [
+        "This has legal and institutional consequences beyond one news cycle.",
+        "Court action can change policy timelines, executive authority, precedent and accountability pressure.",
+        "Editors should frame the story around who gains power and who faces new limits."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Trump.",
+        "Track filings, rulings, appeals and agency responses.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+      "source_feed": "https://thehill.com/feed/",
+      "source_name": "The Hill",
+      "published": "Fri, 18 Dec 2026 15:13:55 +0000",
+      "age_hours": "0.23",
+      "freshness_status": "fresh",
+      "editorial_score": "111",
+      "urgency": "DEVELOPING"
+    },
+    {
+      "headline": "2027 will begin the post-Trump era",
+      "url": "https://thehill.com/opinion/campaign/6288776-post-trump-era-begins/",
+      "snapshot": "For the next two years, Democrats will be using investigations to seize the narrative and expose the Trump administration's soft underbelly of corruption. The election angle is whether this changes voter attention, campaign strategy or party messaging beyond the immediate news cycle.",
+      "key_data": [
+        "Key people or organizations: Trump, Democrats",
+        "Specific figures mentioned: 2027",
+        "Politics desk signal: election, campaign",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: 2027 will begin the post-Trump era"
+      ],
+      "why_it_matters": [
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Trump.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+      "source_feed": "https://thehill.com/feed/",
+      "source_name": "The Hill",
+      "published": "Fri, 18 Dec 2026 14:00:00 +0000",
+      "age_hours": "1.47",
+      "freshness_status": "fresh",
+      "editorial_score": "103",
+      "urgency": "DEVELOPING"
+    },
     {
       "headline": "Suit accuses Trump admin. of trying to \"ram through\" D.C. golf course",
       "url": "https://www.cbsnews.com/news/lawsuit-trump-admin-ram-through-dc-golf-course-new-years-eve/",
@@ -352,7 +409,7 @@
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
       "published": "Thu, 17 Dec 2026 22:40:07 -0500",
-      "age_hours": "9.94",
+      "age_hours": "11.80",
       "freshness_status": "fresh",
       "editorial_score": "100",
       "urgency": ""
@@ -382,70 +439,38 @@
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
       "published": "Thu, 17 Dec 2026 23:38:45 -0500",
-      "age_hours": "8.96",
+      "age_hours": "10.82",
       "freshness_status": "fresh",
       "editorial_score": "96",
       "urgency": "DEVELOPING"
     },
     {
-      "headline": "Why Massie pointed to the Laken Riley Act while defending his Epstein bill",
-      "url": "https://thehill.com/homenews/house/6289666-massie-epstein-law-laken-riley-act/",
-      "snapshot": "The Epstein Files Transparency Act II — which President Trump vetoed before Congress swiftly overrode the block — was modeled after the Laken Riley Act, a piece of legislation he signed after returning to the White House last year, Rep. Thomas Massie (R-Ky.) explained... The key question is leverage: the next votes, negotiations and public pressure points will determine...",
+      "headline": "Israel strike on peacekeepers in Syria: What the investigation shows so far",
+      "url": "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss",
+      "snapshot": "Syria has pushed back on claims that the strike was a 'mistake', pointing to hundreds of recent Israeli incursions. The geopolitical angle is how the decision affects alliances, economic pressure, security commitments and U.S. positioning abroad.",
       "key_data": [
-        "Key people or organizations: Massie, Laken Riley Act, Epstein, Epstein Files Transparency",
-        "Politics desk signal: congress, house, white house",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Why Massie pointed to the Laken Riley Act while defending his Epstein bill",
-        "Source context: The Epstein Files Transparency Act II — which President Trump vetoed before Congress swiftly overrode the block — was modeled after the Laken Riley..."
+        "Key people or organizations: Israel, Syria",
+        "Story focus: Israel strike on peacekeepers in Syria",
+        "Source context: Syria has pushed back on claims that the strike was a 'mistake', pointing to hundreds of recent Israeli incursions. The geopolitical angle is how the..."
       ],
       "why_it_matters": [
-        "This could affect legislative leverage, policy timing or party strategy.",
-        "The practical question is whether the development changes votes, negotiations or public pressure.",
-        "Editors should watch for the gap between messaging and actual governing outcomes."
+        "This carries foreign-policy or economic consequences beyond the immediate political reaction.",
+        "The story can affect alliances, security commitments, trade pressure or U.S. credibility abroad.",
+        "Editors should watch official actions, not just statements."
       ],
       "what_to_watch": [
-        "Watch for the next official action involving Massie.",
-        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Watch for the next official action involving Israel.",
+        "Track responses from lawmakers, courts, agencies or campaigns.",
         "Separate official action from political messaging."
       ],
-      "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
-      "source_feed": "https://thehill.com/feed/",
-      "source_name": "The Hill",
-      "published": "Fri, 18 Dec 2026 02:13:12 +0000",
-      "age_hours": "11.39",
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+      "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
+      "source_name": "Al Jazeera",
+      "published": "Fri, 18 Dec 2026 13:45:57 +0000",
+      "age_hours": "1.70",
       "freshness_status": "fresh",
-      "editorial_score": "89",
-      "urgency": ""
-    },
-    {
-      "headline": "Trump's Epstein veto incurs steep political cost, deepens suspicions",
-      "url": "https://thehill.com/homenews/administration/6289604-trump-epstein-veto-political-cost/",
-      "snapshot": "President Trump's dramatic veto of the second Epstein Files Transparency Act has put him at odds with the vast majority of his party and fueled suspicion that the president has something to hide — without any obvious benefits. Republicans quickly and overwhelmingly overrode... The election angle is whether this changes voter attention, campaign strategy or party messaging...",
-      "key_data": [
-        "Key people or organizations: Trump, Epstein, President Trump, Epstein Files Transparency Act",
-        "Politics desk signal: election, campaign",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Trump's Epstein veto incurs steep political cost, deepens suspicions",
-        "Source context: President Trump's dramatic veto of the second Epstein Files Transparency Act has put him at odds with the vast majority of his party and fueled..."
-      ],
-      "why_it_matters": [
-        "This could affect legislative leverage, policy timing or party strategy.",
-        "The practical question is whether the development changes votes, negotiations or public pressure.",
-        "Editors should watch for the gap between messaging and actual governing outcomes."
-      ],
-      "what_to_watch": [
-        "Watch for the next official action involving Trump.",
-        "Track vote counts, committee movement, leadership pressure and amendment fights.",
-        "Separate official action from political messaging."
-      ],
-      "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
-      "source_feed": "https://thehill.com/feed/",
-      "source_name": "The Hill",
-      "published": "Fri, 18 Dec 2026 11:00:00 +0000",
-      "age_hours": "2.61",
-      "freshness_status": "fresh",
-      "editorial_score": "83",
-      "urgency": ""
+      "editorial_score": "86",
+      "urgency": "DEVELOPING"
     },
     {
       "headline": "From Trump to Reagan, Nixon to Roosevelt: a history of US veto overrides",
@@ -472,39 +497,10 @@
       "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_name": "Al Jazeera",
       "published": "Fri, 18 Dec 2026 11:35:05 +0000",
-      "age_hours": "2.02",
+      "age_hours": "3.88",
       "freshness_status": "fresh",
       "editorial_score": "78",
       "urgency": ""
-    },
-    {
-      "headline": "UN votes on terms of peacekeepers' exit. What that means for Lebanon",
-      "url": "https://www.aljazeera.com/news/2026/12/18/un-votes-on-terms-of-peacekeepers-exit-what-that-means-for-lebanon?traffic_source=rss",
-      "snapshot": "Beirut wants UNIFIL to stay to monitor hostilities and support aid delivery in Israel-occupied southern Lebanon. The key question is leverage: the next votes, negotiations and public pressure points will determine whether this becomes policy movement or political positioning.",
-      "key_data": [
-        "Key people or organizations: UN, Lebanon",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: UN votes on terms of peacekeepers' exit. What that means for Lebanon",
-        "Source context: Beirut wants UNIFIL to stay to monitor hostilities and support aid delivery in Israel-occupied southern Lebanon. The key question is leverage: the..."
-      ],
-      "why_it_matters": [
-        "This could affect legislative leverage, policy timing or party strategy.",
-        "The practical question is whether the development changes votes, negotiations or public pressure.",
-        "Editors should watch for the gap between messaging and actual governing outcomes."
-      ],
-      "what_to_watch": [
-        "Watch for the next official action involving UN.",
-        "Track vote counts, committee movement, leadership pressure and amendment fights.",
-        "Separate official action from political messaging."
-      ],
-      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
-      "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
-      "source_name": "Al Jazeera",
-      "published": "Fri, 18 Dec 2026 12:07:17 +0000",
-      "age_hours": "1.49",
-      "freshness_status": "fresh",
-      "editorial_score": "74",
-      "urgency": "DEVELOPING"
     }
   ],
   "editorial_brain": {
