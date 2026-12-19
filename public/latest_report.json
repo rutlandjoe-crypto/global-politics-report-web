@@ -3,20 +3,20 @@
   "vertical": "Politics",
   "headline": "Trump vetoes Epstein files bill minutes before midnight deadline",
   "snapshot": "Minutes before a midnight deadline, President Trump vetoed legislation that would compel the release of the remaining Justice Department files related to the late sex offender Jeffrey Epstein. The broader significance is institutional: court action can alter policy timelines, executive authority, legal precedent and the political incentives around the issue.",
-  "updated_at": "2026-12-19 01:02:30 PM ET",
-  "generated_at": "2026-12-19 01:02:30 PM ET",
+  "updated_at": "2026-12-19 02:23:56 PM ET",
+  "generated_at": "2026-12-19 02:23:56 PM ET",
   "video_url": "https://www.youtube.com/embed/21X5lGlDOfg?rel=0&autoplay=1&mute=1",
   "freshness": {
     "max_live_story_age_hours": 12,
     "max_editor_story_age_hours": 36,
     "max_public_fallback_age_hours": 72,
-    "total_items_checked": 149,
-    "live_fresh_items": 43,
-    "editor_fresh_items": 124,
-    "public_fallback_items": 149,
-    "stale_or_blocked_items": 106,
+    "total_items_checked": 150,
+    "live_fresh_items": 48,
+    "editor_fresh_items": 130,
+    "public_fallback_items": 150,
+    "stale_or_blocked_items": 102,
     "unknown_date_items": 0,
-    "last_checked": "2026-12-19 01:02:30 PM ET"
+    "last_checked": "2026-12-19 02:23:56 PM ET"
   },
   "live_newsroom": [
     {
@@ -44,7 +44,7 @@
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
       "published": "Sat, 19 Dec 2026 08:18:24 -0500",
-      "age_hours": "4.73",
+      "age_hours": "6.09",
       "freshness_status": "fresh",
       "editorial_score": "130",
       "urgency": "BREAKING"
@@ -72,39 +72,9 @@
       "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_name": "Al Jazeera",
       "published": "Sat, 19 Dec 2026 12:27:30 +0000",
-      "age_hours": "5.58",
+      "age_hours": "6.94",
       "freshness_status": "fresh",
       "editorial_score": "66",
-      "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "Scott asks Trump departments to preserve records related to Nvidia, Megaspeed",
-      "url": "https://thehill.com/policy/technology/6292675-tim-scott-nvidia-records/",
-      "snapshot": "Senate Banking Committee Chair Tim Scott (R-S.C.) has issued letters to four departments in the Trump administration asking them to preserve all records related to Nvidia amid mounting scrutiny over a chip smuggling scandal. Scott, on Thursday, issued the preservation letters... The key question is leverage: the next votes, negotiations and public pressure points will...",
-      "key_data": [
-        "Key people or organizations: Scott, Trump, Nvidia",
-        "Politics desk signal: senate",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Scott asks Trump departments to preserve records related to Nvidia, Megaspeed",
-        "Source context: Senate Banking Committee Chair Tim Scott (R-S.C.) has issued letters to four departments in the Trump administration asking them to preserve all..."
-      ],
-      "why_it_matters": [
-        "This could affect legislative leverage, policy timing or party strategy.",
-        "The practical question is whether the development changes votes, negotiations or public pressure.",
-        "Editors should watch for the gap between messaging and actual governing outcomes."
-      ],
-      "what_to_watch": [
-        "Watch for the next official action involving Scott.",
-        "Track vote counts, committee movement, leadership pressure and amendment fights.",
-        "Separate official action from political messaging."
-      ],
-      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
-      "source_feed": "https://thehill.com/feed/",
-      "source_name": "The Hill",
-      "published": "Sat, 19 Dec 2026 16:41:35 +0000",
-      "age_hours": "1.35",
-      "freshness_status": "fresh",
-      "editorial_score": "95",
       "urgency": "DEVELOPING"
     },
     {
@@ -132,10 +102,40 @@
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
       "published": "Fri, 18 Dec 2026 19:57:49 +0000",
-      "age_hours": "22.08",
+      "age_hours": "23.43",
       "freshness_status": "editor_fresh",
       "editorial_score": "117",
       "urgency": "WATCH"
+    },
+    {
+      "headline": "Booker's stand on Trump judicial nominee could keep Congress working until Christmas or beyond",
+      "url": "https://thehill.com/homenews/senate/6292743-booker-delays-butler-nomination/",
+      "snapshot": "Sen. Cory Booker (D-N.J.) is taking a hardline stand against President Trump's controversial nominee to the 5th Circuit Court of Appeals that some GOP lawmakers worry could keep Congress working up until Christmas or even past it. Booker is trying to drag out the timing of... The broader significance is institutional: court action can alter policy timelines, executive...",
+      "key_data": [
+        "Key people or organizations: Booker, Trump, Congress, Christmas",
+        "Specific figures mentioned: 5",
+        "Politics desk signal: congress, court",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: Booker's stand on Trump judicial nominee could keep Congress working until Christmas or beyond"
+      ],
+      "why_it_matters": [
+        "This has legal and institutional consequences beyond one news cycle.",
+        "Court action can change policy timelines, executive authority, precedent and accountability pressure.",
+        "Editors should frame the story around who gains power and who faces new limits."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Booker.",
+        "Track filings, rulings, appeals and agency responses.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Institutional accountability angle: legal process, precedent and limits on power.",
+      "source_feed": "https://thehill.com/feed/",
+      "source_name": "The Hill",
+      "published": "Sat, 19 Dec 2026 18:27:04 +0000",
+      "age_hours": "0.95",
+      "freshness_status": "fresh",
+      "editorial_score": "107",
+      "urgency": ""
     },
     {
       "headline": "Blanche says DOJ will challenge new Epstein files law in court",
@@ -162,7 +162,7 @@
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
       "published": "Sat, 19 Dec 2026 08:16:00 -0500",
-      "age_hours": "4.77",
+      "age_hours": "6.13",
       "freshness_status": "fresh",
       "editorial_score": "74",
       "urgency": ""
@@ -194,7 +194,7 @@
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
       "published": "Sat, 19 Dec 2026 08:18:24 -0500",
-      "age_hours": "4.73",
+      "age_hours": "6.09",
       "freshness_status": "fresh",
       "editorial_score": "130",
       "urgency": "BREAKING"
@@ -224,21 +224,21 @@
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
       "published": "Fri, 18 Dec 2026 19:57:49 +0000",
-      "age_hours": "22.08",
+      "age_hours": "23.43",
       "freshness_status": "editor_fresh",
       "editorial_score": "117",
       "urgency": "WATCH"
     },
     {
-      "headline": "Democrats pitch competing ideas for combating political prosecutions under Trump",
-      "url": "https://thehill.com/homenews/house/6291479-democrats-propose-doj-reform-bills/",
-      "snapshot": "Democrats have introduced a series of competing bills that seek to stop the Trump Justice Department from bringing political prosecutions, teeing up an internal battle for the new majorities to sort the best approach. Across the House and Senate, Democrats have introduced... The broader significance is institutional: court action can alter policy timelines, executive...",
+      "headline": "Booker's stand on Trump judicial nominee could keep Congress working until Christmas or beyond",
+      "url": "https://thehill.com/homenews/senate/6292743-booker-delays-butler-nomination/",
+      "snapshot": "Sen. Cory Booker (D-N.J.) is taking a hardline stand against President Trump's controversial nominee to the 5th Circuit Court of Appeals that some GOP lawmakers worry could keep Congress working up until Christmas or even past it. Booker is trying to drag out the timing of... The broader significance is institutional: court action can alter policy timelines, executive...",
       "key_data": [
-        "Key people or organizations: Democrats, Trump, Trump Justice Department",
-        "Politics desk signal: senate, house, court",
+        "Key people or organizations: Booker, Trump, Congress, Christmas",
+        "Specific figures mentioned: 5",
+        "Politics desk signal: congress, court",
         "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Democrats pitch competing ideas for combating political prosecutions under Trump",
-        "Source context: Democrats have introduced a series of competing bills that seek to stop the Trump Justice Department from bringing political prosecutions, teeing up..."
+        "Story focus: Booker's stand on Trump judicial nominee could keep Congress working until Christmas or beyond"
       ],
       "why_it_matters": [
         "This has legal and institutional consequences beyond one news cycle.",
@@ -246,48 +246,48 @@
         "Editors should frame the story around who gains power and who faces new limits."
       ],
       "what_to_watch": [
-        "Watch for the next official action involving Democrats.",
+        "Watch for the next official action involving Booker.",
         "Track filings, rulings, appeals and agency responses.",
         "Separate official action from political messaging."
       ],
       "editor_note": "Institutional accountability angle: legal process, precedent and limits on power.",
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
-      "published": "Sat, 19 Dec 2026 17:00:00 +0000",
-      "age_hours": "1.04",
+      "published": "Sat, 19 Dec 2026 18:27:04 +0000",
+      "age_hours": "0.95",
       "freshness_status": "fresh",
       "editorial_score": "107",
       "urgency": ""
     },
     {
-      "headline": "First lawsuits filed seeking more Epstein records under new law",
-      "url": "https://www.cbsnews.com/news/epstein-files-law-trump-veto-lawsuits/",
-      "snapshot": "At least three lawsuits invoking the Epstein Files Transparency Act II have been filed in the wake of House and Senate votes overriding President Trump's veto of the law. The broader significance is institutional: court action can alter policy timelines, executive authority, legal precedent and the political incentives around the issue.",
+      "headline": "Congress defies Trump over Epstein files bill",
+      "url": "https://www.cbsnews.com/video/congress-defies-trump-over-epstein-files-bill/",
+      "snapshot": "The House and Senate voted to override President Trump's veto of a bill to release additional information in the case of Jeffrey Epstein. The key question is leverage: the next votes, negotiations and public pressure points will determine whether this becomes policy movement or political positioning.",
       "key_data": [
-        "Key people or organizations: Epstein, Epstein Files Transparency Act",
-        "Politics desk signal: senate, house, court",
+        "Key people or organizations: Congress, Trump, Epstein",
+        "Politics desk signal: congress, senate, house",
         "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: First lawsuits filed seeking more Epstein records under new law",
-        "Source context: At least three lawsuits invoking the Epstein Files Transparency Act II have been filed in the wake of House and Senate votes overriding President..."
+        "Story focus: Congress defies Trump over Epstein files bill",
+        "Source context: The House and Senate voted to override President Trump's veto of a bill to release additional information in the case of Jeffrey Epstein. The key..."
       ],
       "why_it_matters": [
-        "This has legal and institutional consequences beyond one news cycle.",
-        "Court action can change policy timelines, executive authority, precedent and accountability pressure.",
-        "Editors should frame the story around who gains power and who faces new limits."
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
       ],
       "what_to_watch": [
-        "Watch for the next official action involving Epstein.",
-        "Track filings, rulings, appeals and agency responses.",
+        "Watch for the next official action involving Congress.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
         "Separate official action from political messaging."
       ],
-      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+      "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
-      "published": "Fri, 18 Dec 2026 15:48:00 -0500",
-      "age_hours": "21.24",
+      "published": "Fri, 18 Dec 2026 09:54:07 -0500",
+      "age_hours": "28.50",
       "freshness_status": "editor_fresh",
-      "editorial_score": "98",
-      "urgency": "DEVELOPING"
+      "editorial_score": "102",
+      "urgency": ""
     },
     {
       "headline": "Nepal, Syria want 'accountability' after Israeli strike killed peacekeepers",
@@ -312,7 +312,7 @@
       "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_name": "Al Jazeera",
       "published": "Sat, 19 Dec 2026 12:27:30 +0000",
-      "age_hours": "5.58",
+      "age_hours": "6.94",
       "freshness_status": "fresh",
       "editorial_score": "66",
       "urgency": "DEVELOPING"
@@ -320,8 +320,8 @@
   ],
   "key_storylines": [
     "Trump vetoes Epstein files bill minutes before midnight deadline",
-    "Democrats pitch competing ideas for combating political prosecutions under Trump",
-    "Scott asks Trump departments to preserve records related to Nvidia, Megaspeed"
+    "Booker's stand on Trump judicial nominee could keep Congress working until Christmas or beyond",
+    "Democrats pitch competing ideas for combating political prosecutions under Trump"
   ],
   "sections": [
     {
@@ -349,10 +349,40 @@
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
       "published": "Sat, 19 Dec 2026 08:18:24 -0500",
-      "age_hours": "4.73",
+      "age_hours": "6.09",
       "freshness_status": "fresh",
       "editorial_score": "130",
       "urgency": "BREAKING"
+    },
+    {
+      "headline": "Booker's stand on Trump judicial nominee could keep Congress working until Christmas or beyond",
+      "url": "https://thehill.com/homenews/senate/6292743-booker-delays-butler-nomination/",
+      "snapshot": "Sen. Cory Booker (D-N.J.) is taking a hardline stand against President Trump's controversial nominee to the 5th Circuit Court of Appeals that some GOP lawmakers worry could keep Congress working up until Christmas or even past it. Booker is trying to drag out the timing of... The broader significance is institutional: court action can alter policy timelines, executive...",
+      "key_data": [
+        "Key people or organizations: Booker, Trump, Congress, Christmas",
+        "Specific figures mentioned: 5",
+        "Politics desk signal: congress, court",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: Booker's stand on Trump judicial nominee could keep Congress working until Christmas or beyond"
+      ],
+      "why_it_matters": [
+        "This has legal and institutional consequences beyond one news cycle.",
+        "Court action can change policy timelines, executive authority, precedent and accountability pressure.",
+        "Editors should frame the story around who gains power and who faces new limits."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Booker.",
+        "Track filings, rulings, appeals and agency responses.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Institutional accountability angle: legal process, precedent and limits on power.",
+      "source_feed": "https://thehill.com/feed/",
+      "source_name": "The Hill",
+      "published": "Sat, 19 Dec 2026 18:27:04 +0000",
+      "age_hours": "0.95",
+      "freshness_status": "fresh",
+      "editorial_score": "107",
+      "urgency": ""
     },
     {
       "headline": "Democrats pitch competing ideas for combating political prosecutions under Trump",
@@ -379,40 +409,10 @@
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
       "published": "Sat, 19 Dec 2026 17:00:00 +0000",
-      "age_hours": "1.04",
+      "age_hours": "2.40",
       "freshness_status": "fresh",
       "editorial_score": "107",
       "urgency": ""
-    },
-    {
-      "headline": "Scott asks Trump departments to preserve records related to Nvidia, Megaspeed",
-      "url": "https://thehill.com/policy/technology/6292675-tim-scott-nvidia-records/",
-      "snapshot": "Senate Banking Committee Chair Tim Scott (R-S.C.) has issued letters to four departments in the Trump administration asking them to preserve all records related to Nvidia amid mounting scrutiny over a chip smuggling scandal. Scott, on Thursday, issued the preservation letters... The key question is leverage: the next votes, negotiations and public pressure points will...",
-      "key_data": [
-        "Key people or organizations: Scott, Trump, Nvidia",
-        "Politics desk signal: senate",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Scott asks Trump departments to preserve records related to Nvidia, Megaspeed",
-        "Source context: Senate Banking Committee Chair Tim Scott (R-S.C.) has issued letters to four departments in the Trump administration asking them to preserve all..."
-      ],
-      "why_it_matters": [
-        "This could affect legislative leverage, policy timing or party strategy.",
-        "The practical question is whether the development changes votes, negotiations or public pressure.",
-        "Editors should watch for the gap between messaging and actual governing outcomes."
-      ],
-      "what_to_watch": [
-        "Watch for the next official action involving Scott.",
-        "Track vote counts, committee movement, leadership pressure and amendment fights.",
-        "Separate official action from political messaging."
-      ],
-      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
-      "source_feed": "https://thehill.com/feed/",
-      "source_name": "The Hill",
-      "published": "Sat, 19 Dec 2026 16:41:35 +0000",
-      "age_hours": "1.35",
-      "freshness_status": "fresh",
-      "editorial_score": "95",
-      "urgency": "DEVELOPING"
     },
     {
       "headline": "Blanche says DOJ will challenge new Epstein files law in court",
@@ -439,7 +439,7 @@
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
       "published": "Sat, 19 Dec 2026 08:16:00 -0500",
-      "age_hours": "4.77",
+      "age_hours": "6.13",
       "freshness_status": "fresh",
       "editorial_score": "74",
       "urgency": ""
@@ -467,7 +467,7 @@
       "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_name": "Al Jazeera",
       "published": "Sat, 19 Dec 2026 12:27:30 +0000",
-      "age_hours": "5.58",
+      "age_hours": "6.94",
       "freshness_status": "fresh",
       "editorial_score": "66",
       "urgency": "DEVELOPING"
@@ -497,7 +497,7 @@
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
       "published": "Fri, 18 Dec 2026 19:57:49 +0000",
-      "age_hours": "22.08",
+      "age_hours": "23.43",
       "freshness_status": "editor_fresh",
       "editorial_score": "117",
       "urgency": "WATCH"
