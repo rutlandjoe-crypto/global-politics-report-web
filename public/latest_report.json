@@ -1,62 +1,34 @@
 {
   "site": "Global Politics Report",
   "vertical": "Politics",
-  "headline": "Senate confirms final Trump district court judge of 119th Congress",
-  "snapshot": "The Senate in a rare Saturday night session voted to confirm Brian Meyers to be the U.S. district judge for the Eastern District of North Carolina, marking the 64th Trump appointed district court judge confirmed by the GOP-controlled Senate during the 119th Congress. The... The broader significance is institutional: court action can alter policy timelines, executive authority,...",
-  "updated_at": "2026-12-20 02:13:16 AM ET",
-  "generated_at": "2026-12-20 02:13:16 AM ET",
+  "headline": "Senate passes short-term FISA renewal measures",
+  "snapshot": "The Senate passes a House-brokered bill to renew the nation's warrantless spy powers in exchange for greater details about the Trump administration's use of Justice Department settlement funds in one of the final votes in the 119th Congress. Senators passed the bill 73-25... The broader significance is institutional: court action can alter policy timelines, executive...",
+  "updated_at": "2026-12-20 06:33:27 AM ET",
+  "generated_at": "2026-12-20 06:33:27 AM ET",
   "video_url": "https://www.youtube.com/embed/21X5lGlDOfg?rel=0&autoplay=1&mute=1",
   "freshness": {
     "max_live_story_age_hours": 12,
     "max_editor_story_age_hours": 36,
     "max_public_fallback_age_hours": 72,
-    "total_items_checked": 151,
-    "live_fresh_items": 42,
-    "editor_fresh_items": 101,
-    "public_fallback_items": 151,
-    "stale_or_blocked_items": 109,
+    "total_items_checked": 150,
+    "live_fresh_items": 39,
+    "editor_fresh_items": 77,
+    "public_fallback_items": 150,
+    "stale_or_blocked_items": 111,
     "unknown_date_items": 0,
-    "last_checked": "2026-12-20 02:13:16 AM ET"
+    "last_checked": "2026-12-20 06:33:27 AM ET"
   },
   "live_newsroom": [
     {
-      "headline": "Cuban president warns of 'Hell on Earth' if US invades",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
-      "snapshot": "Cuban President Miguel Diaz-Canel says warns that there will be 'Hell on Earth' if anyone attacks the island nation.",
+      "headline": "Trump vetoes Epstein files bill minutes before midnight deadline",
+      "url": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/",
+      "snapshot": "Minutes before a midnight deadline, President Trump vetoed legislation that would compel the release of the remaining Justice Department files related to the late sex offender Jeffrey Epstein. The broader significance is institutional: court action can alter policy timelines, executive authority, legal precedent and the political incentives around the issue.",
       "key_data": [
-        "Key people or organizations: Cuban, Hell, Earth",
-        "Story focus: Cuban president warns of 'Hell on Earth' if US invades",
-        "Source context: Cuban President Miguel Diaz-Canel says warns that there will be 'Hell on Earth' if anyone attacks the island nation."
-      ],
-      "why_it_matters": [
-        "This affects the balance of power, policy debate or public trust.",
-        "The newsroom should identify who gains leverage and who faces accountability.",
-        "Editors should connect the story to the next governing, legal or electoral consequence."
-      ],
-      "what_to_watch": [
-        "Watch for the next official action involving Cuban.",
-        "Track responses from lawmakers, courts, agencies or campaigns.",
-        "Separate official action from political messaging."
-      ],
-      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
-      "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
-      "source_name": "Al Jazeera",
-      "published": "Sun, 20 Dec 2026 00:05:33 +0000",
-      "age_hours": "7.13",
-      "freshness_status": "fresh",
-      "editorial_score": "66",
-      "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "Court orders Trump administration to reinstate billions in green grants yanked from blue states",
-      "url": "https://thehill.com/policy/energy-environment/6291561-trump-green-grants-blue-states-energy-department/",
-      "snapshot": "A federal judge on Friday ordered the Trump administration to reinstate large amounts of grant funding it pulled from states that voted for Democrats in the 2024 presidential election. Judge Rita Lin, a Biden appointee, ordered the Energy Department to reinstate the grants it... The broader significance is institutional: court action can alter policy timelines, executive...",
-      "key_data": [
-        "Key people or organizations: Court, Trump, Democrats, Judge Rita Lin",
-        "Specific figures mentioned: 2024",
-        "Politics desk signal: court, election",
+        "Key people or organizations: Trump, Epstein, Minutes, President Trump",
+        "Politics desk signal: court",
         "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Court orders Trump administration to reinstate billions in green grants yanked from blue states"
+        "Story focus: Trump vetoes Epstein files bill minutes before midnight deadline",
+        "Source context: Minutes before a midnight deadline, President Trump vetoed legislation that would compel the release of the remaining Justice Department files..."
       ],
       "why_it_matters": [
         "This has legal and institutional consequences beyond one news cycle.",
@@ -64,18 +36,78 @@
         "Editors should frame the story around who gains power and who faces new limits."
       ],
       "what_to_watch": [
-        "Watch for the next official action involving Court.",
+        "Watch for the next official action involving Trump.",
+        "Track filings, rulings, appeals and agency responses.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+      "source_feed": "https://www.cbsnews.com/latest/rss/politics",
+      "source_name": "CBS News",
+      "published": "Sat, 19 Dec 2026 08:18:24 -0500",
+      "age_hours": "22.25",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "100",
+      "urgency": "BREAKING"
+    },
+    {
+      "headline": "Nvidia board offers Congress new details on why Huang was rehired",
+      "url": "https://www.cbsnews.com/news/nvidia-board-jensen-huang-rehired-talks-trump-administration/",
+      "snapshot": "The Nvidia board of directors and its representative spoke with multiple Trump administration officials in the 11-day period between CEO Jensen Huang's resignation and reinstatement, the company confirmed in a letter. The key question is leverage: the next votes, negotiations and public pressure points will determine whether this becomes policy movement or political...",
+      "key_data": [
+        "Key people or organizations: Nvidia, Congress, Huang, Trump",
+        "Specific figures mentioned: 11",
+        "Politics desk signal: congress",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: Nvidia board offers Congress new details on why Huang was rehired"
+      ],
+      "why_it_matters": [
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Nvidia.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+      "source_feed": "https://www.cbsnews.com/latest/rss/politics",
+      "source_name": "CBS News",
+      "published": "Fri, 18 Dec 2026 20:42:28 -0500",
+      "age_hours": "33.85",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "82",
+      "urgency": ""
+    },
+    {
+      "headline": "Senate passes short-term FISA renewal measures",
+      "url": "https://thehill.com/homenews/senate/6292052-senate-passes-fisa-702-renewal/",
+      "snapshot": "The Senate passes a House-brokered bill to renew the nation's warrantless spy powers in exchange for greater details about the Trump administration's use of Justice Department settlement funds in one of the final votes in the 119th Congress. Senators passed the bill 73-25... The broader significance is institutional: court action can alter policy timelines, executive...",
+      "key_data": [
+        "Key people or organizations: Senate, Trump",
+        "Specific figures mentioned: 119, 73, 25",
+        "Politics desk signal: congress, senate, house, court",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: Senate passes short-term FISA renewal measures"
+      ],
+      "why_it_matters": [
+        "This has legal and institutional consequences beyond one news cycle.",
+        "Court action can change policy timelines, executive authority, precedent and accountability pressure.",
+        "Editors should frame the story around who gains power and who faces new limits."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Senate.",
         "Track filings, rulings, appeals and agency responses.",
         "Separate official action from political messaging."
       ],
       "editor_note": "Institutional accountability angle: legal process, precedent and limits on power.",
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
-      "published": "Fri, 18 Dec 2026 19:57:49 +0000",
-      "age_hours": "35.26",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "117",
-      "urgency": "WATCH"
+      "published": "Sun, 20 Dec 2026 08:15:19 +0000",
+      "age_hours": "3.30",
+      "freshness_status": "fresh",
+      "editorial_score": "123",
+      "urgency": ""
     },
     {
       "headline": "Senate confirms final Trump district court judge of 119th Congress",
@@ -102,19 +134,19 @@
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
       "published": "Sun, 20 Dec 2026 03:54:27 +0000",
-      "age_hours": "3.31",
+      "age_hours": "7.65",
       "freshness_status": "fresh",
       "editorial_score": "115",
       "urgency": ""
     },
     {
-      "headline": "Republicans divided on Vance at Turning Point USA's AmericaFest",
-      "url": "https://www.cbsnews.com/news/jd-vance-turning-point-usa-americafest/",
-      "snapshot": "Vice President JD Vance was greeted by a vocal contingent of critics who booed and shouted as he conceded the midterms went poorly​ for Republicans.",
+      "headline": "JD Vance booed and heckled at conservative conference in Arizona",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona?traffic_source=rss",
+      "snapshot": "US Vice President JD Vance was heckled at the conservative 'AmericaFest' conference in Arizona.",
       "key_data": [
-        "Key people or organizations: Republicans, Vance, Turning Point USA",
-        "Story focus: Republicans divided on Vance at Turning Point USA's AmericaFest",
-        "Source context: Vice President JD Vance was greeted by a vocal contingent of critics who booed and shouted as he conceded the midterms went poorly​ for Republicans."
+        "Key people or organizations: JD Vance, Arizona, US Vice President JD, Vance",
+        "Story focus: JD Vance booed and heckled at conservative conference in Arizona",
+        "Source context: US Vice President JD Vance was heckled at the conservative 'AmericaFest' conference in Arizona."
       ],
       "why_it_matters": [
         "This affects the balance of power, policy debate or public trust.",
@@ -122,60 +154,31 @@
         "Editors should connect the story to the next governing, legal or electoral consequence."
       ],
       "what_to_watch": [
-        "Watch for the next official action involving Republicans.",
+        "Watch for the next official action involving JD Vance.",
         "Track responses from lawmakers, courts, agencies or campaigns.",
         "Separate official action from political messaging."
       ],
       "editor_note": "Power, policy or public-trust angle.",
-      "source_feed": "https://www.cbsnews.com/latest/rss/politics",
-      "source_name": "CBS News",
-      "published": "Sat, 19 Dec 2026 17:19:15 -0500",
-      "age_hours": "8.90",
+      "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
+      "source_name": "Al Jazeera",
+      "published": "Sun, 20 Dec 2026 10:34:46 +0000",
+      "age_hours": "0.98",
       "freshness_status": "fresh",
-      "editorial_score": "82",
-      "urgency": ""
-    },
-    {
-      "headline": "Diplomats sounded alarms before firm added to chip smuggling blacklist",
-      "url": "https://www.cbsnews.com/news/long-wins-ltd-commerce-state-department-chip-smuggling-blacklist/",
-      "snapshot": "The Commerce Department added Long Wins Ltd. to its so-called Entity List the day after Secretary Howard Lutnick was grilled about the agency's failure to blacklist companies accused of helping China obtain pivotal AI technology. The geopolitical angle is how the decision affects alliances, economic pressure, security commitments and U.S. positioning abroad.",
-      "key_data": [
-        "Key people or organizations: Commerce Department, Long Wins Ltd, Entity List",
-        "Politics desk signal: china",
-        "Story focus: Diplomats sounded alarms before firm added to chip smuggling blacklist",
-        "Source context: The Commerce Department added Long Wins Ltd. to its so-called Entity List the day after Secretary Howard Lutnick was grilled about the agency's..."
-      ],
-      "why_it_matters": [
-        "This carries foreign-policy or economic consequences beyond the immediate political reaction.",
-        "The story can affect alliances, security commitments, trade pressure or U.S. credibility abroad.",
-        "Editors should watch official actions, not just statements."
-      ],
-      "what_to_watch": [
-        "Watch for the next official action involving Commerce Department.",
-        "Track responses from lawmakers, courts, agencies or campaigns.",
-        "Separate official action from political messaging."
-      ],
-      "editor_note": "Geopolitical/economic angle: alliances, pressure points and policy follow-through.",
-      "source_feed": "https://www.cbsnews.com/latest/rss/politics",
-      "source_name": "CBS News",
-      "published": "Sat, 19 Dec 2026 16:52:31 -0500",
-      "age_hours": "9.35",
-      "freshness_status": "fresh",
-      "editorial_score": "74",
+      "editorial_score": "52",
       "urgency": ""
     }
   ],
   "editor_signals": [
     {
-      "headline": "Court orders Trump administration to reinstate billions in green grants yanked from blue states",
-      "url": "https://thehill.com/policy/energy-environment/6291561-trump-green-grants-blue-states-energy-department/",
-      "snapshot": "A federal judge on Friday ordered the Trump administration to reinstate large amounts of grant funding it pulled from states that voted for Democrats in the 2024 presidential election. Judge Rita Lin, a Biden appointee, ordered the Energy Department to reinstate the grants it... The broader significance is institutional: court action can alter policy timelines, executive...",
+      "headline": "Senate passes short-term FISA renewal measures",
+      "url": "https://thehill.com/homenews/senate/6292052-senate-passes-fisa-702-renewal/",
+      "snapshot": "The Senate passes a House-brokered bill to renew the nation's warrantless spy powers in exchange for greater details about the Trump administration's use of Justice Department settlement funds in one of the final votes in the 119th Congress. Senators passed the bill 73-25... The broader significance is institutional: court action can alter policy timelines, executive...",
       "key_data": [
-        "Key people or organizations: Court, Trump, Democrats, Judge Rita Lin",
-        "Specific figures mentioned: 2024",
-        "Politics desk signal: court, election",
+        "Key people or organizations: Senate, Trump",
+        "Specific figures mentioned: 119, 73, 25",
+        "Politics desk signal: congress, senate, house, court",
         "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Court orders Trump administration to reinstate billions in green grants yanked from blue states"
+        "Story focus: Senate passes short-term FISA renewal measures"
       ],
       "why_it_matters": [
         "This has legal and institutional consequences beyond one news cycle.",
@@ -183,18 +186,18 @@
         "Editors should frame the story around who gains power and who faces new limits."
       ],
       "what_to_watch": [
-        "Watch for the next official action involving Court.",
+        "Watch for the next official action involving Senate.",
         "Track filings, rulings, appeals and agency responses.",
         "Separate official action from political messaging."
       ],
       "editor_note": "Institutional accountability angle: legal process, precedent and limits on power.",
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
-      "published": "Fri, 18 Dec 2026 19:57:49 +0000",
-      "age_hours": "35.26",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "117",
-      "urgency": "WATCH"
+      "published": "Sun, 20 Dec 2026 08:15:19 +0000",
+      "age_hours": "3.30",
+      "freshness_status": "fresh",
+      "editorial_score": "123",
+      "urgency": ""
     },
     {
       "headline": "Senate confirms final Trump district court judge of 119th Congress",
@@ -221,7 +224,7 @@
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
       "published": "Sun, 20 Dec 2026 03:54:27 +0000",
-      "age_hours": "3.31",
+      "age_hours": "7.65",
       "freshness_status": "fresh",
       "editorial_score": "115",
       "urgency": ""
@@ -251,49 +254,49 @@
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
       "published": "Sat, 19 Dec 2026 08:18:24 -0500",
-      "age_hours": "17.91",
+      "age_hours": "22.25",
       "freshness_status": "editor_fresh",
       "editorial_score": "100",
       "urgency": "BREAKING"
     },
     {
-      "headline": "First lawsuits filed seeking more Epstein records under new law",
-      "url": "https://www.cbsnews.com/news/epstein-files-law-trump-veto-lawsuits/",
-      "snapshot": "At least three lawsuits invoking the Epstein Files Transparency Act II have been filed in the wake of House and Senate votes overriding President Trump's veto of the law. The broader significance is institutional: court action can alter policy timelines, executive authority, legal precedent and the political incentives around the issue.",
+      "headline": "Nvidia board offers Congress new details on why Huang was rehired",
+      "url": "https://www.cbsnews.com/news/nvidia-board-jensen-huang-rehired-talks-trump-administration/",
+      "snapshot": "The Nvidia board of directors and its representative spoke with multiple Trump administration officials in the 11-day period between CEO Jensen Huang's resignation and reinstatement, the company confirmed in a letter. The key question is leverage: the next votes, negotiations and public pressure points will determine whether this becomes policy movement or political...",
       "key_data": [
-        "Key people or organizations: Epstein, Epstein Files Transparency Act",
-        "Politics desk signal: senate, house, court",
+        "Key people or organizations: Nvidia, Congress, Huang, Trump",
+        "Specific figures mentioned: 11",
+        "Politics desk signal: congress",
         "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: First lawsuits filed seeking more Epstein records under new law",
-        "Source context: At least three lawsuits invoking the Epstein Files Transparency Act II have been filed in the wake of House and Senate votes overriding President..."
+        "Story focus: Nvidia board offers Congress new details on why Huang was rehired"
       ],
       "why_it_matters": [
-        "This has legal and institutional consequences beyond one news cycle.",
-        "Court action can change policy timelines, executive authority, precedent and accountability pressure.",
-        "Editors should frame the story around who gains power and who faces new limits."
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
       ],
       "what_to_watch": [
-        "Watch for the next official action involving Epstein.",
-        "Track filings, rulings, appeals and agency responses.",
+        "Watch for the next official action involving Nvidia.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
         "Separate official action from political messaging."
       ],
       "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
-      "published": "Fri, 18 Dec 2026 15:48:00 -0500",
-      "age_hours": "34.42",
+      "published": "Fri, 18 Dec 2026 20:42:28 -0500",
+      "age_hours": "33.85",
       "freshness_status": "editor_fresh",
-      "editorial_score": "98",
-      "urgency": "DEVELOPING"
+      "editorial_score": "82",
+      "urgency": ""
     },
     {
-      "headline": "Cuban president warns of 'Hell on Earth' if US invades",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
-      "snapshot": "Cuban President Miguel Diaz-Canel says warns that there will be 'Hell on Earth' if anyone attacks the island nation.",
+      "headline": "JD Vance booed and heckled at conservative conference in Arizona",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona?traffic_source=rss",
+      "snapshot": "US Vice President JD Vance was heckled at the conservative 'AmericaFest' conference in Arizona.",
       "key_data": [
-        "Key people or organizations: Cuban, Hell, Earth",
-        "Story focus: Cuban president warns of 'Hell on Earth' if US invades",
-        "Source context: Cuban President Miguel Diaz-Canel says warns that there will be 'Hell on Earth' if anyone attacks the island nation."
+        "Key people or organizations: JD Vance, Arizona, US Vice President JD, Vance",
+        "Story focus: JD Vance booed and heckled at conservative conference in Arizona",
+        "Source context: US Vice President JD Vance was heckled at the conservative 'AmericaFest' conference in Arizona."
       ],
       "why_it_matters": [
         "This affects the balance of power, policy debate or public trust.",
@@ -301,26 +304,56 @@
         "Editors should connect the story to the next governing, legal or electoral consequence."
       ],
       "what_to_watch": [
-        "Watch for the next official action involving Cuban.",
+        "Watch for the next official action involving JD Vance.",
         "Track responses from lawmakers, courts, agencies or campaigns.",
         "Separate official action from political messaging."
       ],
-      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+      "editor_note": "Power, policy or public-trust angle.",
       "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_name": "Al Jazeera",
-      "published": "Sun, 20 Dec 2026 00:05:33 +0000",
-      "age_hours": "7.13",
+      "published": "Sun, 20 Dec 2026 10:34:46 +0000",
+      "age_hours": "0.98",
       "freshness_status": "fresh",
-      "editorial_score": "66",
-      "urgency": "DEVELOPING"
+      "editorial_score": "52",
+      "urgency": ""
     }
   ],
   "key_storylines": [
+    "Senate passes short-term FISA renewal measures",
     "Senate confirms final Trump district court judge of 119th Congress",
-    "Sunday shows preview: Congress blows past holiday exit date; Veto override rattles Trump",
-    "Republicans divided on Vance at Turning Point USA's AmericaFest"
+    "Thousands of anti-government protesters rally in Tel Aviv"
   ],
   "sections": [
+    {
+      "headline": "Senate passes short-term FISA renewal measures",
+      "url": "https://thehill.com/homenews/senate/6292052-senate-passes-fisa-702-renewal/",
+      "snapshot": "The Senate passes a House-brokered bill to renew the nation's warrantless spy powers in exchange for greater details about the Trump administration's use of Justice Department settlement funds in one of the final votes in the 119th Congress. Senators passed the bill 73-25... The broader significance is institutional: court action can alter policy timelines, executive...",
+      "key_data": [
+        "Key people or organizations: Senate, Trump",
+        "Specific figures mentioned: 119, 73, 25",
+        "Politics desk signal: congress, senate, house, court",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: Senate passes short-term FISA renewal measures"
+      ],
+      "why_it_matters": [
+        "This has legal and institutional consequences beyond one news cycle.",
+        "Court action can change policy timelines, executive authority, precedent and accountability pressure.",
+        "Editors should frame the story around who gains power and who faces new limits."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Senate.",
+        "Track filings, rulings, appeals and agency responses.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Institutional accountability angle: legal process, precedent and limits on power.",
+      "source_feed": "https://thehill.com/feed/",
+      "source_name": "The Hill",
+      "published": "Sun, 20 Dec 2026 08:15:19 +0000",
+      "age_hours": "3.30",
+      "freshness_status": "fresh",
+      "editorial_score": "123",
+      "urgency": ""
+    },
     {
       "headline": "Senate confirms final Trump district court judge of 119th Congress",
       "url": "https://thehill.com/homenews/senate/6293006-trump-judicial-nominee-confirmed-nc/",
@@ -346,78 +379,19 @@
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
       "published": "Sun, 20 Dec 2026 03:54:27 +0000",
-      "age_hours": "3.31",
+      "age_hours": "7.65",
       "freshness_status": "fresh",
       "editorial_score": "115",
       "urgency": ""
     },
     {
-      "headline": "Sunday shows preview: Congress blows past holiday exit date; Veto override rattles Trump",
-      "url": "https://thehill.com/homenews/sunday-talk-shows/6292911-sunday-shows-trump-epstein-congress-votes/",
-      "snapshot": "Congress is not ready to head home for the holidays just yet as lawmakers rush to take care of unfinished business, including approving executive branch nominations and moving key legislation, before Democrats take over in January. GOP leadership kept the Senate in session... The key question is leverage: the next votes, negotiations and public pressure points will determine...",
+      "headline": "Thousands of anti-government protesters rally in Tel Aviv",
+      "url": "https://www.cbsnews.com/news/israel-anti-government-protest-tel-aviv-netanyahu-eisenkot/",
+      "snapshot": "Thousands of right-wing anti-government protesters gathered on Saturday night in central Tel Aviv for their largest rally yet since new Israeli Prime Minister Gadi Eisenkot took office earlier this month. The geopolitical angle is how the decision affects alliances, economic pressure, security commitments and U.S. positioning abroad.",
       "key_data": [
-        "Key people or organizations: Congress, Trump, Democrats",
-        "Politics desk signal: congress, senate",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Sunday shows preview",
-        "Source context: Congress is not ready to head home for the holidays just yet as lawmakers rush to take care of unfinished business, including approving executive..."
-      ],
-      "why_it_matters": [
-        "This could affect legislative leverage, policy timing or party strategy.",
-        "The practical question is whether the development changes votes, negotiations or public pressure.",
-        "Editors should watch for the gap between messaging and actual governing outcomes."
-      ],
-      "what_to_watch": [
-        "Watch for the next official action involving Congress.",
-        "Track vote counts, committee movement, leadership pressure and amendment fights.",
-        "Separate official action from political messaging."
-      ],
-      "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
-      "source_feed": "https://thehill.com/feed/",
-      "source_name": "The Hill",
-      "published": "Sun, 20 Dec 2026 00:12:45 +0000",
-      "age_hours": "7.01",
-      "freshness_status": "fresh",
-      "editorial_score": "107",
-      "urgency": ""
-    },
-    {
-      "headline": "Republicans divided on Vance at Turning Point USA's AmericaFest",
-      "url": "https://www.cbsnews.com/news/jd-vance-turning-point-usa-americafest/",
-      "snapshot": "Vice President JD Vance was greeted by a vocal contingent of critics who booed and shouted as he conceded the midterms went poorly​ for Republicans.",
-      "key_data": [
-        "Key people or organizations: Republicans, Vance, Turning Point USA",
-        "Story focus: Republicans divided on Vance at Turning Point USA's AmericaFest",
-        "Source context: Vice President JD Vance was greeted by a vocal contingent of critics who booed and shouted as he conceded the midterms went poorly​ for Republicans."
-      ],
-      "why_it_matters": [
-        "This affects the balance of power, policy debate or public trust.",
-        "The newsroom should identify who gains leverage and who faces accountability.",
-        "Editors should connect the story to the next governing, legal or electoral consequence."
-      ],
-      "what_to_watch": [
-        "Watch for the next official action involving Republicans.",
-        "Track responses from lawmakers, courts, agencies or campaigns.",
-        "Separate official action from political messaging."
-      ],
-      "editor_note": "Power, policy or public-trust angle.",
-      "source_feed": "https://www.cbsnews.com/latest/rss/politics",
-      "source_name": "CBS News",
-      "published": "Sat, 19 Dec 2026 17:19:15 -0500",
-      "age_hours": "8.90",
-      "freshness_status": "fresh",
-      "editorial_score": "82",
-      "urgency": ""
-    },
-    {
-      "headline": "Diplomats sounded alarms before firm added to chip smuggling blacklist",
-      "url": "https://www.cbsnews.com/news/long-wins-ltd-commerce-state-department-chip-smuggling-blacklist/",
-      "snapshot": "The Commerce Department added Long Wins Ltd. to its so-called Entity List the day after Secretary Howard Lutnick was grilled about the agency's failure to blacklist companies accused of helping China obtain pivotal AI technology. The geopolitical angle is how the decision affects alliances, economic pressure, security commitments and U.S. positioning abroad.",
-      "key_data": [
-        "Key people or organizations: Commerce Department, Long Wins Ltd, Entity List",
-        "Politics desk signal: china",
-        "Story focus: Diplomats sounded alarms before firm added to chip smuggling blacklist",
-        "Source context: The Commerce Department added Long Wins Ltd. to its so-called Entity List the day after Secretary Howard Lutnick was grilled about the agency's..."
+        "Key people or organizations: Thousands, Tel Aviv, Israeli Prime Minister Gadi",
+        "Story focus: Thousands of anti-government protesters rally in Tel Aviv",
+        "Source context: Thousands of right-wing anti-government protesters gathered on Saturday night in central Tel Aviv for their largest rally yet since new Israeli Prime..."
       ],
       "why_it_matters": [
         "This carries foreign-policy or economic consequences beyond the immediate political reaction.",
@@ -425,57 +399,29 @@
         "Editors should watch official actions, not just statements."
       ],
       "what_to_watch": [
-        "Watch for the next official action involving Commerce Department.",
+        "Watch for the next official action involving Thousands.",
         "Track responses from lawmakers, courts, agencies or campaigns.",
         "Separate official action from political messaging."
       ],
       "editor_note": "Geopolitical/economic angle: alliances, pressure points and policy follow-through.",
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
-      "published": "Sat, 19 Dec 2026 16:52:31 -0500",
-      "age_hours": "9.35",
+      "published": "Sat, 19 Dec 2026 20:06:20 -0500",
+      "age_hours": "10.45",
       "freshness_status": "fresh",
-      "editorial_score": "74",
+      "editorial_score": "66",
       "urgency": ""
     },
     {
-      "headline": "Cuban president warns of 'Hell on Earth' if US invades",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
-      "snapshot": "Cuban President Miguel Diaz-Canel says warns that there will be 'Hell on Earth' if anyone attacks the island nation.",
+      "headline": "Trump vetoes Epstein files bill minutes before midnight deadline",
+      "url": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/",
+      "snapshot": "Minutes before a midnight deadline, President Trump vetoed legislation that would compel the release of the remaining Justice Department files related to the late sex offender Jeffrey Epstein. The broader significance is institutional: court action can alter policy timelines, executive authority, legal precedent and the political incentives around the issue.",
       "key_data": [
-        "Key people or organizations: Cuban, Hell, Earth",
-        "Story focus: Cuban president warns of 'Hell on Earth' if US invades",
-        "Source context: Cuban President Miguel Diaz-Canel says warns that there will be 'Hell on Earth' if anyone attacks the island nation."
-      ],
-      "why_it_matters": [
-        "This affects the balance of power, policy debate or public trust.",
-        "The newsroom should identify who gains leverage and who faces accountability.",
-        "Editors should connect the story to the next governing, legal or electoral consequence."
-      ],
-      "what_to_watch": [
-        "Watch for the next official action involving Cuban.",
-        "Track responses from lawmakers, courts, agencies or campaigns.",
-        "Separate official action from political messaging."
-      ],
-      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
-      "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
-      "source_name": "Al Jazeera",
-      "published": "Sun, 20 Dec 2026 00:05:33 +0000",
-      "age_hours": "7.13",
-      "freshness_status": "fresh",
-      "editorial_score": "66",
-      "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "Court orders Trump administration to reinstate billions in green grants yanked from blue states",
-      "url": "https://thehill.com/policy/energy-environment/6291561-trump-green-grants-blue-states-energy-department/",
-      "snapshot": "A federal judge on Friday ordered the Trump administration to reinstate large amounts of grant funding it pulled from states that voted for Democrats in the 2024 presidential election. Judge Rita Lin, a Biden appointee, ordered the Energy Department to reinstate the grants it... The broader significance is institutional: court action can alter policy timelines, executive...",
-      "key_data": [
-        "Key people or organizations: Court, Trump, Democrats, Judge Rita Lin",
-        "Specific figures mentioned: 2024",
-        "Politics desk signal: court, election",
+        "Key people or organizations: Trump, Epstein, Minutes, President Trump",
+        "Politics desk signal: court",
         "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Court orders Trump administration to reinstate billions in green grants yanked from blue states"
+        "Story focus: Trump vetoes Epstein files bill minutes before midnight deadline",
+        "Source context: Minutes before a midnight deadline, President Trump vetoed legislation that would compel the release of the remaining Justice Department files..."
       ],
       "why_it_matters": [
         "This has legal and institutional consequences beyond one news cycle.",
@@ -483,18 +429,76 @@
         "Editors should frame the story around who gains power and who faces new limits."
       ],
       "what_to_watch": [
-        "Watch for the next official action involving Court.",
+        "Watch for the next official action involving Trump.",
         "Track filings, rulings, appeals and agency responses.",
         "Separate official action from political messaging."
       ],
-      "editor_note": "Institutional accountability angle: legal process, precedent and limits on power.",
-      "source_feed": "https://thehill.com/feed/",
-      "source_name": "The Hill",
-      "published": "Fri, 18 Dec 2026 19:57:49 +0000",
-      "age_hours": "35.26",
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+      "source_feed": "https://www.cbsnews.com/latest/rss/politics",
+      "source_name": "CBS News",
+      "published": "Sat, 19 Dec 2026 08:18:24 -0500",
+      "age_hours": "22.25",
       "freshness_status": "editor_fresh",
-      "editorial_score": "117",
-      "urgency": "WATCH"
+      "editorial_score": "100",
+      "urgency": "BREAKING"
+    },
+    {
+      "headline": "JD Vance booed and heckled at conservative conference in Arizona",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona?traffic_source=rss",
+      "snapshot": "US Vice President JD Vance was heckled at the conservative 'AmericaFest' conference in Arizona.",
+      "key_data": [
+        "Key people or organizations: JD Vance, Arizona, US Vice President JD, Vance",
+        "Story focus: JD Vance booed and heckled at conservative conference in Arizona",
+        "Source context: US Vice President JD Vance was heckled at the conservative 'AmericaFest' conference in Arizona."
+      ],
+      "why_it_matters": [
+        "This affects the balance of power, policy debate or public trust.",
+        "The newsroom should identify who gains leverage and who faces accountability.",
+        "Editors should connect the story to the next governing, legal or electoral consequence."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving JD Vance.",
+        "Track responses from lawmakers, courts, agencies or campaigns.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Power, policy or public-trust angle.",
+      "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
+      "source_name": "Al Jazeera",
+      "published": "Sun, 20 Dec 2026 10:34:46 +0000",
+      "age_hours": "0.98",
+      "freshness_status": "fresh",
+      "editorial_score": "52",
+      "urgency": ""
+    },
+    {
+      "headline": "Nvidia board offers Congress new details on why Huang was rehired",
+      "url": "https://www.cbsnews.com/news/nvidia-board-jensen-huang-rehired-talks-trump-administration/",
+      "snapshot": "The Nvidia board of directors and its representative spoke with multiple Trump administration officials in the 11-day period between CEO Jensen Huang's resignation and reinstatement, the company confirmed in a letter. The key question is leverage: the next votes, negotiations and public pressure points will determine whether this becomes policy movement or political...",
+      "key_data": [
+        "Key people or organizations: Nvidia, Congress, Huang, Trump",
+        "Specific figures mentioned: 11",
+        "Politics desk signal: congress",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: Nvidia board offers Congress new details on why Huang was rehired"
+      ],
+      "why_it_matters": [
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Nvidia.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+      "source_feed": "https://www.cbsnews.com/latest/rss/politics",
+      "source_name": "CBS News",
+      "published": "Fri, 18 Dec 2026 20:42:28 -0500",
+      "age_hours": "33.85",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "82",
+      "urgency": ""
     }
   ],
   "editorial_brain": {
