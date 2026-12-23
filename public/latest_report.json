@@ -1,24 +1,54 @@
 {
   "site": "Global Politics Report",
   "vertical": "Politics",
-  "headline": "Refugee, immigrant rights groups sue Trump administration for targeting Somalis",
-  "snapshot": "Several refugee and immigrant rights organizations filed a lawsuit Tuesday accusing the Trump administration of unlawfully targeting Somali refugees en masse based on their nationality. The legal challenge seeks to block federal immigration authorities from acting on the... The broader significance is institutional: court action can alter policy timelines, executive authority,...",
-  "updated_at": "2026-12-22 07:59:14 PM ET",
-  "generated_at": "2026-12-22 07:59:14 PM ET",
+  "headline": "Alongside Israel's Eisenkot, Trump says 'no immediate plans' to renew strikes on Iran",
+  "snapshot": "President Trump warned Iran against escalating military attacks in the Gulf while alongside Israel's new prime minister on Tuesday — the pair sitting for a meeting during which the prospect of renewed military operations against Tehran was a priority topic of discussion. Trump... The election angle is whether this changes voter attention, campaign strategy or party messaging...",
+  "updated_at": "2026-12-22 11:40:04 PM ET",
+  "generated_at": "2026-12-22 11:40:04 PM ET",
   "video_url": "https://www.youtube.com/embed/21X5lGlDOfg?rel=0&autoplay=1&mute=1",
   "freshness": {
     "max_live_story_age_hours": 12,
     "max_editor_story_age_hours": 36,
     "max_public_fallback_age_hours": 72,
-    "total_items_checked": 151,
-    "live_fresh_items": 93,
-    "editor_fresh_items": 149,
-    "public_fallback_items": 150,
-    "stale_or_blocked_items": 58,
+    "total_items_checked": 150,
+    "live_fresh_items": 75,
+    "editor_fresh_items": 144,
+    "public_fallback_items": 149,
+    "stale_or_blocked_items": 75,
     "unknown_date_items": 0,
-    "last_checked": "2026-12-22 07:59:14 PM ET"
+    "last_checked": "2026-12-22 11:40:04 PM ET"
   },
   "live_newsroom": [
+    {
+      "headline": "Alongside Israel's Eisenkot, Trump says 'no immediate plans' to renew strikes on Iran",
+      "url": "https://thehill.com/policy/defense/6298586-trump-eisenkot-meeting-iran-plans/",
+      "snapshot": "President Trump warned Iran against escalating military attacks in the Gulf while alongside Israel's new prime minister on Tuesday — the pair sitting for a meeting during which the prospect of renewed military operations against Tehran was a priority topic of discussion. Trump... The election angle is whether this changes voter attention, campaign strategy or party messaging...",
+      "key_data": [
+        "Key people or organizations: Alongside Israel, Trump, Iran",
+        "Politics desk signal: election, campaign",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: Alongside Israel's Eisenkot, Trump says 'no immediate plans' to renew strikes on Iran",
+        "Source context: President Trump warned Iran against escalating military attacks in the Gulf while alongside Israel's new prime minister on Tuesday — the pair sitting..."
+      ],
+      "why_it_matters": [
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Alongside Israel.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+      "source_feed": "https://thehill.com/feed/",
+      "source_name": "The Hill",
+      "published": "Wed, 23 Dec 2026 01:22:47 +0000",
+      "age_hours": "3.29",
+      "freshness_status": "fresh",
+      "editorial_score": "113",
+      "urgency": "DEVELOPING"
+    },
     {
       "headline": "Refugee, immigrant rights groups sue Trump administration for targeting Somalis",
       "url": "https://thehill.com/regulation/court-battles/6298473-groups-sue-trump-somali-refugees/",
@@ -44,37 +74,7 @@
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
       "published": "Wed, 23 Dec 2026 00:40:02 +0000",
-      "age_hours": "0.32",
-      "freshness_status": "fresh",
-      "editorial_score": "111",
-      "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "House Democrats ask GAO to investigate Trump administration use of TikTok funds",
-      "url": "https://thehill.com/homenews/house/6297136-house-democrats-question-tiktok-funds/",
-      "snapshot": "Four House Democrats on Monday asked the Government Accountability Office (GAO), a nonpartisan watchdog, to probe the Trump administration's reported use of funds paid out in a settlement with TikTok for the president's D.C. construction projects. Democratic Reps. Jared... The key question is leverage: the next votes, negotiations and public pressure points will determine...",
-      "key_data": [
-        "Key people or organizations: House Democrats, GAO, Trump, TikTok",
-        "Politics desk signal: house",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: House Democrats ask GAO to investigate Trump administration use of TikTok funds",
-        "Source context: Four House Democrats on Monday asked the Government Accountability Office (GAO), a nonpartisan watchdog, to probe the Trump administration's reported..."
-      ],
-      "why_it_matters": [
-        "This could affect legislative leverage, policy timing or party strategy.",
-        "The practical question is whether the development changes votes, negotiations or public pressure.",
-        "Editors should watch for the gap between messaging and actual governing outcomes."
-      ],
-      "what_to_watch": [
-        "Watch for the next official action involving House Democrats.",
-        "Track vote counts, committee movement, leadership pressure and amendment fights.",
-        "Separate official action from political messaging."
-      ],
-      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
-      "source_feed": "https://thehill.com/feed/",
-      "source_name": "The Hill",
-      "published": "Tue, 22 Dec 2026 16:17:21 +0000",
-      "age_hours": "8.70",
+      "age_hours": "4.00",
       "freshness_status": "fresh",
       "editorial_score": "111",
       "urgency": "DEVELOPING"
@@ -104,7 +104,7 @@
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
       "published": "Tue, 22 Dec 2026 19:17:45 -0500",
-      "age_hours": "0.69",
+      "age_hours": "4.37",
       "freshness_status": "fresh",
       "editorial_score": "108",
       "urgency": ""
@@ -134,21 +134,21 @@
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
       "published": "Tue, 22 Dec 2026 16:00:00 -0500",
-      "age_hours": "3.99",
+      "age_hours": "7.67",
       "freshness_status": "fresh",
       "editorial_score": "108",
       "urgency": ""
     },
     {
-      "headline": "Live: Trump meets Israel's Eisenkot, says 'no immediate plan' on Iran",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
-      "snapshot": "Eisenkot will meet Trump at his Florida home, bypassing the White House and Washington in first visit to the US. The key question is leverage: the next votes, negotiations and public pressure points will determine whether this becomes policy movement or political positioning.",
+      "headline": "Trump meets Israel's Eisenkot, says he has 'no immediate plan' on Iran",
+      "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+      "snapshot": "US president says there is no immediate plan for military action on Iran after meeting Israel's new prime minister. The election angle is whether this changes voter attention, campaign strategy or party messaging beyond the immediate news cycle.",
       "key_data": [
-        "Key people or organizations: Trump, Israel, Eisenkot",
-        "Politics desk signal: house, white house",
+        "Key people or organizations: Trump, Israel, Iran",
+        "Politics desk signal: election, campaign",
         "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Live",
-        "Source context: Eisenkot will meet Trump at his Florida home, bypassing the White House and Washington in first visit to the US. The key question is leverage: the..."
+        "Story focus: Trump meets Israel's Eisenkot, says he has 'no immediate plan' on Iran",
+        "Source context: US president says there is no immediate plan for military action on Iran after meeting Israel's new prime minister. The election angle is whether..."
       ],
       "why_it_matters": [
         "This could affect legislative leverage, policy timing or party strategy.",
@@ -163,15 +163,45 @@
       "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
       "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_name": "Al Jazeera",
-      "published": "Tue, 22 Dec 2026 20:01:27 +0000",
-      "age_hours": "4.96",
+      "published": "Wed, 23 Dec 2026 01:49:45 +0000",
+      "age_hours": "2.84",
       "freshness_status": "fresh",
-      "editorial_score": "94",
+      "editorial_score": "86",
       "urgency": ""
     }
   ],
   "editor_signals": [
     {
+      "headline": "Alongside Israel's Eisenkot, Trump says 'no immediate plans' to renew strikes on Iran",
+      "url": "https://thehill.com/policy/defense/6298586-trump-eisenkot-meeting-iran-plans/",
+      "snapshot": "President Trump warned Iran against escalating military attacks in the Gulf while alongside Israel's new prime minister on Tuesday — the pair sitting for a meeting during which the prospect of renewed military operations against Tehran was a priority topic of discussion. Trump... The election angle is whether this changes voter attention, campaign strategy or party messaging...",
+      "key_data": [
+        "Key people or organizations: Alongside Israel, Trump, Iran",
+        "Politics desk signal: election, campaign",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: Alongside Israel's Eisenkot, Trump says 'no immediate plans' to renew strikes on Iran",
+        "Source context: President Trump warned Iran against escalating military attacks in the Gulf while alongside Israel's new prime minister on Tuesday — the pair sitting..."
+      ],
+      "why_it_matters": [
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Alongside Israel.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+      "source_feed": "https://thehill.com/feed/",
+      "source_name": "The Hill",
+      "published": "Wed, 23 Dec 2026 01:22:47 +0000",
+      "age_hours": "3.29",
+      "freshness_status": "fresh",
+      "editorial_score": "113",
+      "urgency": "DEVELOPING"
+    },
+    {
       "headline": "Refugee, immigrant rights groups sue Trump administration for targeting Somalis",
       "url": "https://thehill.com/regulation/court-battles/6298473-groups-sue-trump-somali-refugees/",
       "snapshot": "Several refugee and immigrant rights organizations filed a lawsuit Tuesday accusing the Trump administration of unlawfully targeting Somali refugees en masse based on their nationality. The legal challenge seeks to block federal immigration authorities from acting on the... The broader significance is institutional: court action can alter policy timelines, executive authority,...",
@@ -196,37 +226,7 @@
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
       "published": "Wed, 23 Dec 2026 00:40:02 +0000",
-      "age_hours": "0.32",
-      "freshness_status": "fresh",
-      "editorial_score": "111",
-      "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "House Democrats ask GAO to investigate Trump administration use of TikTok funds",
-      "url": "https://thehill.com/homenews/house/6297136-house-democrats-question-tiktok-funds/",
-      "snapshot": "Four House Democrats on Monday asked the Government Accountability Office (GAO), a nonpartisan watchdog, to probe the Trump administration's reported use of funds paid out in a settlement with TikTok for the president's D.C. construction projects. Democratic Reps. Jared... The key question is leverage: the next votes, negotiations and public pressure points will determine...",
-      "key_data": [
-        "Key people or organizations: House Democrats, GAO, Trump, TikTok",
-        "Politics desk signal: house",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: House Democrats ask GAO to investigate Trump administration use of TikTok funds",
-        "Source context: Four House Democrats on Monday asked the Government Accountability Office (GAO), a nonpartisan watchdog, to probe the Trump administration's reported..."
-      ],
-      "why_it_matters": [
-        "This could affect legislative leverage, policy timing or party strategy.",
-        "The practical question is whether the development changes votes, negotiations or public pressure.",
-        "Editors should watch for the gap between messaging and actual governing outcomes."
-      ],
-      "what_to_watch": [
-        "Watch for the next official action involving House Democrats.",
-        "Track vote counts, committee movement, leadership pressure and amendment fights.",
-        "Separate official action from political messaging."
-      ],
-      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
-      "source_feed": "https://thehill.com/feed/",
-      "source_name": "The Hill",
-      "published": "Tue, 22 Dec 2026 16:17:21 +0000",
-      "age_hours": "8.70",
+      "age_hours": "4.00",
       "freshness_status": "fresh",
       "editorial_score": "111",
       "urgency": "DEVELOPING"
@@ -256,7 +256,7 @@
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
       "published": "Tue, 22 Dec 2026 19:17:45 -0500",
-      "age_hours": "0.69",
+      "age_hours": "4.37",
       "freshness_status": "fresh",
       "editorial_score": "108",
       "urgency": ""
@@ -286,21 +286,21 @@
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
       "published": "Tue, 22 Dec 2026 16:00:00 -0500",
-      "age_hours": "3.99",
+      "age_hours": "7.67",
       "freshness_status": "fresh",
       "editorial_score": "108",
       "urgency": ""
     },
     {
-      "headline": "Live: Trump meets Israel's Eisenkot, says 'no immediate plan' on Iran",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
-      "snapshot": "Eisenkot will meet Trump at his Florida home, bypassing the White House and Washington in first visit to the US. The key question is leverage: the next votes, negotiations and public pressure points will determine whether this becomes policy movement or political positioning.",
+      "headline": "Trump meets Israel's Eisenkot, says he has 'no immediate plan' on Iran",
+      "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+      "snapshot": "US president says there is no immediate plan for military action on Iran after meeting Israel's new prime minister. The election angle is whether this changes voter attention, campaign strategy or party messaging beyond the immediate news cycle.",
       "key_data": [
-        "Key people or organizations: Trump, Israel, Eisenkot",
-        "Politics desk signal: house, white house",
+        "Key people or organizations: Trump, Israel, Iran",
+        "Politics desk signal: election, campaign",
         "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Live",
-        "Source context: Eisenkot will meet Trump at his Florida home, bypassing the White House and Washington in first visit to the US. The key question is leverage: the..."
+        "Story focus: Trump meets Israel's Eisenkot, says he has 'no immediate plan' on Iran",
+        "Source context: US president says there is no immediate plan for military action on Iran after meeting Israel's new prime minister. The election angle is whether..."
       ],
       "why_it_matters": [
         "This could affect legislative leverage, policy timing or party strategy.",
@@ -315,19 +315,49 @@
       "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
       "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_name": "Al Jazeera",
-      "published": "Tue, 22 Dec 2026 20:01:27 +0000",
-      "age_hours": "4.96",
+      "published": "Wed, 23 Dec 2026 01:49:45 +0000",
+      "age_hours": "2.84",
       "freshness_status": "fresh",
-      "editorial_score": "94",
+      "editorial_score": "86",
       "urgency": ""
     }
   ],
   "key_storylines": [
+    "Alongside Israel's Eisenkot, Trump says 'no immediate plans' to renew strikes on Iran",
     "Refugee, immigrant rights groups sue Trump administration for targeting Somalis",
-    "House Democrats ask GAO to investigate Trump administration use of TikTok funds",
     "Details on Trump's controversial plan to sell Red Cross HQ to his library foundation"
   ],
   "sections": [
+    {
+      "headline": "Alongside Israel's Eisenkot, Trump says 'no immediate plans' to renew strikes on Iran",
+      "url": "https://thehill.com/policy/defense/6298586-trump-eisenkot-meeting-iran-plans/",
+      "snapshot": "President Trump warned Iran against escalating military attacks in the Gulf while alongside Israel's new prime minister on Tuesday — the pair sitting for a meeting during which the prospect of renewed military operations against Tehran was a priority topic of discussion. Trump... The election angle is whether this changes voter attention, campaign strategy or party messaging...",
+      "key_data": [
+        "Key people or organizations: Alongside Israel, Trump, Iran",
+        "Politics desk signal: election, campaign",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: Alongside Israel's Eisenkot, Trump says 'no immediate plans' to renew strikes on Iran",
+        "Source context: President Trump warned Iran against escalating military attacks in the Gulf while alongside Israel's new prime minister on Tuesday — the pair sitting..."
+      ],
+      "why_it_matters": [
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Alongside Israel.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+      "source_feed": "https://thehill.com/feed/",
+      "source_name": "The Hill",
+      "published": "Wed, 23 Dec 2026 01:22:47 +0000",
+      "age_hours": "3.29",
+      "freshness_status": "fresh",
+      "editorial_score": "113",
+      "urgency": "DEVELOPING"
+    },
     {
       "headline": "Refugee, immigrant rights groups sue Trump administration for targeting Somalis",
       "url": "https://thehill.com/regulation/court-battles/6298473-groups-sue-trump-somali-refugees/",
@@ -353,37 +383,7 @@
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
       "published": "Wed, 23 Dec 2026 00:40:02 +0000",
-      "age_hours": "0.32",
-      "freshness_status": "fresh",
-      "editorial_score": "111",
-      "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "House Democrats ask GAO to investigate Trump administration use of TikTok funds",
-      "url": "https://thehill.com/homenews/house/6297136-house-democrats-question-tiktok-funds/",
-      "snapshot": "Four House Democrats on Monday asked the Government Accountability Office (GAO), a nonpartisan watchdog, to probe the Trump administration's reported use of funds paid out in a settlement with TikTok for the president's D.C. construction projects. Democratic Reps. Jared... The key question is leverage: the next votes, negotiations and public pressure points will determine...",
-      "key_data": [
-        "Key people or organizations: House Democrats, GAO, Trump, TikTok",
-        "Politics desk signal: house",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: House Democrats ask GAO to investigate Trump administration use of TikTok funds",
-        "Source context: Four House Democrats on Monday asked the Government Accountability Office (GAO), a nonpartisan watchdog, to probe the Trump administration's reported..."
-      ],
-      "why_it_matters": [
-        "This could affect legislative leverage, policy timing or party strategy.",
-        "The practical question is whether the development changes votes, negotiations or public pressure.",
-        "Editors should watch for the gap between messaging and actual governing outcomes."
-      ],
-      "what_to_watch": [
-        "Watch for the next official action involving House Democrats.",
-        "Track vote counts, committee movement, leadership pressure and amendment fights.",
-        "Separate official action from political messaging."
-      ],
-      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
-      "source_feed": "https://thehill.com/feed/",
-      "source_name": "The Hill",
-      "published": "Tue, 22 Dec 2026 16:17:21 +0000",
-      "age_hours": "8.70",
+      "age_hours": "4.00",
       "freshness_status": "fresh",
       "editorial_score": "111",
       "urgency": "DEVELOPING"
@@ -413,7 +413,7 @@
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
       "published": "Tue, 22 Dec 2026 19:17:45 -0500",
-      "age_hours": "0.69",
+      "age_hours": "4.37",
       "freshness_status": "fresh",
       "editorial_score": "108",
       "urgency": ""
@@ -443,21 +443,21 @@
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
       "published": "Tue, 22 Dec 2026 16:00:00 -0500",
-      "age_hours": "3.99",
+      "age_hours": "7.67",
       "freshness_status": "fresh",
       "editorial_score": "108",
       "urgency": ""
     },
     {
-      "headline": "Live: Trump meets Israel's Eisenkot, says 'no immediate plan' on Iran",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
-      "snapshot": "Eisenkot will meet Trump at his Florida home, bypassing the White House and Washington in first visit to the US. The key question is leverage: the next votes, negotiations and public pressure points will determine whether this becomes policy movement or political positioning.",
+      "headline": "Trump meets Israel's Eisenkot, says he has 'no immediate plan' on Iran",
+      "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+      "snapshot": "US president says there is no immediate plan for military action on Iran after meeting Israel's new prime minister. The election angle is whether this changes voter attention, campaign strategy or party messaging beyond the immediate news cycle.",
       "key_data": [
-        "Key people or organizations: Trump, Israel, Eisenkot",
-        "Politics desk signal: house, white house",
+        "Key people or organizations: Trump, Israel, Iran",
+        "Politics desk signal: election, campaign",
         "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Live",
-        "Source context: Eisenkot will meet Trump at his Florida home, bypassing the White House and Washington in first visit to the US. The key question is leverage: the..."
+        "Story focus: Trump meets Israel's Eisenkot, says he has 'no immediate plan' on Iran",
+        "Source context: US president says there is no immediate plan for military action on Iran after meeting Israel's new prime minister. The election angle is whether..."
       ],
       "why_it_matters": [
         "This could affect legislative leverage, policy timing or party strategy.",
@@ -472,10 +472,10 @@
       "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
       "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_name": "Al Jazeera",
-      "published": "Tue, 22 Dec 2026 20:01:27 +0000",
-      "age_hours": "4.96",
+      "published": "Wed, 23 Dec 2026 01:49:45 +0000",
+      "age_hours": "2.84",
       "freshness_status": "fresh",
-      "editorial_score": "94",
+      "editorial_score": "86",
       "urgency": ""
     },
     {
@@ -503,7 +503,7 @@
       "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_name": "Al Jazeera",
       "published": "Tue, 22 Dec 2026 20:57:23 +0000",
-      "age_hours": "4.03",
+      "age_hours": "7.71",
       "freshness_status": "fresh",
       "editorial_score": "86",
       "urgency": ""
