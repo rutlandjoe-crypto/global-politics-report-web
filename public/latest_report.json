@@ -3,20 +3,20 @@
   "vertical": "Politics",
   "headline": "Trump administration appeals ruling blocking strict Medicaid work rules for 'medically frail'",
   "snapshot": "The Trump administration is appealing a ruling from a federal judge that blocked the federal government from requiring states to force chronically ill Medicaid recipients to prove they are too sick to work. The administration's Tuesday notice of appeal comes in a lawsuit... The broader significance is institutional: court action can alter policy timelines, executive authority,...",
-  "updated_at": "2026-12-23 08:06:56 PM ET",
-  "generated_at": "2026-12-23 08:06:56 PM ET",
+  "updated_at": "2026-12-23 10:47:26 PM ET",
+  "generated_at": "2026-12-23 10:47:26 PM ET",
   "video_url": "https://www.youtube.com/embed/21X5lGlDOfg?rel=0&autoplay=1&mute=1",
   "freshness": {
     "max_live_story_age_hours": 12,
     "max_editor_story_age_hours": 36,
     "max_public_fallback_age_hours": 72,
-    "total_items_checked": 149,
-    "live_fresh_items": 89,
+    "total_items_checked": 147,
+    "live_fresh_items": 77,
     "editor_fresh_items": 142,
-    "public_fallback_items": 149,
-    "stale_or_blocked_items": 60,
+    "public_fallback_items": 147,
+    "stale_or_blocked_items": 70,
     "unknown_date_items": 0,
-    "last_checked": "2026-12-23 08:06:56 PM ET"
+    "last_checked": "2026-12-23 10:47:26 PM ET"
   },
   "live_newsroom": [
     {
@@ -44,7 +44,7 @@
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
       "published": "Wed, 23 Dec 2026 21:22:53 +0000",
-      "age_hours": "3.73",
+      "age_hours": "6.41",
       "freshness_status": "fresh",
       "editorial_score": "123",
       "urgency": "DEVELOPING"
@@ -74,7 +74,7 @@
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
       "published": "Wed, 23 Dec 2026 18:40:40 +0000",
-      "age_hours": "6.44",
+      "age_hours": "9.11",
       "freshness_status": "fresh",
       "editorial_score": "119",
       "urgency": "DEVELOPING"
@@ -104,39 +104,9 @@
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
       "published": "Wed, 23 Dec 2026 17:02:00 -0500",
-      "age_hours": "3.08",
+      "age_hours": "5.76",
       "freshness_status": "fresh",
       "editorial_score": "108",
-      "urgency": ""
-    },
-    {
-      "headline": "How 2028 hopefuls are laying the groundwork for White House bids",
-      "url": "https://www.cbsnews.com/news/2028-presidential-hopefuls-lay-groundwork/",
-      "snapshot": "Potential presidential candidates are traveling to key states, hiring staff and building relationships ahead of the cycle. The key question is leverage: the next votes, negotiations and public pressure points will determine whether this becomes policy movement or political positioning.",
-      "key_data": [
-        "Key people or organizations: White House",
-        "Specific figures mentioned: 2028",
-        "Politics desk signal: house, white house",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: How 2028 hopefuls are laying the groundwork for White House bids"
-      ],
-      "why_it_matters": [
-        "This could affect legislative leverage, policy timing or party strategy.",
-        "The practical question is whether the development changes votes, negotiations or public pressure.",
-        "Editors should watch for the gap between messaging and actual governing outcomes."
-      ],
-      "what_to_watch": [
-        "Watch for the next official action involving White House.",
-        "Track vote counts, committee movement, leadership pressure and amendment fights.",
-        "Separate official action from political messaging."
-      ],
-      "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
-      "source_feed": "https://www.cbsnews.com/latest/rss/politics",
-      "source_name": "CBS News",
-      "published": "Wed, 23 Dec 2026 09:46:00 -0500",
-      "age_hours": "10.35",
-      "freshness_status": "fresh",
-      "editorial_score": "100",
       "urgency": ""
     },
     {
@@ -164,7 +134,36 @@
       "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_name": "Al Jazeera",
       "published": "Thu, 24 Dec 2026 00:30:20 +0000",
-      "age_hours": "0.61",
+      "age_hours": "3.28",
+      "freshness_status": "fresh",
+      "editorial_score": "86",
+      "urgency": ""
+    },
+    {
+      "headline": "Trump signs farm bill, thanking Democrats and Republicans for its passage",
+      "url": "https://www.cbsnews.com/video/trump-signs-farm-bill-thanking-democrats-republicans-passage/",
+      "snapshot": "Flanked by tractors on the Mar-a-Lago lawn, President Trump signed the farm bill into law, thanking both Republicans and Democrats for its passage. Jonah Kaplan reports. The key question is leverage: the next votes, negotiations and public pressure points will determine whether this becomes policy movement or political positioning.",
+      "key_data": [
+        "Key people or organizations: Trump, Democrats, Republicans",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: Trump signs farm bill, thanking Democrats and Republicans for its passage",
+        "Source context: Flanked by tractors on the Mar-a-Lago lawn, President Trump signed the farm bill into law, thanking both Republicans and Democrats for its passage...."
+      ],
+      "why_it_matters": [
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Trump.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
+      "source_feed": "https://www.cbsnews.com/latest/rss/politics",
+      "source_name": "CBS News",
+      "published": "Wed, 23 Dec 2026 19:25:29 -0500",
+      "age_hours": "3.37",
       "freshness_status": "fresh",
       "editorial_score": "86",
       "urgency": ""
@@ -196,7 +195,7 @@
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
       "published": "Wed, 23 Dec 2026 21:22:53 +0000",
-      "age_hours": "3.73",
+      "age_hours": "6.41",
       "freshness_status": "fresh",
       "editorial_score": "123",
       "urgency": "DEVELOPING"
@@ -226,7 +225,7 @@
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
       "published": "Wed, 23 Dec 2026 18:40:40 +0000",
-      "age_hours": "6.44",
+      "age_hours": "9.11",
       "freshness_status": "fresh",
       "editorial_score": "119",
       "urgency": "DEVELOPING"
@@ -256,21 +255,20 @@
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
       "published": "Wed, 23 Dec 2026 17:02:00 -0500",
-      "age_hours": "3.08",
+      "age_hours": "5.76",
       "freshness_status": "fresh",
       "editorial_score": "108",
       "urgency": ""
     },
     {
-      "headline": "How 2028 hopefuls are laying the groundwork for White House bids",
-      "url": "https://www.cbsnews.com/news/2028-presidential-hopefuls-lay-groundwork/",
-      "snapshot": "Potential presidential candidates are traveling to key states, hiring staff and building relationships ahead of the cycle. The key question is leverage: the next votes, negotiations and public pressure points will determine whether this becomes policy movement or political positioning.",
+      "headline": "Trump signs farm bill, thanking Democrats and Republicans for its passage",
+      "url": "https://www.cbsnews.com/video/trump-signs-farm-bill-thanking-democrats-republicans-passage/",
+      "snapshot": "Flanked by tractors on the Mar-a-Lago lawn, President Trump signed the farm bill into law, thanking both Republicans and Democrats for its passage. Jonah Kaplan reports. The key question is leverage: the next votes, negotiations and public pressure points will determine whether this becomes policy movement or political positioning.",
       "key_data": [
-        "Key people or organizations: White House",
-        "Specific figures mentioned: 2028",
-        "Politics desk signal: house, white house",
+        "Key people or organizations: Trump, Democrats, Republicans",
         "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: How 2028 hopefuls are laying the groundwork for White House bids"
+        "Story focus: Trump signs farm bill, thanking Democrats and Republicans for its passage",
+        "Source context: Flanked by tractors on the Mar-a-Lago lawn, President Trump signed the farm bill into law, thanking both Republicans and Democrats for its passage...."
       ],
       "why_it_matters": [
         "This could affect legislative leverage, policy timing or party strategy.",
@@ -278,17 +276,17 @@
         "Editors should watch for the gap between messaging and actual governing outcomes."
       ],
       "what_to_watch": [
-        "Watch for the next official action involving White House.",
+        "Watch for the next official action involving Trump.",
         "Track vote counts, committee movement, leadership pressure and amendment fights.",
         "Separate official action from political messaging."
       ],
       "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
-      "published": "Wed, 23 Dec 2026 09:46:00 -0500",
-      "age_hours": "10.35",
+      "published": "Wed, 23 Dec 2026 19:25:29 -0500",
+      "age_hours": "3.37",
       "freshness_status": "fresh",
-      "editorial_score": "100",
+      "editorial_score": "86",
       "urgency": ""
     },
     {
@@ -316,7 +314,7 @@
       "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_name": "Al Jazeera",
       "published": "Thu, 24 Dec 2026 00:30:20 +0000",
-      "age_hours": "0.61",
+      "age_hours": "3.28",
       "freshness_status": "fresh",
       "editorial_score": "86",
       "urgency": ""
@@ -353,7 +351,7 @@
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
       "published": "Wed, 23 Dec 2026 21:22:53 +0000",
-      "age_hours": "3.73",
+      "age_hours": "6.41",
       "freshness_status": "fresh",
       "editorial_score": "123",
       "urgency": "DEVELOPING"
@@ -383,7 +381,7 @@
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
       "published": "Wed, 23 Dec 2026 18:40:40 +0000",
-      "age_hours": "6.44",
+      "age_hours": "9.11",
       "freshness_status": "fresh",
       "editorial_score": "119",
       "urgency": "DEVELOPING"
@@ -413,21 +411,20 @@
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
       "published": "Wed, 23 Dec 2026 17:02:00 -0500",
-      "age_hours": "3.08",
+      "age_hours": "5.76",
       "freshness_status": "fresh",
       "editorial_score": "108",
       "urgency": ""
     },
     {
-      "headline": "How 2028 hopefuls are laying the groundwork for White House bids",
-      "url": "https://www.cbsnews.com/news/2028-presidential-hopefuls-lay-groundwork/",
-      "snapshot": "Potential presidential candidates are traveling to key states, hiring staff and building relationships ahead of the cycle. The key question is leverage: the next votes, negotiations and public pressure points will determine whether this becomes policy movement or political positioning.",
+      "headline": "Trump signs farm bill, thanking Democrats and Republicans for its passage",
+      "url": "https://www.cbsnews.com/video/trump-signs-farm-bill-thanking-democrats-republicans-passage/",
+      "snapshot": "Flanked by tractors on the Mar-a-Lago lawn, President Trump signed the farm bill into law, thanking both Republicans and Democrats for its passage. Jonah Kaplan reports. The key question is leverage: the next votes, negotiations and public pressure points will determine whether this becomes policy movement or political positioning.",
       "key_data": [
-        "Key people or organizations: White House",
-        "Specific figures mentioned: 2028",
-        "Politics desk signal: house, white house",
+        "Key people or organizations: Trump, Democrats, Republicans",
         "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: How 2028 hopefuls are laying the groundwork for White House bids"
+        "Story focus: Trump signs farm bill, thanking Democrats and Republicans for its passage",
+        "Source context: Flanked by tractors on the Mar-a-Lago lawn, President Trump signed the farm bill into law, thanking both Republicans and Democrats for its passage...."
       ],
       "why_it_matters": [
         "This could affect legislative leverage, policy timing or party strategy.",
@@ -435,17 +432,17 @@
         "Editors should watch for the gap between messaging and actual governing outcomes."
       ],
       "what_to_watch": [
-        "Watch for the next official action involving White House.",
+        "Watch for the next official action involving Trump.",
         "Track vote counts, committee movement, leadership pressure and amendment fights.",
         "Separate official action from political messaging."
       ],
       "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
-      "published": "Wed, 23 Dec 2026 09:46:00 -0500",
-      "age_hours": "10.35",
+      "published": "Wed, 23 Dec 2026 19:25:29 -0500",
+      "age_hours": "3.37",
       "freshness_status": "fresh",
-      "editorial_score": "100",
+      "editorial_score": "86",
       "urgency": ""
     },
     {
@@ -473,7 +470,7 @@
       "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_name": "Al Jazeera",
       "published": "Thu, 24 Dec 2026 00:30:20 +0000",
-      "age_hours": "0.61",
+      "age_hours": "3.28",
       "freshness_status": "fresh",
       "editorial_score": "86",
       "urgency": ""
@@ -503,7 +500,7 @@
       "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_name": "Al Jazeera",
       "published": "Wed, 23 Dec 2026 21:54:24 +0000",
-      "age_hours": "3.21",
+      "age_hours": "5.88",
       "freshness_status": "fresh",
       "editorial_score": "78",
       "urgency": "WATCH"
