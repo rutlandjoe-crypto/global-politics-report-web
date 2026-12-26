@@ -3,22 +3,52 @@
   "vertical": "Politics",
   "headline": "Trump says 'MERRY CHRISTMAS' while railing against criminals, immigration",
   "snapshot": "US president touted his administration's record on crime and deportations while downplaying Republicans' midterm losses. The election angle is whether this changes voter attention, campaign strategy or party messaging beyond the immediate news cycle.",
-  "updated_at": "2026-12-25 08:54:03 PM ET",
-  "generated_at": "2026-12-25 08:54:03 PM ET",
+  "updated_at": "2026-12-25 09:00:51 PM ET",
+  "generated_at": "2026-12-25 09:00:51 PM ET",
   "video_url": "https://www.youtube.com/embed/21X5lGlDOfg?rel=0&autoplay=1&mute=1",
   "freshness": {
     "max_live_story_age_hours": 12,
     "max_editor_story_age_hours": 36,
     "max_public_fallback_age_hours": 72,
     "total_items_checked": 152,
-    "live_fresh_items": 46,
-    "editor_fresh_items": 92,
+    "live_fresh_items": 44,
+    "editor_fresh_items": 91,
     "public_fallback_items": 146,
-    "stale_or_blocked_items": 106,
+    "stale_or_blocked_items": 108,
     "unknown_date_items": 0,
-    "last_checked": "2026-12-25 08:54:03 PM ET"
+    "last_checked": "2026-12-25 09:00:51 PM ET"
   },
   "live_newsroom": [
+    {
+      "headline": "Trump directs administration to explore ways to curb white-collar job offshoring",
+      "url": "https://thehill.com/homenews/administration/6302055-administration-investigates-white-collar-offshoring/",
+      "snapshot": "President Trump directed administration officials to investigate methods to prevent white-collar jobs from being offshored to other countries, according to a newly released memo. The Thursday memo directed various White House officials, including Commerce Secretary Howard... The key question is leverage: the next votes, negotiations and public pressure points will determine...",
+      "key_data": [
+        "Key people or organizations: Trump, President Trump, White House, Commerce Secretary Howard",
+        "Politics desk signal: house, white house",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: Trump directs administration to explore ways to curb white-collar job offshoring",
+        "Source context: President Trump directed administration officials to investigate methods to prevent white-collar jobs from being offshored to other countries,..."
+      ],
+      "why_it_matters": [
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Trump.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+      "source_feed": "https://thehill.com/feed/",
+      "source_name": "The Hill",
+      "published": "Fri, 25 Dec 2026 03:02:17 +0000",
+      "age_hours": "22.98",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "89",
+      "urgency": "WATCH"
+    },
     {
       "headline": "Trump says 'MERRY CHRISTMAS' while railing against criminals, immigration",
       "url": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
@@ -44,7 +74,7 @@
       "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_name": "Al Jazeera",
       "published": "Fri, 25 Dec 2026 19:12:43 +0000",
-      "age_hours": "6.69",
+      "age_hours": "6.80",
       "freshness_status": "fresh",
       "editorial_score": "94",
       "urgency": ""
@@ -74,39 +104,9 @@
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
       "published": "Fri, 25 Dec 2026 19:40:51 -0500",
-      "age_hours": "1.22",
+      "age_hours": "1.33",
       "freshness_status": "fresh",
       "editorial_score": "92",
-      "urgency": ""
-    },
-    {
-      "headline": "Greene on 2028 race: Trump is 'last endorsement' Republican candidate would want",
-      "url": "https://thehill.com/homenews/campaign/6302471-greene-warns-treacherous-gop-2028/",
-      "snapshot": "Former Rep. Marjorie Taylor Greene (R-Ga.) cautioned that the 2028 presidential election could be \"completely treacherous\" for Republicans as candidates weigh whether to keep President Trump close or create distance from some of his unpopular policies. Speaking with... The election angle is whether this changes voter attention, campaign strategy or party messaging beyond the...",
-      "key_data": [
-        "Key people or organizations: Greene, Trump, Former Rep",
-        "Specific figures mentioned: 2028",
-        "Politics desk signal: election, campaign",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Greene on 2028 race"
-      ],
-      "why_it_matters": [
-        "This could affect legislative leverage, policy timing or party strategy.",
-        "The practical question is whether the development changes votes, negotiations or public pressure.",
-        "Editors should watch for the gap between messaging and actual governing outcomes."
-      ],
-      "what_to_watch": [
-        "Watch for the next official action involving Greene.",
-        "Track vote counts, committee movement, leadership pressure and amendment fights.",
-        "Separate official action from political messaging."
-      ],
-      "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
-      "source_feed": "https://thehill.com/feed/",
-      "source_name": "The Hill",
-      "published": "Sat, 26 Dec 2026 01:50:22 +0000",
-      "age_hours": "0.06",
-      "freshness_status": "fresh",
-      "editorial_score": "91",
       "urgency": ""
     },
     {
@@ -134,7 +134,7 @@
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
       "published": "Fri, 25 Dec 2026 18:11:20 +0000",
-      "age_hours": "7.71",
+      "age_hours": "7.82",
       "freshness_status": "fresh",
       "editorial_score": "91",
       "urgency": ""
@@ -164,7 +164,7 @@
       "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_name": "Al Jazeera",
       "published": "Fri, 25 Dec 2026 20:12:52 +0000",
-      "age_hours": "5.69",
+      "age_hours": "5.80",
       "freshness_status": "fresh",
       "editorial_score": "70",
       "urgency": ""
@@ -196,7 +196,7 @@
       "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_name": "Al Jazeera",
       "published": "Fri, 25 Dec 2026 19:12:43 +0000",
-      "age_hours": "6.69",
+      "age_hours": "6.80",
       "freshness_status": "fresh",
       "editorial_score": "94",
       "urgency": ""
@@ -226,39 +226,9 @@
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
       "published": "Fri, 25 Dec 2026 19:40:51 -0500",
-      "age_hours": "1.22",
+      "age_hours": "1.33",
       "freshness_status": "fresh",
       "editorial_score": "92",
-      "urgency": ""
-    },
-    {
-      "headline": "Greene on 2028 race: Trump is 'last endorsement' Republican candidate would want",
-      "url": "https://thehill.com/homenews/campaign/6302471-greene-warns-treacherous-gop-2028/",
-      "snapshot": "Former Rep. Marjorie Taylor Greene (R-Ga.) cautioned that the 2028 presidential election could be \"completely treacherous\" for Republicans as candidates weigh whether to keep President Trump close or create distance from some of his unpopular policies. Speaking with... The election angle is whether this changes voter attention, campaign strategy or party messaging beyond the...",
-      "key_data": [
-        "Key people or organizations: Greene, Trump, Former Rep",
-        "Specific figures mentioned: 2028",
-        "Politics desk signal: election, campaign",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Greene on 2028 race"
-      ],
-      "why_it_matters": [
-        "This could affect legislative leverage, policy timing or party strategy.",
-        "The practical question is whether the development changes votes, negotiations or public pressure.",
-        "Editors should watch for the gap between messaging and actual governing outcomes."
-      ],
-      "what_to_watch": [
-        "Watch for the next official action involving Greene.",
-        "Track vote counts, committee movement, leadership pressure and amendment fights.",
-        "Separate official action from political messaging."
-      ],
-      "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
-      "source_feed": "https://thehill.com/feed/",
-      "source_name": "The Hill",
-      "published": "Sat, 26 Dec 2026 01:50:22 +0000",
-      "age_hours": "0.06",
-      "freshness_status": "fresh",
-      "editorial_score": "91",
       "urgency": ""
     },
     {
@@ -286,10 +256,40 @@
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
       "published": "Fri, 25 Dec 2026 18:11:20 +0000",
-      "age_hours": "7.71",
+      "age_hours": "7.82",
       "freshness_status": "fresh",
       "editorial_score": "91",
       "urgency": ""
+    },
+    {
+      "headline": "Trump directs administration to explore ways to curb white-collar job offshoring",
+      "url": "https://thehill.com/homenews/administration/6302055-administration-investigates-white-collar-offshoring/",
+      "snapshot": "President Trump directed administration officials to investigate methods to prevent white-collar jobs from being offshored to other countries, according to a newly released memo. The Thursday memo directed various White House officials, including Commerce Secretary Howard... The key question is leverage: the next votes, negotiations and public pressure points will determine...",
+      "key_data": [
+        "Key people or organizations: Trump, President Trump, White House, Commerce Secretary Howard",
+        "Politics desk signal: house, white house",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: Trump directs administration to explore ways to curb white-collar job offshoring",
+        "Source context: President Trump directed administration officials to investigate methods to prevent white-collar jobs from being offshored to other countries,..."
+      ],
+      "why_it_matters": [
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Trump.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+      "source_feed": "https://thehill.com/feed/",
+      "source_name": "The Hill",
+      "published": "Fri, 25 Dec 2026 03:02:17 +0000",
+      "age_hours": "22.98",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "89",
+      "urgency": "WATCH"
     },
     {
       "headline": "As Trump again threatens Iran, what are the war's prospects in 2027?",
@@ -316,7 +316,7 @@
       "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_name": "Al Jazeera",
       "published": "Fri, 25 Dec 2026 20:12:52 +0000",
-      "age_hours": "5.69",
+      "age_hours": "5.80",
       "freshness_status": "fresh",
       "editorial_score": "70",
       "urgency": ""
@@ -325,7 +325,7 @@
   "key_storylines": [
     "Trump says 'MERRY CHRISTMAS' while railing against criminals, immigration",
     "Trump marks Christmas with holiday greetings and political grievances",
-    "Greene on 2028 race: Trump is 'last endorsement' Republican candidate would want"
+    "Trump shares Christmas message on crime, midterm losses"
   ],
   "sections": [
     {
@@ -353,7 +353,7 @@
       "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_name": "Al Jazeera",
       "published": "Fri, 25 Dec 2026 19:12:43 +0000",
-      "age_hours": "6.69",
+      "age_hours": "6.80",
       "freshness_status": "fresh",
       "editorial_score": "94",
       "urgency": ""
@@ -383,39 +383,9 @@
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
       "published": "Fri, 25 Dec 2026 19:40:51 -0500",
-      "age_hours": "1.22",
+      "age_hours": "1.33",
       "freshness_status": "fresh",
       "editorial_score": "92",
-      "urgency": ""
-    },
-    {
-      "headline": "Greene on 2028 race: Trump is 'last endorsement' Republican candidate would want",
-      "url": "https://thehill.com/homenews/campaign/6302471-greene-warns-treacherous-gop-2028/",
-      "snapshot": "Former Rep. Marjorie Taylor Greene (R-Ga.) cautioned that the 2028 presidential election could be \"completely treacherous\" for Republicans as candidates weigh whether to keep President Trump close or create distance from some of his unpopular policies. Speaking with... The election angle is whether this changes voter attention, campaign strategy or party messaging beyond the...",
-      "key_data": [
-        "Key people or organizations: Greene, Trump, Former Rep",
-        "Specific figures mentioned: 2028",
-        "Politics desk signal: election, campaign",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Greene on 2028 race"
-      ],
-      "why_it_matters": [
-        "This could affect legislative leverage, policy timing or party strategy.",
-        "The practical question is whether the development changes votes, negotiations or public pressure.",
-        "Editors should watch for the gap between messaging and actual governing outcomes."
-      ],
-      "what_to_watch": [
-        "Watch for the next official action involving Greene.",
-        "Track vote counts, committee movement, leadership pressure and amendment fights.",
-        "Separate official action from political messaging."
-      ],
-      "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
-      "source_feed": "https://thehill.com/feed/",
-      "source_name": "The Hill",
-      "published": "Sat, 26 Dec 2026 01:50:22 +0000",
-      "age_hours": "0.06",
-      "freshness_status": "fresh",
-      "editorial_score": "91",
       "urgency": ""
     },
     {
@@ -443,9 +413,39 @@
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
       "published": "Fri, 25 Dec 2026 18:11:20 +0000",
-      "age_hours": "7.71",
+      "age_hours": "7.82",
       "freshness_status": "fresh",
       "editorial_score": "91",
+      "urgency": ""
+    },
+    {
+      "headline": "The 3 Trump projects at the center of a legal fight with DC",
+      "url": "https://thehill.com/regulation/court-battles/6301544-trump-dc-renovations-ncpc-vote/",
+      "snapshot": "The National Capital Planning Commission (NCPC) is racing toward a New Year's Eve vote on several of President Trump's renovation projects in the nation's capital. That's much to the dismay of local leaders who claim the commission is unlawfully trying to fast track approval... The key question is leverage: the next votes, negotiations and public pressure points will determine...",
+      "key_data": [
+        "Key people or organizations: Trump, National Capital Planning, Commission",
+        "Specific figures mentioned: 3",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: The 3 Trump projects at the center of a legal fight with DC",
+        "Source context: The National Capital Planning Commission (NCPC) is racing toward a New Year's Eve vote on several of President Trump's renovation projects in the..."
+      ],
+      "why_it_matters": [
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Trump.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
+      "source_feed": "https://thehill.com/feed/",
+      "source_name": "The Hill",
+      "published": "Fri, 25 Dec 2026 18:00:00 +0000",
+      "age_hours": "8.01",
+      "freshness_status": "fresh",
+      "editorial_score": "83",
       "urgency": ""
     },
     {
@@ -473,40 +473,40 @@
       "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_name": "Al Jazeera",
       "published": "Fri, 25 Dec 2026 20:12:52 +0000",
-      "age_hours": "5.69",
+      "age_hours": "5.80",
       "freshness_status": "fresh",
       "editorial_score": "70",
       "urgency": ""
     },
     {
-      "headline": "Judge rules ICE agents who arrested man at airport violated his rights",
-      "url": "https://www.cbsnews.com/news/judge-rules-ice-arrest-man-seattle-airport-violated-rights/",
-      "snapshot": "A federal judge has ruled that immigration agents who arrested a man and his daughter on a jet bridge at the Seattle-Tacoma International Airport last month violated his rights by detaining him without a hearing. The broader significance is institutional: court action can alter policy timelines, executive authority, legal precedent and the political incentives around the issue.",
+      "headline": "Trump directs administration to explore ways to curb white-collar job offshoring",
+      "url": "https://thehill.com/homenews/administration/6302055-administration-investigates-white-collar-offshoring/",
+      "snapshot": "President Trump directed administration officials to investigate methods to prevent white-collar jobs from being offshored to other countries, according to a newly released memo. The Thursday memo directed various White House officials, including Commerce Secretary Howard... The key question is leverage: the next votes, negotiations and public pressure points will determine...",
       "key_data": [
-        "Key people or organizations: Judge, Tacoma International Airport",
-        "Politics desk signal: court, immigration",
+        "Key people or organizations: Trump, President Trump, White House, Commerce Secretary Howard",
+        "Politics desk signal: house, white house",
         "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Judge rules ICE agents who arrested man at airport violated his rights",
-        "Source context: A federal judge has ruled that immigration agents who arrested a man and his daughter on a jet bridge at the Seattle-Tacoma International Airport..."
+        "Story focus: Trump directs administration to explore ways to curb white-collar job offshoring",
+        "Source context: President Trump directed administration officials to investigate methods to prevent white-collar jobs from being offshored to other countries,..."
       ],
       "why_it_matters": [
-        "This has legal and institutional consequences beyond one news cycle.",
-        "Court action can change policy timelines, executive authority, precedent and accountability pressure.",
-        "Editors should frame the story around who gains power and who faces new limits."
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
       ],
       "what_to_watch": [
-        "Watch for the next official action involving Judge.",
-        "Track filings, rulings, appeals and agency responses.",
+        "Watch for the next official action involving Trump.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
         "Separate official action from political messaging."
       ],
-      "editor_note": "Institutional accountability angle: legal process, precedent and limits on power.",
-      "source_feed": "https://www.cbsnews.com/latest/rss/politics",
-      "source_name": "CBS News",
-      "published": "Thu, 24 Dec 2026 23:37:02 -0500",
-      "age_hours": "21.28",
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+      "source_feed": "https://thehill.com/feed/",
+      "source_name": "The Hill",
+      "published": "Fri, 25 Dec 2026 03:02:17 +0000",
+      "age_hours": "22.98",
       "freshness_status": "editor_fresh",
-      "editorial_score": "60",
-      "urgency": ""
+      "editorial_score": "89",
+      "urgency": "WATCH"
     }
   ],
   "editorial_brain": {
