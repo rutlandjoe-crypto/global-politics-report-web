@@ -1,447 +1,511 @@
 {
   "site": "Global Politics Report",
   "vertical": "Politics",
-  "headline": "Trump’s Remarks on Taiwan Hint at Major Policy Change",
-  "snapshot": "President Trump has said twice that Taiwan is a part of China. That goes against a half-century of U.S. policy and reinforces the Chinese Communist Party’s claims to the democratic island.",
-  "updated_at": "2026-12-28 05:54:05 PM ET",
-  "generated_at": "2026-12-28 05:54:05 PM ET",
+  "headline": "Trump claims \"new and deadly threat\" led to U.S. strikes on Cuba",
+  "snapshot": "President Trump announced Monday that predawn military airstrikes had been launched in Cuba, destroying a military facility and a naval shipyard. The election angle is whether this changes voter attention, campaign strategy or party messaging beyond the immediate news cycle.",
+  "updated_at": "2026-12-28 09:40:18 PM ET",
+  "generated_at": "2026-12-28 09:40:18 PM ET",
   "video_url": "https://www.youtube.com/embed/21X5lGlDOfg?rel=0&autoplay=1&mute=1",
   "freshness": {
     "max_live_story_age_hours": 12,
     "max_editor_story_age_hours": 36,
     "max_public_fallback_age_hours": 72,
-    "total_items_checked": 154,
-    "live_fresh_items": 78,
-    "editor_fresh_items": 121,
-    "public_fallback_items": 154,
-    "stale_or_blocked_items": 76,
+    "total_items_checked": 148,
+    "live_fresh_items": 68,
+    "editor_fresh_items": 107,
+    "public_fallback_items": 140,
+    "stale_or_blocked_items": 80,
     "unknown_date_items": 0,
-    "last_checked": "2026-12-28 05:54:05 PM ET"
+    "last_checked": "2026-12-28 09:40:18 PM ET"
   },
   "live_newsroom": [
     {
-      "headline": "Trump’s Remarks on Taiwan Hint at Major Policy Change",
-      "url": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
-      "snapshot": "President Trump has said twice that Taiwan is a part of China. That goes against a half-century of U.S. policy and reinforces the Chinese Communist Party’s claims to the democratic island.",
+      "headline": "Trump claims \"new and deadly threat\" led to U.S. strikes on Cuba",
+      "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
+      "snapshot": "President Trump announced Monday that predawn military airstrikes had been launched in Cuba, destroying a military facility and a naval shipyard. The election angle is whether this changes voter attention, campaign strategy or party messaging beyond the immediate news cycle.",
       "key_data": [
-        "Source: The New York Times",
-        "Politics desk: Foreign Policy",
-        "Published: Dec. 28, 2026 at 05:46 PM ET"
+        "Key people or organizations: Trump, Cuba, President Trump",
+        "Politics desk signal: election, campaign",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: Trump claims \"new and deadly threat\" led to U.S. strikes on Cuba",
+        "Source context: President Trump announced Monday that predawn military airstrikes had been launched in Cuba, destroying a military facility and a naval shipyard. The..."
       ],
       "why_it_matters": [
-        "This development may affect alliances, security commitments or diplomatic leverage.",
-        "The practical test is whether official decisions follow the public statements and political reaction."
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
       ],
       "what_to_watch": [
-        "Watch for official documents, votes, rulings or agency actions.",
-        "Track responses from elected officials, courts, campaigns and affected institutions."
+        "Watch for the next official action involving Trump.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
       ],
-      "editor_note": "Developing foreign policy story; prioritize verified official action and source reporting.",
-      "source_feed": "https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml",
-      "source_name": "The New York Times",
-      "published": "Mon, 28 Dec 2026 22:46:46 +0000",
-      "age_hours": "0.12",
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+      "source_feed": "https://www.cbsnews.com/latest/rss/politics",
+      "source_name": "CBS News",
+      "published": "Mon, 28 Dec 2026 19:57:00 -0500",
+      "age_hours": "1.72",
       "freshness_status": "fresh",
-      "editorial_score": "100",
+      "editorial_score": "126",
+      "urgency": "BREAKING"
+    },
+    {
+      "headline": "U.S. strikes on Cuba: Trump's justification, the military operation and Cuban reaction",
+      "url": "https://www.cbsnews.com/video/us-strikes-cuba-trump-military-operation-cuban-reaction/",
+      "snapshot": "The U.S. conducted its first-ever direct strike on Cuba's communist government, just 90 miles off the coast of Florida. It was the most significant confrontation there since the U.S.-backed Bay of Pigs invasion in 1961. President Trump called it \"phase one\" in an effort to... The election angle is whether this changes voter attention, campaign strategy or party messaging...",
+      "key_data": [
+        "Key people or organizations: Cuba, Trump",
+        "Specific figures mentioned: 90, 1961",
+        "Politics desk signal: election, campaign",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: U.S. strikes on Cuba"
+      ],
+      "why_it_matters": [
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Cuba.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+      "source_feed": "https://www.cbsnews.com/latest/rss/politics",
+      "source_name": "CBS News",
+      "published": "Mon, 28 Dec 2026 19:20:37 -0500",
+      "age_hours": "2.33",
+      "freshness_status": "fresh",
+      "editorial_score": "126",
       "urgency": "DEVELOPING"
     },
     {
-      "headline": "Cuban president says US attacks constitute attempted ‘genocide’",
-      "url": "https://thehill.com/policy/international/6305077-cuban-president-us-attacks-attempted-genocide/",
-      "snapshot": "Cuban President Miguel Díaz-Canel said Monday that the recent U.S. strikes against his country constitute attempted “genocide.” “We have been enduring all these years the coercive measures, the tightening of the blockade, the current energy siege and intense media intoxication constantly lacerating all prospects of social justice, the will for sovereignty, our people’s self-determination and…",
+      "headline": "Democrats vow action against Trump over Cuba strike, say Congress not informed",
+      "url": "https://thehill.com/homenews/house/6304134-democrats-blast-unauthorized-cuba-strikes/",
+      "snapshot": "Democrats in both chambers of Congress blasted President Trump over his decision to launch a military strike against Cuba, vowing to use their incoming congressional majorities to hold the administration accountable. Trump early Monday morning said the U.S. struck drone and... The key question is leverage: the next votes, negotiations and public pressure points will determine...",
       "key_data": [
-        "Source: The Hill",
-        "Politics desk: Court",
-        "Published: Dec. 28, 2026 at 05:44 PM ET"
+        "Key people or organizations: Democrats, Trump, Cuba, Congress",
+        "Politics desk signal: congress",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: Democrats vow action against Trump over Cuba strike, say Congress not informed",
+        "Source context: Democrats in both chambers of Congress blasted President Trump over his decision to launch a military strike against Cuba, vowing to use their..."
       ],
       "why_it_matters": [
-        "This development may affect legal authority, enforcement or the balance of institutional power.",
-        "The practical test is whether official decisions follow the public statements and political reaction."
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
       ],
       "what_to_watch": [
-        "Watch for official documents, votes, rulings or agency actions.",
-        "Track responses from elected officials, courts, campaigns and affected institutions."
+        "Watch for the next official action involving Democrats.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
       ],
-      "editor_note": "Developing courts story; prioritize verified official action and source reporting.",
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
-      "published": "Mon, 28 Dec 2026 22:44:01 +0000",
-      "age_hours": "0.17",
+      "published": "Mon, 28 Dec 2026 15:36:43 +0000",
+      "age_hours": "11.06",
       "freshness_status": "fresh",
-      "editorial_score": "100",
+      "editorial_score": "121",
       "urgency": "DEVELOPING"
     },
     {
-      "headline": "Why did Trump strike Cuba now?",
-      "url": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss",
-      "snapshot": "The Trump administration's latest move builds on an ongoing US campaign against Havana.",
+      "headline": "Khanna calls for Democrats to impeach Trump after Cuba strikes",
+      "url": "https://thehill.com/homenews/house/6304451-khanna-calls-democrats-impeach-trump/",
+      "snapshot": "Rep. Ro Khanna (D-Calif.) on Monday said Democrats should make impeaching President Trump their first order of business when they regain control of Congress next month. \"The first thing Democrats must do after being sworn in on January 3 is impeach Trump,\" Khanna wrote in a... The key question is leverage: the next votes, negotiations and public pressure points will determine...",
       "key_data": [
-        "Source: Al Jazeera",
-        "Politics desk: Election",
-        "Published: Dec. 28, 2026 at 05:34 PM ET"
+        "Key people or organizations: Khanna, Democrats, Trump",
+        "Specific figures mentioned: 3",
+        "Politics desk signal: congress",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: Khanna calls for Democrats to impeach Trump after Cuba strikes"
       ],
       "why_it_matters": [
-        "This development may affect voter attention, campaign strategy or party positioning.",
-        "The practical test is whether official decisions follow the public statements and political reaction."
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
       ],
       "what_to_watch": [
-        "Watch for official documents, votes, rulings or agency actions.",
-        "Track responses from elected officials, courts, campaigns and affected institutions."
+        "Watch for the next official action involving Khanna.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
       ],
-      "editor_note": "Developing elections story; prioritize verified official action and source reporting.",
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+      "source_feed": "https://thehill.com/feed/",
+      "source_name": "The Hill",
+      "published": "Mon, 28 Dec 2026 16:50:32 +0000",
+      "age_hours": "9.83",
+      "freshness_status": "fresh",
+      "editorial_score": "113",
+      "urgency": "DEVELOPING"
+    },
+    {
+      "headline": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+      "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
+      "snapshot": "Russian president tells Finnish counterpart a cruise missile crossed into Finland last week in 'unintentional' incident. The geopolitical angle is how the decision affects alliances, economic pressure, security commitments and U.S. positioning abroad.",
+      "key_data": [
+        "Key people or organizations: Russian, Ukraine, Finland",
+        "Specific figures mentioned: 8",
+        "Politics desk signal: ukraine",
+        "Story focus: Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+        "Source context: Russian president tells Finnish counterpart a cruise missile crossed into Finland last week in 'unintentional' incident. The geopolitical angle is..."
+      ],
+      "why_it_matters": [
+        "This carries foreign-policy or economic consequences beyond the immediate political reaction.",
+        "The story can affect alliances, security commitments, trade pressure or U.S. credibility abroad.",
+        "Editors should watch official actions, not just statements."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Russian.",
+        "Track responses from lawmakers, courts, agencies or campaigns.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
       "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_name": "Al Jazeera",
-      "published": "Mon, 28 Dec 2026 22:34:25 +0000",
-      "age_hours": "0.33",
+      "published": "Mon, 28 Dec 2026 18:15:48 +0000",
+      "age_hours": "8.41",
       "freshness_status": "fresh",
-      "editorial_score": "100",
-      "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "Trump made his case for Cuba strikes in press conference",
-      "url": "https://www.npr.org/2026/12/28/nx-s1-6094076/trump-made-his-case-for-cuba-strikes-in-press-conference",
-      "snapshot": "In a press conference on Monday, President Trump said that Cuba's weapons arsenal made it an imminent threat, despite lawmakers' arguments to the contrary.",
-      "key_data": [
-        "Source: NPR Politics",
-        "Politics desk: Congress",
-        "Published: Dec. 28, 2026 at 05:23 PM ET"
-      ],
-      "why_it_matters": [
-        "This development may affect legislative leverage, negotiations or the timing of government action.",
-        "The practical test is whether official decisions follow the public statements and political reaction."
-      ],
-      "what_to_watch": [
-        "Watch for official documents, votes, rulings or agency actions.",
-        "Track responses from elected officials, courts, campaigns and affected institutions."
-      ],
-      "editor_note": "Developing congress story; prioritize verified official action and source reporting.",
-      "source_feed": "https://feeds.npr.org/1014/rss.xml",
-      "source_name": "NPR Politics",
-      "published": "Mon, 28 Dec 2026 17:23:02 -0500",
-      "age_hours": "0.52",
-      "freshness_status": "fresh",
-      "editorial_score": "99",
-      "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "Trump chose a limited strike on Cuba - but what comes next is unclear",
-      "url": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss",
-      "snapshot": "The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.",
-      "key_data": [
-        "Source: BBC News",
-        "Politics desk: Government",
-        "Published: Dec. 28, 2026 at 03:12 PM ET"
-      ],
-      "why_it_matters": [
-        "This development may affect executive authority, public policy or government accountability.",
-        "The practical test is whether official decisions follow the public statements and political reaction."
-      ],
-      "what_to_watch": [
-        "Watch for official documents, votes, rulings or agency actions.",
-        "Track responses from elected officials, courts, campaigns and affected institutions."
-      ],
-      "editor_note": "Developing government story; prioritize verified official action and source reporting.",
-      "source_feed": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
-      "source_name": "BBC News",
-      "published": "Mon, 28 Dec 2026 20:12:48 GMT",
-      "age_hours": "2.69",
-      "freshness_status": "fresh",
-      "editorial_score": "97",
+      "editorial_score": "82",
       "urgency": "DEVELOPING"
     }
   ],
   "editor_signals": [
     {
-      "headline": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
-      "snapshot": "The killing of Anwar Abu Rayala brings the death toll in Israel’s war on Gaza to 75,000 Palestinians since October 2023.",
+      "headline": "Trump claims \"new and deadly threat\" led to U.S. strikes on Cuba",
+      "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
+      "snapshot": "President Trump announced Monday that predawn military airstrikes had been launched in Cuba, destroying a military facility and a naval shipyard. The election angle is whether this changes voter attention, campaign strategy or party messaging beyond the immediate news cycle.",
       "key_data": [
-        "Source: Al Jazeera",
-        "Politics desk: Foreign Policy",
-        "Published: Dec. 28, 2026 at 04:59 PM ET"
+        "Key people or organizations: Trump, Cuba, President Trump",
+        "Politics desk signal: election, campaign",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: Trump claims \"new and deadly threat\" led to U.S. strikes on Cuba",
+        "Source context: President Trump announced Monday that predawn military airstrikes had been launched in Cuba, destroying a military facility and a naval shipyard. The..."
       ],
       "why_it_matters": [
-        "This development may affect alliances, security commitments or diplomatic leverage.",
-        "The practical test is whether official decisions follow the public statements and political reaction."
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
       ],
       "what_to_watch": [
-        "Watch for official documents, votes, rulings or agency actions.",
-        "Track responses from elected officials, courts, campaigns and affected institutions."
+        "Watch for the next official action involving Trump.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
       ],
-      "editor_note": "Developing foreign policy story; prioritize verified official action and source reporting.",
-      "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
-      "source_name": "Al Jazeera",
-      "published": "Mon, 28 Dec 2026 21:59:32 +0000",
-      "age_hours": "0.91",
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+      "source_feed": "https://www.cbsnews.com/latest/rss/politics",
+      "source_name": "CBS News",
+      "published": "Mon, 28 Dec 2026 19:57:00 -0500",
+      "age_hours": "1.72",
       "freshness_status": "fresh",
-      "editorial_score": "99",
+      "editorial_score": "126",
+      "urgency": "BREAKING"
+    },
+    {
+      "headline": "U.S. strikes on Cuba: Trump's justification, the military operation and Cuban reaction",
+      "url": "https://www.cbsnews.com/video/us-strikes-cuba-trump-military-operation-cuban-reaction/",
+      "snapshot": "The U.S. conducted its first-ever direct strike on Cuba's communist government, just 90 miles off the coast of Florida. It was the most significant confrontation there since the U.S.-backed Bay of Pigs invasion in 1961. President Trump called it \"phase one\" in an effort to... The election angle is whether this changes voter attention, campaign strategy or party messaging...",
+      "key_data": [
+        "Key people or organizations: Cuba, Trump",
+        "Specific figures mentioned: 90, 1961",
+        "Politics desk signal: election, campaign",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: U.S. strikes on Cuba"
+      ],
+      "why_it_matters": [
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Cuba.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+      "source_feed": "https://www.cbsnews.com/latest/rss/politics",
+      "source_name": "CBS News",
+      "published": "Mon, 28 Dec 2026 19:20:37 -0500",
+      "age_hours": "2.33",
+      "freshness_status": "fresh",
+      "editorial_score": "126",
       "urgency": "DEVELOPING"
     },
     {
-      "headline": "U.S. Strikes on Cuba Divide Potential 2028 Presidential Candidates",
-      "url": "https://www.nytimes.com/2026/12/28/us/politics/cuba-us-strikes-2028-potential-president-candidates.html",
-      "snapshot": "The U.S. airstrikes on Cuba prompted potential Democratic presidential candidates to demand impeachment and subpoenas, while Republicans were divided.",
+      "headline": "Democrats vow action against Trump over Cuba strike, say Congress not informed",
+      "url": "https://thehill.com/homenews/house/6304134-democrats-blast-unauthorized-cuba-strikes/",
+      "snapshot": "Democrats in both chambers of Congress blasted President Trump over his decision to launch a military strike against Cuba, vowing to use their incoming congressional majorities to hold the administration accountable. Trump early Monday morning said the U.S. struck drone and... The key question is leverage: the next votes, negotiations and public pressure points will determine...",
       "key_data": [
-        "Source: The New York Times",
-        "Politics desk: Election",
-        "Published: Dec. 28, 2026 at 04:56 PM ET"
+        "Key people or organizations: Democrats, Trump, Cuba, Congress",
+        "Politics desk signal: congress",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: Democrats vow action against Trump over Cuba strike, say Congress not informed",
+        "Source context: Democrats in both chambers of Congress blasted President Trump over his decision to launch a military strike against Cuba, vowing to use their..."
       ],
       "why_it_matters": [
-        "This development may affect voter attention, campaign strategy or party positioning.",
-        "The practical test is whether official decisions follow the public statements and political reaction."
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
       ],
       "what_to_watch": [
-        "Watch for official documents, votes, rulings or agency actions.",
-        "Track responses from elected officials, courts, campaigns and affected institutions."
+        "Watch for the next official action involving Democrats.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
       ],
-      "editor_note": "Developing elections story; prioritize verified official action and source reporting.",
-      "source_feed": "https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml",
-      "source_name": "The New York Times",
-      "published": "Mon, 28 Dec 2026 21:56:22 +0000",
-      "age_hours": "0.96",
-      "freshness_status": "fresh",
-      "editorial_score": "99",
-      "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "Schumer calls for Rubio, Hegseth to testify under oath over Cuba strikes",
-      "url": "https://thehill.com/homenews/senate/6304951-schumer-demands-rubio-hegseth-testimony/",
-      "snapshot": "Democratic Senate Leader Chuck Schumer (N.Y.) is leading the call for Secretary of State Marco Rubio and Defense Secretary Pete Hegseth to testify before Congress while under oath about the reason the Trump administration chose to launch strikes against Cuba. “Today’s belated call with a handful of congressional leaders exposed just how little this administration…",
-      "key_data": [
-        "Source: The Hill",
-        "Politics desk: Congress",
-        "Published: Dec. 28, 2026 at 04:37 PM ET"
-      ],
-      "why_it_matters": [
-        "This development may affect legislative leverage, negotiations or the timing of government action.",
-        "The practical test is whether official decisions follow the public statements and political reaction."
-      ],
-      "what_to_watch": [
-        "Watch for official documents, votes, rulings or agency actions.",
-        "Track responses from elected officials, courts, campaigns and affected institutions."
-      ],
-      "editor_note": "Developing congress story; prioritize verified official action and source reporting.",
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
-      "published": "Mon, 28 Dec 2026 21:37:19 +0000",
-      "age_hours": "1.28",
+      "published": "Mon, 28 Dec 2026 15:36:43 +0000",
+      "age_hours": "11.06",
       "freshness_status": "fresh",
-      "editorial_score": "99",
+      "editorial_score": "121",
       "urgency": "DEVELOPING"
     },
     {
-      "headline": "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
-      "url": "https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
-      "snapshot": "The Constitution gives Congress the authority to declare war. But it has often been hesitant to rein in presidents who expand their powers as \"commander in chief.\" A new congress could change that.",
+      "headline": "Khanna calls for Democrats to impeach Trump after Cuba strikes",
+      "url": "https://thehill.com/homenews/house/6304451-khanna-calls-democrats-impeach-trump/",
+      "snapshot": "Rep. Ro Khanna (D-Calif.) on Monday said Democrats should make impeaching President Trump their first order of business when they regain control of Congress next month. \"The first thing Democrats must do after being sworn in on January 3 is impeach Trump,\" Khanna wrote in a... The key question is leverage: the next votes, negotiations and public pressure points will determine...",
       "key_data": [
-        "Source: NPR Politics",
-        "Politics desk: Congress",
-        "Published: Dec. 28, 2026 at 02:30 PM ET"
+        "Key people or organizations: Khanna, Democrats, Trump",
+        "Specific figures mentioned: 3",
+        "Politics desk signal: congress",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: Khanna calls for Democrats to impeach Trump after Cuba strikes"
       ],
       "why_it_matters": [
-        "This development may affect legislative leverage, negotiations or the timing of government action.",
-        "The practical test is whether official decisions follow the public statements and political reaction."
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
       ],
       "what_to_watch": [
-        "Watch for official documents, votes, rulings or agency actions.",
-        "Track responses from elected officials, courts, campaigns and affected institutions."
+        "Watch for the next official action involving Khanna.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
       ],
-      "editor_note": "Developing congress story; prioritize verified official action and source reporting.",
-      "source_feed": "https://feeds.npr.org/1014/rss.xml",
-      "source_name": "NPR Politics",
-      "published": "Mon, 28 Dec 2026 14:30:58 -0500",
-      "age_hours": "3.39",
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+      "source_feed": "https://thehill.com/feed/",
+      "source_name": "The Hill",
+      "published": "Mon, 28 Dec 2026 16:50:32 +0000",
+      "age_hours": "9.83",
       "freshness_status": "fresh",
-      "editorial_score": "97",
-      "urgency": ""
+      "editorial_score": "113",
+      "urgency": "DEVELOPING"
     },
     {
-      "headline": "Democrat Schumer and other leading US lawmakers criticise Cuba strikes",
-      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-      "snapshot": "Schumer, who will soon be Senate Majority Leader, said that lawmakers were not given a briefing on the plans for - and reasons behind - the attack.",
+      "headline": "Thailand's Supreme Court suspends 25 senators in alleged vote-rigging case",
+      "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss",
+      "snapshot": "The Election Commission accused 77 people of colluding to buy and rig votes in the 2024 Senate election. The broader significance is institutional: court action can alter policy timelines, executive authority, legal precedent and the political incentives around the issue.",
       "key_data": [
-        "Source: BBC News",
-        "Politics desk: Congress",
-        "Published: Dec. 28, 2026 at 01:31 PM ET"
+        "Key people or organizations: Supreme Court, Election Commission, Senate",
+        "Specific figures mentioned: 25, 77, 2024",
+        "Politics desk signal: senate, supreme court, court, election",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: Thailand's Supreme Court suspends 25 senators in alleged vote-rigging case"
       ],
       "why_it_matters": [
-        "This development may affect legislative leverage, negotiations or the timing of government action.",
-        "The practical test is whether official decisions follow the public statements and political reaction."
+        "This has legal and institutional consequences beyond one news cycle.",
+        "Court action can change policy timelines, executive authority, precedent and accountability pressure.",
+        "Editors should frame the story around who gains power and who faces new limits."
       ],
       "what_to_watch": [
-        "Watch for official documents, votes, rulings or agency actions.",
-        "Track responses from elected officials, courts, campaigns and affected institutions."
+        "Watch for the next official action involving Supreme Court.",
+        "Track filings, rulings, appeals and agency responses.",
+        "Separate official action from political messaging."
       ],
-      "editor_note": "Developing congress story; prioritize verified official action and source reporting.",
-      "source_feed": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
-      "source_name": "BBC News",
-      "published": "Mon, 28 Dec 2026 18:31:32 GMT",
-      "age_hours": "4.38",
+      "editor_note": "Institutional accountability angle: legal process, precedent and limits on power.",
+      "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
+      "source_name": "Al Jazeera",
+      "published": "Mon, 28 Dec 2026 18:41:07 +0000",
+      "age_hours": "7.99",
       "freshness_status": "fresh",
-      "editorial_score": "96",
+      "editorial_score": "94",
       "urgency": ""
     }
   ],
   "key_storylines": [
-    "Trump’s Remarks on Taiwan Hint at Major Policy Change",
-    "Cuban president says US attacks constitute attempted ‘genocide’",
-    "Why did Trump strike Cuba now?"
+    "Trump claims \"new and deadly threat\" led to U.S. strikes on Cuba",
+    "U.S. strikes on Cuba: Trump's justification, the military operation and Cuban reaction",
+    "Democrats vow action against Trump over Cuba strike, say Congress not informed"
   ],
   "sections": [
     {
-      "headline": "Trump’s Remarks on Taiwan Hint at Major Policy Change",
-      "url": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
-      "snapshot": "President Trump has said twice that Taiwan is a part of China. That goes against a half-century of U.S. policy and reinforces the Chinese Communist Party’s claims to the democratic island.",
+      "headline": "Trump claims \"new and deadly threat\" led to U.S. strikes on Cuba",
+      "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
+      "snapshot": "President Trump announced Monday that predawn military airstrikes had been launched in Cuba, destroying a military facility and a naval shipyard. The election angle is whether this changes voter attention, campaign strategy or party messaging beyond the immediate news cycle.",
       "key_data": [
-        "Source: The New York Times",
-        "Politics desk: Foreign Policy",
-        "Published: Dec. 28, 2026 at 05:46 PM ET"
+        "Key people or organizations: Trump, Cuba, President Trump",
+        "Politics desk signal: election, campaign",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: Trump claims \"new and deadly threat\" led to U.S. strikes on Cuba",
+        "Source context: President Trump announced Monday that predawn military airstrikes had been launched in Cuba, destroying a military facility and a naval shipyard. The..."
       ],
       "why_it_matters": [
-        "This development may affect alliances, security commitments or diplomatic leverage.",
-        "The practical test is whether official decisions follow the public statements and political reaction."
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
       ],
       "what_to_watch": [
-        "Watch for official documents, votes, rulings or agency actions.",
-        "Track responses from elected officials, courts, campaigns and affected institutions."
+        "Watch for the next official action involving Trump.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
       ],
-      "editor_note": "Developing foreign policy story; prioritize verified official action and source reporting.",
-      "source_feed": "https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml",
-      "source_name": "The New York Times",
-      "published": "Mon, 28 Dec 2026 22:46:46 +0000",
-      "age_hours": "0.12",
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+      "source_feed": "https://www.cbsnews.com/latest/rss/politics",
+      "source_name": "CBS News",
+      "published": "Mon, 28 Dec 2026 19:57:00 -0500",
+      "age_hours": "1.72",
       "freshness_status": "fresh",
-      "editorial_score": "100",
+      "editorial_score": "126",
+      "urgency": "BREAKING"
+    },
+    {
+      "headline": "U.S. strikes on Cuba: Trump's justification, the military operation and Cuban reaction",
+      "url": "https://www.cbsnews.com/video/us-strikes-cuba-trump-military-operation-cuban-reaction/",
+      "snapshot": "The U.S. conducted its first-ever direct strike on Cuba's communist government, just 90 miles off the coast of Florida. It was the most significant confrontation there since the U.S.-backed Bay of Pigs invasion in 1961. President Trump called it \"phase one\" in an effort to... The election angle is whether this changes voter attention, campaign strategy or party messaging...",
+      "key_data": [
+        "Key people or organizations: Cuba, Trump",
+        "Specific figures mentioned: 90, 1961",
+        "Politics desk signal: election, campaign",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: U.S. strikes on Cuba"
+      ],
+      "why_it_matters": [
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Cuba.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+      "source_feed": "https://www.cbsnews.com/latest/rss/politics",
+      "source_name": "CBS News",
+      "published": "Mon, 28 Dec 2026 19:20:37 -0500",
+      "age_hours": "2.33",
+      "freshness_status": "fresh",
+      "editorial_score": "126",
       "urgency": "DEVELOPING"
     },
     {
-      "headline": "Cuban president says US attacks constitute attempted ‘genocide’",
-      "url": "https://thehill.com/policy/international/6305077-cuban-president-us-attacks-attempted-genocide/",
-      "snapshot": "Cuban President Miguel Díaz-Canel said Monday that the recent U.S. strikes against his country constitute attempted “genocide.” “We have been enduring all these years the coercive measures, the tightening of the blockade, the current energy siege and intense media intoxication constantly lacerating all prospects of social justice, the will for sovereignty, our people’s self-determination and…",
+      "headline": "Democrats vow action against Trump over Cuba strike, say Congress not informed",
+      "url": "https://thehill.com/homenews/house/6304134-democrats-blast-unauthorized-cuba-strikes/",
+      "snapshot": "Democrats in both chambers of Congress blasted President Trump over his decision to launch a military strike against Cuba, vowing to use their incoming congressional majorities to hold the administration accountable. Trump early Monday morning said the U.S. struck drone and... The key question is leverage: the next votes, negotiations and public pressure points will determine...",
       "key_data": [
-        "Source: The Hill",
-        "Politics desk: Court",
-        "Published: Dec. 28, 2026 at 05:44 PM ET"
+        "Key people or organizations: Democrats, Trump, Cuba, Congress",
+        "Politics desk signal: congress",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: Democrats vow action against Trump over Cuba strike, say Congress not informed",
+        "Source context: Democrats in both chambers of Congress blasted President Trump over his decision to launch a military strike against Cuba, vowing to use their..."
       ],
       "why_it_matters": [
-        "This development may affect legal authority, enforcement or the balance of institutional power.",
-        "The practical test is whether official decisions follow the public statements and political reaction."
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
       ],
       "what_to_watch": [
-        "Watch for official documents, votes, rulings or agency actions.",
-        "Track responses from elected officials, courts, campaigns and affected institutions."
+        "Watch for the next official action involving Democrats.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
       ],
-      "editor_note": "Developing courts story; prioritize verified official action and source reporting.",
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
-      "published": "Mon, 28 Dec 2026 22:44:01 +0000",
-      "age_hours": "0.17",
+      "published": "Mon, 28 Dec 2026 15:36:43 +0000",
+      "age_hours": "11.06",
       "freshness_status": "fresh",
-      "editorial_score": "100",
+      "editorial_score": "121",
       "urgency": "DEVELOPING"
     },
     {
-      "headline": "Why did Trump strike Cuba now?",
-      "url": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss",
-      "snapshot": "The Trump administration's latest move builds on an ongoing US campaign against Havana.",
+      "headline": "Khanna calls for Democrats to impeach Trump after Cuba strikes",
+      "url": "https://thehill.com/homenews/house/6304451-khanna-calls-democrats-impeach-trump/",
+      "snapshot": "Rep. Ro Khanna (D-Calif.) on Monday said Democrats should make impeaching President Trump their first order of business when they regain control of Congress next month. \"The first thing Democrats must do after being sworn in on January 3 is impeach Trump,\" Khanna wrote in a... The key question is leverage: the next votes, negotiations and public pressure points will determine...",
       "key_data": [
-        "Source: Al Jazeera",
-        "Politics desk: Election",
-        "Published: Dec. 28, 2026 at 05:34 PM ET"
+        "Key people or organizations: Khanna, Democrats, Trump",
+        "Specific figures mentioned: 3",
+        "Politics desk signal: congress",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: Khanna calls for Democrats to impeach Trump after Cuba strikes"
       ],
       "why_it_matters": [
-        "This development may affect voter attention, campaign strategy or party positioning.",
-        "The practical test is whether official decisions follow the public statements and political reaction."
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
       ],
       "what_to_watch": [
-        "Watch for official documents, votes, rulings or agency actions.",
-        "Track responses from elected officials, courts, campaigns and affected institutions."
+        "Watch for the next official action involving Khanna.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
       ],
-      "editor_note": "Developing elections story; prioritize verified official action and source reporting.",
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+      "source_feed": "https://thehill.com/feed/",
+      "source_name": "The Hill",
+      "published": "Mon, 28 Dec 2026 16:50:32 +0000",
+      "age_hours": "9.83",
+      "freshness_status": "fresh",
+      "editorial_score": "113",
+      "urgency": "DEVELOPING"
+    },
+    {
+      "headline": "Thailand's Supreme Court suspends 25 senators in alleged vote-rigging case",
+      "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss",
+      "snapshot": "The Election Commission accused 77 people of colluding to buy and rig votes in the 2024 Senate election. The broader significance is institutional: court action can alter policy timelines, executive authority, legal precedent and the political incentives around the issue.",
+      "key_data": [
+        "Key people or organizations: Supreme Court, Election Commission, Senate",
+        "Specific figures mentioned: 25, 77, 2024",
+        "Politics desk signal: senate, supreme court, court, election",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: Thailand's Supreme Court suspends 25 senators in alleged vote-rigging case"
+      ],
+      "why_it_matters": [
+        "This has legal and institutional consequences beyond one news cycle.",
+        "Court action can change policy timelines, executive authority, precedent and accountability pressure.",
+        "Editors should frame the story around who gains power and who faces new limits."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Supreme Court.",
+        "Track filings, rulings, appeals and agency responses.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Institutional accountability angle: legal process, precedent and limits on power.",
       "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_name": "Al Jazeera",
-      "published": "Mon, 28 Dec 2026 22:34:25 +0000",
-      "age_hours": "0.33",
+      "published": "Mon, 28 Dec 2026 18:41:07 +0000",
+      "age_hours": "7.99",
       "freshness_status": "fresh",
-      "editorial_score": "100",
-      "urgency": "DEVELOPING"
+      "editorial_score": "94",
+      "urgency": ""
     },
     {
-      "headline": "Trump made his case for Cuba strikes in press conference",
-      "url": "https://www.npr.org/2026/12/28/nx-s1-6094076/trump-made-his-case-for-cuba-strikes-in-press-conference",
-      "snapshot": "In a press conference on Monday, President Trump said that Cuba's weapons arsenal made it an imminent threat, despite lawmakers' arguments to the contrary.",
+      "headline": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+      "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
+      "snapshot": "Russian president tells Finnish counterpart a cruise missile crossed into Finland last week in 'unintentional' incident. The geopolitical angle is how the decision affects alliances, economic pressure, security commitments and U.S. positioning abroad.",
       "key_data": [
-        "Source: NPR Politics",
-        "Politics desk: Congress",
-        "Published: Dec. 28, 2026 at 05:23 PM ET"
+        "Key people or organizations: Russian, Ukraine, Finland",
+        "Specific figures mentioned: 8",
+        "Politics desk signal: ukraine",
+        "Story focus: Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+        "Source context: Russian president tells Finnish counterpart a cruise missile crossed into Finland last week in 'unintentional' incident. The geopolitical angle is..."
       ],
       "why_it_matters": [
-        "This development may affect legislative leverage, negotiations or the timing of government action.",
-        "The practical test is whether official decisions follow the public statements and political reaction."
+        "This carries foreign-policy or economic consequences beyond the immediate political reaction.",
+        "The story can affect alliances, security commitments, trade pressure or U.S. credibility abroad.",
+        "Editors should watch official actions, not just statements."
       ],
       "what_to_watch": [
-        "Watch for official documents, votes, rulings or agency actions.",
-        "Track responses from elected officials, courts, campaigns and affected institutions."
+        "Watch for the next official action involving Russian.",
+        "Track responses from lawmakers, courts, agencies or campaigns.",
+        "Separate official action from political messaging."
       ],
-      "editor_note": "Developing congress story; prioritize verified official action and source reporting.",
-      "source_feed": "https://feeds.npr.org/1014/rss.xml",
-      "source_name": "NPR Politics",
-      "published": "Mon, 28 Dec 2026 17:23:02 -0500",
-      "age_hours": "0.52",
-      "freshness_status": "fresh",
-      "editorial_score": "99",
-      "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "Trump chose a limited strike on Cuba - but what comes next is unclear",
-      "url": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss",
-      "snapshot": "The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.",
-      "key_data": [
-        "Source: BBC News",
-        "Politics desk: Government",
-        "Published: Dec. 28, 2026 at 03:12 PM ET"
-      ],
-      "why_it_matters": [
-        "This development may affect executive authority, public policy or government accountability.",
-        "The practical test is whether official decisions follow the public statements and political reaction."
-      ],
-      "what_to_watch": [
-        "Watch for official documents, votes, rulings or agency actions.",
-        "Track responses from elected officials, courts, campaigns and affected institutions."
-      ],
-      "editor_note": "Developing government story; prioritize verified official action and source reporting.",
-      "source_feed": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
-      "source_name": "BBC News",
-      "published": "Mon, 28 Dec 2026 20:12:48 GMT",
-      "age_hours": "2.69",
-      "freshness_status": "fresh",
-      "editorial_score": "97",
-      "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
-      "snapshot": "The killing of Anwar Abu Rayala brings the death toll in Israel’s war on Gaza to 75,000 Palestinians since October 2023.",
-      "key_data": [
-        "Source: Al Jazeera",
-        "Politics desk: Foreign Policy",
-        "Published: Dec. 28, 2026 at 04:59 PM ET"
-      ],
-      "why_it_matters": [
-        "This development may affect alliances, security commitments or diplomatic leverage.",
-        "The practical test is whether official decisions follow the public statements and political reaction."
-      ],
-      "what_to_watch": [
-        "Watch for official documents, votes, rulings or agency actions.",
-        "Track responses from elected officials, courts, campaigns and affected institutions."
-      ],
-      "editor_note": "Developing foreign policy story; prioritize verified official action and source reporting.",
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
       "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_name": "Al Jazeera",
-      "published": "Mon, 28 Dec 2026 21:59:32 +0000",
-      "age_hours": "0.91",
+      "published": "Mon, 28 Dec 2026 18:15:48 +0000",
+      "age_hours": "8.41",
       "freshness_status": "fresh",
-      "editorial_score": "99",
+      "editorial_score": "82",
       "urgency": "DEVELOPING"
     }
   ],
