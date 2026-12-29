@@ -3,20 +3,20 @@
   "vertical": "Politics",
   "headline": "Trump claims \"new and deadly threat\" led to U.S. strikes on Cuba",
   "snapshot": "President Trump announced Monday that predawn military airstrikes had been launched in Cuba, destroying a military facility and a naval shipyard. The election angle is whether this changes voter attention, campaign strategy or party messaging beyond the immediate news cycle.",
-  "updated_at": "2026-12-29 05:08:34 AM ET",
-  "generated_at": "2026-12-29 05:08:34 AM ET",
+  "updated_at": "2026-12-29 06:58:36 AM ET",
+  "generated_at": "2026-12-29 06:58:36 AM ET",
   "video_url": "https://www.youtube.com/embed/21X5lGlDOfg?rel=0&autoplay=1&mute=1",
   "freshness": {
     "max_live_story_age_hours": 12,
     "max_editor_story_age_hours": 36,
     "max_public_fallback_age_hours": 72,
     "total_items_checked": 148,
-    "live_fresh_items": 40,
-    "editor_fresh_items": 94,
+    "live_fresh_items": 39,
+    "editor_fresh_items": 96,
     "public_fallback_items": 141,
-    "stale_or_blocked_items": 108,
+    "stale_or_blocked_items": 109,
     "unknown_date_items": 0,
-    "last_checked": "2026-12-29 05:08:34 AM ET"
+    "last_checked": "2026-12-29 06:58:36 AM ET"
   },
   "live_newsroom": [
     {
@@ -44,7 +44,7 @@
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
       "published": "Tue, 29 Dec 2026 03:20:59 -0500",
-      "age_hours": "1.79",
+      "age_hours": "3.63",
       "freshness_status": "fresh",
       "editorial_score": "126",
       "urgency": "BREAKING"
@@ -74,7 +74,7 @@
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
       "published": "Mon, 28 Dec 2026 19:20:37 -0500",
-      "age_hours": "9.80",
+      "age_hours": "11.63",
       "freshness_status": "fresh",
       "editorial_score": "126",
       "urgency": "DEVELOPING"
@@ -102,21 +102,21 @@
       "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_name": "Al Jazeera",
       "published": "Tue, 29 Dec 2026 05:22:18 +0000",
-      "age_hours": "4.77",
+      "age_hours": "6.61",
       "freshness_status": "fresh",
       "editorial_score": "78",
       "urgency": "DEVELOPING"
     },
     {
-      "headline": "Experts divided on Trump claims about Cuban drones",
-      "url": "https://thehill.com/policy/defense/6305152-trump-claims-cuban-drones-threaten-us/",
-      "snapshot": "Weapons experts who spoke to The Hill were divided over President Trump's claims that Cuban drones targeted by the U.S. military early Monday morning were an immediate threat to U.S. national security. Two drone experts told The Hill on Monday that they doubt the drones in... The election angle is whether this changes voter attention, campaign strategy or party messaging...",
+      "headline": "Why Trump's strikes in Cuba pose a political risk for Republicans",
+      "url": "https://thehill.com/homenews/analysis/6305070-trump-targeted-strike-cuba/",
+      "snapshot": "President Trump compounded the political risks of his foreign interventions with a targeted strike on Cuba overnight Monday, marking a major escalation in Washington's standoff with the communist government in Havana. Foreign policy experts see the move as an effort to force... The election angle is whether this changes voter attention, campaign strategy or party messaging...",
       "key_data": [
-        "Key people or organizations: Experts, Trump, Cuban",
+        "Key people or organizations: Trump, Cuba, Republicans, President Trump",
         "Politics desk signal: election, campaign",
         "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Experts divided on Trump claims about Cuban drones",
-        "Source context: Weapons experts who spoke to The Hill were divided over President Trump's claims that Cuban drones targeted by the U.S. military early Monday morning..."
+        "Story focus: Why Trump's strikes in Cuba pose a political risk for Republicans",
+        "Source context: President Trump compounded the political risks of his foreign interventions with a targeted strike on Cuba overnight Monday, marking a major..."
       ],
       "why_it_matters": [
         "This could affect legislative leverage, policy timing or party strategy.",
@@ -124,17 +124,17 @@
         "Editors should watch for the gap between messaging and actual governing outcomes."
       ],
       "what_to_watch": [
-        "Watch for the next official action involving Experts.",
+        "Watch for the next official action involving Trump.",
         "Track vote counts, committee movement, leadership pressure and amendment fights.",
         "Separate official action from political messaging."
       ],
       "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
-      "published": "Mon, 28 Dec 2026 23:54:42 +0000",
-      "age_hours": "10.23",
+      "published": "Tue, 29 Dec 2026 11:00:00 +0000",
+      "age_hours": "0.98",
       "freshness_status": "fresh",
-      "editorial_score": "97",
+      "editorial_score": "113",
       "urgency": "DEVELOPING"
     },
     {
@@ -162,7 +162,7 @@
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
       "published": "Tue, 29 Dec 2026 04:17:27 +0000",
-      "age_hours": "5.85",
+      "age_hours": "7.69",
       "freshness_status": "fresh",
       "editorial_score": "103",
       "urgency": "DEVELOPING"
@@ -194,7 +194,7 @@
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
       "published": "Tue, 29 Dec 2026 03:20:59 -0500",
-      "age_hours": "1.79",
+      "age_hours": "3.63",
       "freshness_status": "fresh",
       "editorial_score": "126",
       "urgency": "BREAKING"
@@ -224,9 +224,39 @@
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
       "published": "Mon, 28 Dec 2026 19:20:37 -0500",
-      "age_hours": "9.80",
+      "age_hours": "11.63",
       "freshness_status": "fresh",
       "editorial_score": "126",
+      "urgency": "DEVELOPING"
+    },
+    {
+      "headline": "Why Trump's strikes in Cuba pose a political risk for Republicans",
+      "url": "https://thehill.com/homenews/analysis/6305070-trump-targeted-strike-cuba/",
+      "snapshot": "President Trump compounded the political risks of his foreign interventions with a targeted strike on Cuba overnight Monday, marking a major escalation in Washington's standoff with the communist government in Havana. Foreign policy experts see the move as an effort to force... The election angle is whether this changes voter attention, campaign strategy or party messaging...",
+      "key_data": [
+        "Key people or organizations: Trump, Cuba, Republicans, President Trump",
+        "Politics desk signal: election, campaign",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: Why Trump's strikes in Cuba pose a political risk for Republicans",
+        "Source context: President Trump compounded the political risks of his foreign interventions with a targeted strike on Cuba overnight Monday, marking a major..."
+      ],
+      "why_it_matters": [
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Trump.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+      "source_feed": "https://thehill.com/feed/",
+      "source_name": "The Hill",
+      "published": "Tue, 29 Dec 2026 11:00:00 +0000",
+      "age_hours": "0.98",
+      "freshness_status": "fresh",
+      "editorial_score": "113",
       "urgency": "DEVELOPING"
     },
     {
@@ -254,39 +284,9 @@
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
       "published": "Tue, 29 Dec 2026 04:17:27 +0000",
-      "age_hours": "5.85",
+      "age_hours": "7.69",
       "freshness_status": "fresh",
       "editorial_score": "103",
-      "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "Experts divided on Trump claims about Cuban drones",
-      "url": "https://thehill.com/policy/defense/6305152-trump-claims-cuban-drones-threaten-us/",
-      "snapshot": "Weapons experts who spoke to The Hill were divided over President Trump's claims that Cuban drones targeted by the U.S. military early Monday morning were an immediate threat to U.S. national security. Two drone experts told The Hill on Monday that they doubt the drones in... The election angle is whether this changes voter attention, campaign strategy or party messaging...",
-      "key_data": [
-        "Key people or organizations: Experts, Trump, Cuban",
-        "Politics desk signal: election, campaign",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Experts divided on Trump claims about Cuban drones",
-        "Source context: Weapons experts who spoke to The Hill were divided over President Trump's claims that Cuban drones targeted by the U.S. military early Monday morning..."
-      ],
-      "why_it_matters": [
-        "This could affect legislative leverage, policy timing or party strategy.",
-        "The practical question is whether the development changes votes, negotiations or public pressure.",
-        "Editors should watch for the gap between messaging and actual governing outcomes."
-      ],
-      "what_to_watch": [
-        "Watch for the next official action involving Experts.",
-        "Track vote counts, committee movement, leadership pressure and amendment fights.",
-        "Separate official action from political messaging."
-      ],
-      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
-      "source_feed": "https://thehill.com/feed/",
-      "source_name": "The Hill",
-      "published": "Mon, 28 Dec 2026 23:54:42 +0000",
-      "age_hours": "10.23",
-      "freshness_status": "fresh",
-      "editorial_score": "97",
       "urgency": "DEVELOPING"
     },
     {
@@ -312,7 +312,7 @@
       "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_name": "Al Jazeera",
       "published": "Tue, 29 Dec 2026 05:22:18 +0000",
-      "age_hours": "4.77",
+      "age_hours": "6.61",
       "freshness_status": "fresh",
       "editorial_score": "78",
       "urgency": "DEVELOPING"
@@ -321,7 +321,7 @@
   "key_storylines": [
     "Trump claims \"new and deadly threat\" led to U.S. strikes on Cuba",
     "U.S. strikes on Cuba: Trump's justification, the military operation and Cuban reaction",
-    "Greene says Trump has 'blown it' for future of GOP, calls him 'complete narcissist'"
+    "Why Trump's strikes in Cuba pose a political risk for Republicans"
   ],
   "sections": [
     {
@@ -349,7 +349,7 @@
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
       "published": "Tue, 29 Dec 2026 03:20:59 -0500",
-      "age_hours": "1.79",
+      "age_hours": "3.63",
       "freshness_status": "fresh",
       "editorial_score": "126",
       "urgency": "BREAKING"
@@ -379,9 +379,39 @@
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
       "published": "Mon, 28 Dec 2026 19:20:37 -0500",
-      "age_hours": "9.80",
+      "age_hours": "11.63",
       "freshness_status": "fresh",
       "editorial_score": "126",
+      "urgency": "DEVELOPING"
+    },
+    {
+      "headline": "Why Trump's strikes in Cuba pose a political risk for Republicans",
+      "url": "https://thehill.com/homenews/analysis/6305070-trump-targeted-strike-cuba/",
+      "snapshot": "President Trump compounded the political risks of his foreign interventions with a targeted strike on Cuba overnight Monday, marking a major escalation in Washington's standoff with the communist government in Havana. Foreign policy experts see the move as an effort to force... The election angle is whether this changes voter attention, campaign strategy or party messaging...",
+      "key_data": [
+        "Key people or organizations: Trump, Cuba, Republicans, President Trump",
+        "Politics desk signal: election, campaign",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: Why Trump's strikes in Cuba pose a political risk for Republicans",
+        "Source context: President Trump compounded the political risks of his foreign interventions with a targeted strike on Cuba overnight Monday, marking a major..."
+      ],
+      "why_it_matters": [
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Trump.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+      "source_feed": "https://thehill.com/feed/",
+      "source_name": "The Hill",
+      "published": "Tue, 29 Dec 2026 11:00:00 +0000",
+      "age_hours": "0.98",
+      "freshness_status": "fresh",
+      "editorial_score": "113",
       "urgency": "DEVELOPING"
     },
     {
@@ -409,39 +439,9 @@
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
       "published": "Tue, 29 Dec 2026 04:17:27 +0000",
-      "age_hours": "5.85",
+      "age_hours": "7.69",
       "freshness_status": "fresh",
       "editorial_score": "103",
-      "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "Experts divided on Trump claims about Cuban drones",
-      "url": "https://thehill.com/policy/defense/6305152-trump-claims-cuban-drones-threaten-us/",
-      "snapshot": "Weapons experts who spoke to The Hill were divided over President Trump's claims that Cuban drones targeted by the U.S. military early Monday morning were an immediate threat to U.S. national security. Two drone experts told The Hill on Monday that they doubt the drones in... The election angle is whether this changes voter attention, campaign strategy or party messaging...",
-      "key_data": [
-        "Key people or organizations: Experts, Trump, Cuban",
-        "Politics desk signal: election, campaign",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Experts divided on Trump claims about Cuban drones",
-        "Source context: Weapons experts who spoke to The Hill were divided over President Trump's claims that Cuban drones targeted by the U.S. military early Monday morning..."
-      ],
-      "why_it_matters": [
-        "This could affect legislative leverage, policy timing or party strategy.",
-        "The practical question is whether the development changes votes, negotiations or public pressure.",
-        "Editors should watch for the gap between messaging and actual governing outcomes."
-      ],
-      "what_to_watch": [
-        "Watch for the next official action involving Experts.",
-        "Track vote counts, committee movement, leadership pressure and amendment fights.",
-        "Separate official action from political messaging."
-      ],
-      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
-      "source_feed": "https://thehill.com/feed/",
-      "source_name": "The Hill",
-      "published": "Mon, 28 Dec 2026 23:54:42 +0000",
-      "age_hours": "10.23",
-      "freshness_status": "fresh",
-      "editorial_score": "97",
       "urgency": "DEVELOPING"
     },
     {
@@ -467,40 +467,39 @@
       "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_name": "Al Jazeera",
       "published": "Tue, 29 Dec 2026 05:22:18 +0000",
-      "age_hours": "4.77",
+      "age_hours": "6.61",
       "freshness_status": "fresh",
       "editorial_score": "78",
       "urgency": "DEVELOPING"
     },
     {
-      "headline": "Trump blames Cuba for funding Black Lives Matter protests",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss",
-      "snapshot": "US President Donald Trump has accused Cuba of funding Black Lives Matter protests and unrest in Minnesota. The election angle is whether this changes voter attention, campaign strategy or party messaging beyond the immediate news cycle.",
+      "headline": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov't",
+      "url": "https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt?traffic_source=rss",
+      "snapshot": "On the ground in the West Bank and Gaza, reality is already diverging from the new Israeli government's rhetoric. The geopolitical angle is how the decision affects alliances, economic pressure, security commitments and U.S. positioning abroad.",
       "key_data": [
-        "Key people or organizations: Trump, Cuba, Black Lives Matter, US President Donald Trump",
-        "Politics desk signal: election, campaign",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Trump blames Cuba for funding Black Lives Matter protests",
-        "Source context: US President Donald Trump has accused Cuba of funding Black Lives Matter protests and unrest in Minnesota. The election angle is whether this changes..."
+        "Key people or organizations: Palestine Weekly, Illegal Israeli, West Bank",
+        "Politics desk signal: gaza",
+        "Story focus: Palestine Weekly",
+        "Source context: On the ground in the West Bank and Gaza, reality is already diverging from the new Israeli government's rhetoric. The geopolitical angle is how the..."
       ],
       "why_it_matters": [
-        "This could affect legislative leverage, policy timing or party strategy.",
-        "The practical question is whether the development changes votes, negotiations or public pressure.",
-        "Editors should watch for the gap between messaging and actual governing outcomes."
+        "This carries foreign-policy or economic consequences beyond the immediate political reaction.",
+        "The story can affect alliances, security commitments, trade pressure or U.S. credibility abroad.",
+        "Editors should watch official actions, not just statements."
       ],
       "what_to_watch": [
-        "Watch for the next official action involving Trump.",
-        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Watch for the next official action involving Palestine Weekly.",
+        "Track responses from lawmakers, courts, agencies or campaigns.",
         "Separate official action from political messaging."
       ],
-      "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
       "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_name": "Al Jazeera",
-      "published": "Tue, 29 Dec 2026 00:18:06 +0000",
-      "age_hours": "9.84",
+      "published": "Tue, 29 Dec 2026 07:39:20 +0000",
+      "age_hours": "4.32",
       "freshness_status": "fresh",
-      "editorial_score": "70",
-      "urgency": "WATCH"
+      "editorial_score": "64",
+      "urgency": "DEVELOPING"
     }
   ],
   "editorial_brain": {
