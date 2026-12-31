@@ -3,22 +3,52 @@
   "vertical": "Politics",
   "headline": "How potential 2028 presidential candidates responded to Trump's Cuba strikes",
   "snapshot": "For politicians eyeing 2028 presidential runs, the strikes on Cuba presented an early test of where they stand on foreign policy. The election angle is whether this changes voter attention, campaign strategy or party messaging beyond the immediate news cycle.",
-  "updated_at": "2026-12-31 04:55:26 AM ET",
-  "generated_at": "2026-12-31 04:55:26 AM ET",
+  "updated_at": "2026-12-31 06:20:33 AM ET",
+  "generated_at": "2026-12-31 06:20:33 AM ET",
   "video_url": "https://www.youtube.com/embed/21X5lGlDOfg?rel=0&autoplay=1&mute=1",
   "freshness": {
     "max_live_story_age_hours": 12,
     "max_editor_story_age_hours": 36,
     "max_public_fallback_age_hours": 72,
     "total_items_checked": 150,
-    "live_fresh_items": 48,
-    "editor_fresh_items": 121,
+    "live_fresh_items": 42,
+    "editor_fresh_items": 117,
     "public_fallback_items": 149,
-    "stale_or_blocked_items": 102,
+    "stale_or_blocked_items": 108,
     "unknown_date_items": 0,
-    "last_checked": "2026-12-31 04:55:26 AM ET"
+    "last_checked": "2026-12-31 06:20:33 AM ET"
   },
   "live_newsroom": [
+    {
+      "headline": "Trump formally informs Congress of Cuba strikes",
+      "url": "https://thehill.com/homenews/administration/6308505-donald-trump-war-power-formal-notification-cuba-strikes-congress/",
+      "snapshot": "President Trump formally informed Congress of the U.S. military's strikes on Cuban facilities used to develop and store drones, arguing the attack was necessary to protect Americans and interests at home and abroad. Trump, in a letter addressed to Senate President Pro Tempore... The key question is leverage: the next votes, negotiations and public pressure points will...",
+      "key_data": [
+        "Key people or organizations: Trump, Congress, President Trump",
+        "Politics desk signal: congress, senate",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: Trump formally informs Congress of Cuba strikes",
+        "Source context: President Trump formally informed Congress of the U.S. military's strikes on Cuban facilities used to develop and store drones, arguing the attack..."
+      ],
+      "why_it_matters": [
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Trump.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+      "source_feed": "https://thehill.com/feed/",
+      "source_name": "The Hill",
+      "published": "Wed, 30 Dec 2026 19:34:09 +0000",
+      "age_hours": "15.77",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "95",
+      "urgency": "DEVELOPING"
+    },
     {
       "headline": "How potential 2028 presidential candidates responded to Trump's Cuba strikes",
       "url": "https://www.cbsnews.com/news/cuba-strikes-2028-potential-presidential-candidates/",
@@ -44,7 +74,7 @@
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
       "published": "Wed, 30 Dec 2026 19:46:59 -0500",
-      "age_hours": "9.14",
+      "age_hours": "10.56",
       "freshness_status": "fresh",
       "editorial_score": "122",
       "urgency": "DEVELOPING"
@@ -74,7 +104,7 @@
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
       "published": "Wed, 30 Dec 2026 18:57:10 -0500",
-      "age_hours": "9.97",
+      "age_hours": "11.39",
       "freshness_status": "fresh",
       "editorial_score": "122",
       "urgency": "DEVELOPING"
@@ -104,39 +134,9 @@
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
       "published": "Thu, 31 Dec 2026 03:36:32 +0000",
-      "age_hours": "6.31",
+      "age_hours": "7.73",
       "freshness_status": "fresh",
       "editorial_score": "113",
-      "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "Trump signs bill restricting his family from benefitting from Export-Import Bank transactions",
-      "url": "https://thehill.com/homenews/administration/6309002-exim-reauthorization-limits-profits/",
-      "snapshot": "President Trump signed legislation Wednesday that, in part, restricts him and his family from profiting off transactions made by the Export-Import Bank of the United States (EXIM). The legislation, among 103 bills Trump signed Wednesday, reauthorized the EXIM for an additional... The key question is leverage: the next votes, negotiations and public pressure points will...",
-      "key_data": [
-        "Key people or organizations: Trump, Export, Import Bank, President Trump",
-        "Specific figures mentioned: 103",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Trump signs bill restricting his family from benefitting from Export-Import Bank transactions",
-        "Source context: President Trump signed legislation Wednesday that, in part, restricts him and his family from profiting off transactions made by the Export-Import..."
-      ],
-      "why_it_matters": [
-        "This could affect legislative leverage, policy timing or party strategy.",
-        "The practical question is whether the development changes votes, negotiations or public pressure.",
-        "Editors should watch for the gap between messaging and actual governing outcomes."
-      ],
-      "what_to_watch": [
-        "Watch for the next official action involving Trump.",
-        "Track vote counts, committee movement, leadership pressure and amendment fights.",
-        "Separate official action from political messaging."
-      ],
-      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
-      "source_feed": "https://thehill.com/feed/",
-      "source_name": "The Hill",
-      "published": "Wed, 30 Dec 2026 22:57:15 +0000",
-      "age_hours": "10.97",
-      "freshness_status": "fresh",
-      "editorial_score": "105",
       "urgency": "DEVELOPING"
     },
     {
@@ -164,7 +164,7 @@
       "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_name": "Al Jazeera",
       "published": "Thu, 31 Dec 2026 08:39:21 +0000",
-      "age_hours": "1.27",
+      "age_hours": "2.69",
       "freshness_status": "fresh",
       "editorial_score": "100",
       "urgency": "DEVELOPING"
@@ -196,7 +196,7 @@
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
       "published": "Wed, 30 Dec 2026 19:46:59 -0500",
-      "age_hours": "9.14",
+      "age_hours": "10.56",
       "freshness_status": "fresh",
       "editorial_score": "122",
       "urgency": "DEVELOPING"
@@ -226,7 +226,7 @@
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
       "published": "Wed, 30 Dec 2026 18:57:10 -0500",
-      "age_hours": "9.97",
+      "age_hours": "11.39",
       "freshness_status": "fresh",
       "editorial_score": "122",
       "urgency": "DEVELOPING"
@@ -256,39 +256,9 @@
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
       "published": "Thu, 31 Dec 2026 03:36:32 +0000",
-      "age_hours": "6.31",
+      "age_hours": "7.73",
       "freshness_status": "fresh",
       "editorial_score": "113",
-      "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "Trump signs bill restricting his family from benefitting from Export-Import Bank transactions",
-      "url": "https://thehill.com/homenews/administration/6309002-exim-reauthorization-limits-profits/",
-      "snapshot": "President Trump signed legislation Wednesday that, in part, restricts him and his family from profiting off transactions made by the Export-Import Bank of the United States (EXIM). The legislation, among 103 bills Trump signed Wednesday, reauthorized the EXIM for an additional... The key question is leverage: the next votes, negotiations and public pressure points will...",
-      "key_data": [
-        "Key people or organizations: Trump, Export, Import Bank, President Trump",
-        "Specific figures mentioned: 103",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Trump signs bill restricting his family from benefitting from Export-Import Bank transactions",
-        "Source context: President Trump signed legislation Wednesday that, in part, restricts him and his family from profiting off transactions made by the Export-Import..."
-      ],
-      "why_it_matters": [
-        "This could affect legislative leverage, policy timing or party strategy.",
-        "The practical question is whether the development changes votes, negotiations or public pressure.",
-        "Editors should watch for the gap between messaging and actual governing outcomes."
-      ],
-      "what_to_watch": [
-        "Watch for the next official action involving Trump.",
-        "Track vote counts, committee movement, leadership pressure and amendment fights.",
-        "Separate official action from political messaging."
-      ],
-      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
-      "source_feed": "https://thehill.com/feed/",
-      "source_name": "The Hill",
-      "published": "Wed, 30 Dec 2026 22:57:15 +0000",
-      "age_hours": "10.97",
-      "freshness_status": "fresh",
-      "editorial_score": "105",
       "urgency": "DEVELOPING"
     },
     {
@@ -316,9 +286,39 @@
       "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_name": "Al Jazeera",
       "published": "Thu, 31 Dec 2026 08:39:21 +0000",
-      "age_hours": "1.27",
+      "age_hours": "2.69",
       "freshness_status": "fresh",
       "editorial_score": "100",
+      "urgency": "DEVELOPING"
+    },
+    {
+      "headline": "Trump formally informs Congress of Cuba strikes",
+      "url": "https://thehill.com/homenews/administration/6308505-donald-trump-war-power-formal-notification-cuba-strikes-congress/",
+      "snapshot": "President Trump formally informed Congress of the U.S. military's strikes on Cuban facilities used to develop and store drones, arguing the attack was necessary to protect Americans and interests at home and abroad. Trump, in a letter addressed to Senate President Pro Tempore... The key question is leverage: the next votes, negotiations and public pressure points will...",
+      "key_data": [
+        "Key people or organizations: Trump, Congress, President Trump",
+        "Politics desk signal: congress, senate",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: Trump formally informs Congress of Cuba strikes",
+        "Source context: President Trump formally informed Congress of the U.S. military's strikes on Cuban facilities used to develop and store drones, arguing the attack..."
+      ],
+      "why_it_matters": [
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Trump.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
+      "source_feed": "https://thehill.com/feed/",
+      "source_name": "The Hill",
+      "published": "Wed, 30 Dec 2026 19:34:09 +0000",
+      "age_hours": "15.77",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "95",
       "urgency": "DEVELOPING"
     }
   ],
@@ -353,7 +353,7 @@
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
       "published": "Wed, 30 Dec 2026 19:46:59 -0500",
-      "age_hours": "9.14",
+      "age_hours": "10.56",
       "freshness_status": "fresh",
       "editorial_score": "122",
       "urgency": "DEVELOPING"
@@ -383,7 +383,7 @@
       "source_feed": "https://www.cbsnews.com/latest/rss/politics",
       "source_name": "CBS News",
       "published": "Wed, 30 Dec 2026 18:57:10 -0500",
-      "age_hours": "9.97",
+      "age_hours": "11.39",
       "freshness_status": "fresh",
       "editorial_score": "122",
       "urgency": "DEVELOPING"
@@ -413,39 +413,9 @@
       "source_feed": "https://thehill.com/feed/",
       "source_name": "The Hill",
       "published": "Thu, 31 Dec 2026 03:36:32 +0000",
-      "age_hours": "6.31",
+      "age_hours": "7.73",
       "freshness_status": "fresh",
       "editorial_score": "113",
-      "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "Trump signs bill restricting his family from benefitting from Export-Import Bank transactions",
-      "url": "https://thehill.com/homenews/administration/6309002-exim-reauthorization-limits-profits/",
-      "snapshot": "President Trump signed legislation Wednesday that, in part, restricts him and his family from profiting off transactions made by the Export-Import Bank of the United States (EXIM). The legislation, among 103 bills Trump signed Wednesday, reauthorized the EXIM for an additional... The key question is leverage: the next votes, negotiations and public pressure points will...",
-      "key_data": [
-        "Key people or organizations: Trump, Export, Import Bank, President Trump",
-        "Specific figures mentioned: 103",
-        "Institutional context: story may affect policy, legal pressure or governing leverage",
-        "Story focus: Trump signs bill restricting his family from benefitting from Export-Import Bank transactions",
-        "Source context: President Trump signed legislation Wednesday that, in part, restricts him and his family from profiting off transactions made by the Export-Import..."
-      ],
-      "why_it_matters": [
-        "This could affect legislative leverage, policy timing or party strategy.",
-        "The practical question is whether the development changes votes, negotiations or public pressure.",
-        "Editors should watch for the gap between messaging and actual governing outcomes."
-      ],
-      "what_to_watch": [
-        "Watch for the next official action involving Trump.",
-        "Track vote counts, committee movement, leadership pressure and amendment fights.",
-        "Separate official action from political messaging."
-      ],
-      "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
-      "source_feed": "https://thehill.com/feed/",
-      "source_name": "The Hill",
-      "published": "Wed, 30 Dec 2026 22:57:15 +0000",
-      "age_hours": "10.97",
-      "freshness_status": "fresh",
-      "editorial_score": "105",
       "urgency": "DEVELOPING"
     },
     {
@@ -473,38 +443,70 @@
       "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "source_name": "Al Jazeera",
       "published": "Thu, 31 Dec 2026 08:39:21 +0000",
-      "age_hours": "1.27",
+      "age_hours": "2.69",
       "freshness_status": "fresh",
       "editorial_score": "100",
       "urgency": "DEVELOPING"
     },
     {
-      "headline": "LIVE: About 60 feared dead as avalanche hits India-administered Kashmir",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss",
-      "snapshot": "Around 60 people are feared killed as avalanche hits GG Sheikh village in Gurez area of the disputed Himalayan region.",
+      "headline": "Trump threatened a bigger attack against Cuba: What that might look like",
+      "url": "https://thehill.com/policy/defense/6309067-trump-cuba-airstrikes-next-move/",
+      "snapshot": "The Trump administration's attack on Cuba this week has set the stage for further U.S. military retaliation against the island after its communist government signaled its unwillingness to make concessions for Washington. President Trump on Monday threatened to carry out an... The election angle is whether this changes voter attention, campaign strategy or party messaging...",
       "key_data": [
-        "Specific figures mentioned: 60",
-        "Story focus: LIVE",
-        "Source context: Around 60 people are feared killed as avalanche hits GG Sheikh village in Gurez area of the disputed Himalayan region."
+        "Key people or organizations: Trump, Cuba, President Trump",
+        "Politics desk signal: election, campaign",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: Trump threatened a bigger attack against Cuba",
+        "Source context: The Trump administration's attack on Cuba this week has set the stage for further U.S. military retaliation against the island after its communist..."
       ],
       "why_it_matters": [
-        "This affects the balance of power, policy debate or public trust.",
-        "The newsroom should identify who gains leverage and who faces accountability.",
-        "Editors should connect the story to the next governing, legal or electoral consequence."
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
       ],
       "what_to_watch": [
-        "Watch for the next verified action by the relevant government, court, agency or political organization.",
-        "Track responses from lawmakers, courts, agencies or campaigns.",
+        "Watch for the next official action involving Trump.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
+        "Separate official action from political messaging."
+      ],
+      "editor_note": "Governing leverage angle: votes, negotiations, timing and policy consequences.",
+      "source_feed": "https://thehill.com/feed/",
+      "source_name": "The Hill",
+      "published": "Thu, 31 Dec 2026 11:00:00 +0000",
+      "age_hours": "0.34",
+      "freshness_status": "fresh",
+      "editorial_score": "83",
+      "urgency": ""
+    },
+    {
+      "headline": "Trump formally informs Congress of Cuba strikes",
+      "url": "https://thehill.com/homenews/administration/6308505-donald-trump-war-power-formal-notification-cuba-strikes-congress/",
+      "snapshot": "President Trump formally informed Congress of the U.S. military's strikes on Cuban facilities used to develop and store drones, arguing the attack was necessary to protect Americans and interests at home and abroad. Trump, in a letter addressed to Senate President Pro Tempore... The key question is leverage: the next votes, negotiations and public pressure points will...",
+      "key_data": [
+        "Key people or organizations: Trump, Congress, President Trump",
+        "Politics desk signal: congress, senate",
+        "Institutional context: story may affect policy, legal pressure or governing leverage",
+        "Story focus: Trump formally informs Congress of Cuba strikes",
+        "Source context: President Trump formally informed Congress of the U.S. military's strikes on Cuban facilities used to develop and store drones, arguing the attack..."
+      ],
+      "why_it_matters": [
+        "This could affect legislative leverage, policy timing or party strategy.",
+        "The practical question is whether the development changes votes, negotiations or public pressure.",
+        "Editors should watch for the gap between messaging and actual governing outcomes."
+      ],
+      "what_to_watch": [
+        "Watch for the next official action involving Trump.",
+        "Track vote counts, committee movement, leadership pressure and amendment fights.",
         "Separate official action from political messaging."
       ],
       "editor_note": "Developing power-and-policy story; prioritize official actions, legal documents and institutional response.",
-      "source_feed": "https://www.aljazeera.com/xml/rss/all.xml",
-      "source_name": "Al Jazeera",
-      "published": "Thu, 31 Dec 2026 09:03:59 +0000",
-      "age_hours": "0.86",
-      "freshness_status": "fresh",
-      "editorial_score": "58",
-      "urgency": "BREAKING"
+      "source_feed": "https://thehill.com/feed/",
+      "source_name": "The Hill",
+      "published": "Wed, 30 Dec 2026 19:34:09 +0000",
+      "age_hours": "15.77",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "95",
+      "urgency": "DEVELOPING"
     }
   ],
   "editorial_brain": {
